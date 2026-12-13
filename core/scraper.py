@@ -9,14 +9,26 @@ CONFIG = json.loads(Path("config/settings.json").read_text())
 
 def fetch_today_fixtures() -> list[dict]:
     url = CONFIG["league_url"] + CONFIG["season_path"]
-    headers = {"User-Agent": "Mozilla/5.0 (KidHub; +https://github.com/your-org/KidHub)"}
+    
+    # Use a realistic browser User-Agent so the site doesn't block us
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.5"
+    }
+    
     resp = requests.get(url, headers=headers, timeout=30)
     resp.raise_for_status()
 
     soup = BeautifulSoup(resp.text, "html.parser")
-    table = soup.find("table")  # LeagueRepublic renders the match hub as a table
+    
+    # Try to find a table, or any row (tr) element
+    table = soup.find("table")
     if not table:
-        raise RuntimeError("Match hub table not found—page structure may have changed.")
+        # If no table is found, print a snippet of the HTML to debug, then raise error
+        print(f"DEBUG: Failed to find table. Page title: {soup.title.string if soup.title else 'No Title'}")
+        print(f"DEBUG: HTML Snippet: {resp.text[:500]}")
+        raise RuntimeError("Match hub table not found. The URL might be wrong, or the site uses JavaScript.")
 
     today = date.today()
     fixtures = []
@@ -28,7 +40,6 @@ def fetch_today_fixtures() -> list[dict]:
 
         raw_date, raw_time, home, away = cols[0], cols[1], cols[2], cols[3] if len(cols) > 3 else ("", "")
 
-        # LeagueRepublic often combines date+time in the first column, or splits them.
         combined = f"{raw_date} {raw_time}".strip()
         match_dt = _parse_league_datetime(combined)
         if match_dt is None or match_dt.date() != today:
@@ -45,7 +56,6 @@ def fetch_today_fixtures() -> list[dict]:
     return fixtures
 
 def _parse_league_datetime(s: str):
-    """Handles DD/MM/YY HH:MM and DD/MM/YY formats seen on LeagueRepublic."""
     s = s.replace("|", " ").strip()
     patterns = [
         (r"(\d{2}/\d{2}/\d{2})\s+(\d{2}:\d{2})", "%d/%m/%y %H:%M"),
@@ -61,6 +71,4 @@ def _parse_league_datetime(s: str):
     return None
 
 def _clean_team(name: str) -> str:
-    # Remove club suffixes like "(Eadriatic esport)" if you only want the player name,
-    # but keep them if you prefer full team identifiers.
     return name.strip()
