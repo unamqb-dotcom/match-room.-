@@ -1,9 +1,0 @@
-{
-  "league_url": "https://eadriaticleague2.leaguerepublic.com",
-  "season_path": "/index.html",
-  "source_timezone": "Europe/Belgrade",
-  "target_timezone": "Africa/Johannesburg",
-  "matches_per_agent": 20,
-  "min_history_matches": 5,
-  "alarm_offset_minutes": 10
-}

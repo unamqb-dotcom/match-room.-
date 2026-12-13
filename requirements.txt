@@ -1,6 +1,0 @@
-playwright
-requests==2.32.3
-beautifulsoup4==4.12.3
-pandas==2.2.3
-python-dateutil==2.9.0.post0
-pytz==2025.2

@@ -1,9 +1,8 @@
 name: Match Room Daily Predictions
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
-      timezone: "Africa/Johannesburg"
+  push:
+    paths: [paste.txt]
   workflow_dispatch: {}
 
 permissions:
@@ -15,34 +14,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          playwright install chromium
+      - name: Make today's picks
+        run: python predict.py
 
-      - name: Run Agent Alpha
-        run: python agents/agent_alpha.py
-
-      - name: Save the page the scraper saw
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-page
-          path: debug_page.html
-
-      - name: Merge reports
-        run: python core/merge_reports.py
-
-      - name: Commit predictions and report
+      - name: Save the report
         run: |
           git config user.name "KidHub Bot"
           git config user.email "bot@kidhub.local"
-          git add predictions/ reports/
-          git diff --staged --quiet || git commit -m "Daily predictions $(date -u +%Y-%m-%d)"
+          git add data reports
+          git diff --staged --quiet || git commit -m "Picks $(date -u +%Y-%m-%d)"
           git push
