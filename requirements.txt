@@ -1,5 +1,5 @@
-requests2.32.3
-beautifulsoup44.12.3
-pandas2.2.3
-python-dateutil2.9.0.post0
+requests==2.32.3
+beautifulsoup4==4.12.3
+pandas==2.2.3
+python-dateutil==2.9.0.post0
 pytz==2025.2
