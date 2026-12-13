@@ -2,10 +2,9 @@ name: Match Room Daily Predictions
 
 on:
   schedule:
-    # 04:00 UTC = 06:00 SAST (South Africa has no DST).
-    - cron: "0 4 * * *"
+    - cron: "0 6 * * *"
       timezone: "Africa/Johannesburg"
-  workflow_dispatch: {}   # allows manual trigger
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -30,11 +29,12 @@ jobs:
       - name: Run Agent Alpha
         run: python agents/agent_alpha.py
 
-      - name: Run Agent Beta
-        run: python agents/agent_beta.py
-
-      - name: Run Agent Gamma
-        run: python agents/agent_gamma.py
+      - name: Save the page the scraper saw
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-page
+          path: debug_page.html
 
       - name: Merge reports
         run: python core/merge_reports.py
