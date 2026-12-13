@@ -1,96 +1,83 @@
 import json
-from datetime import datetime, date
 import re
+from datetime import datetime
 from pathlib import Path
-from bs4 import BeautifulSoup
+from zoneinfo import ZoneInfo
 
+from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 CONFIG = json.loads(Path("config/settings.json").read_text())
 
+TIME_RE = re.compile(r"\b([01]\d|2[0-3]):[0-5]\d\b")
+
+
 def fetch_today_fixtures() -> list[dict]:
     url = CONFIG["league_url"] + CONFIG["season_path"]
-    fixtures = []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         page = browser.new_page()
-        
+
         print(f"Navigating to {url}...")
-        page.goto(url, wait_until="networkidle", timeout=60000)
-        
-        # DEBUG: Save the page HTML to a file so we can inspect it if it fails
+        response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        print(f"Status code: {response.status if response else 'none'}")
+
+        try:
+            page.wait_for_selector(".match-hub-carousel-container, .matches", timeout=20000)
+            print("Match container found!")
+        except Exception as e:
+            print(f"Warning: Match container not found within 20s. Error: {e}")
+
         html_content = page.content()
         Path("debug_page.html").write_text(html_content, encoding="utf-8")
-        print("Saved page HTML to debug_page.html for inspection.")
-
-        # Try to wait for a table, but don't crash immediately if it's not there
-        try:
-            page.wait_for_selector("table", timeout=15000)
-            print("Table found!")
-        except Exception as e:
-            print(f"Warning: Table not found within 15s. Error: {e}")
-            # We will still try to parse whatever HTML we have
-
-        html_content = page.content()
         browser.close()
 
     soup = BeautifulSoup(html_content, "html.parser")
-    
-    # Try to find a table
-    table = soup.find("table")
-    
-    # Fallback: If no table, try to find rows directly (some sites use divs)
-    if not table:
-        print("No <table> tag found. Trying to find match rows using alternative tags...")
-        # Look for divs that might contain match info (adjust based on debug_page.html)
-        rows = soup.find_all("div", class_=re.compile("match|fixture|row", re.I))
-        if rows:
-            print(f"Found {len(rows)} potential match rows using <div> fallback.")
-            # You will need to adapt the parsing logic below based on the actual HTML structure
-            # For now, we raise an error to prompt inspection
-            raise RuntimeError("Table not found, but divs found. Please check debug_page.html to update the parser.")
-        else:
-            raise RuntimeError("No match data found. Check debug_page.html to see what the page looks like.")
+    fixtures = parse_fixtures(soup)
+    print(f"Extracted {len(fixtures)} matches for today.")
 
-    today = date.today()
-
-    for row in table.find_all("tr")[1:]:
-        cols = [c.get_text(strip=True) for c in row.find_all("td")]
-        if len(cols) < 3:
-            continue
-
-        raw_date, raw_time, home, away = cols[0], cols[1], cols[2], cols[3] if len(cols) > 3 else ("", "")
-
-        combined = f"{raw_date} {raw_time}".strip()
-        match_dt = _parse_league_datetime(combined)
-        if match_dt is None or match_dt.date() != today:
-            continue
-
-        fixtures.append({
-            "match_id": f"{home}_{away}_{match_dt.isoformat()}",
-            "home": _clean_team(home),
-            "away": _clean_team(away),
-            "kickoff_cet": match_dt.isoformat(),
-            "raw": combined,
-        })
+    if not fixtures:
+        title = soup.title.get_text(strip=True) if soup.title else "no title"
+        classes = sorted({c for tag in soup.find_all(class_=True) for c in tag["class"]
+                          if re.search("match|fixture", c, re.I)})
+        print("----- DEBUG: screenshot everything below -----")
+        print(f"Page title: {title}")
+        print(f"Match-like classes: {classes[:30]}")
+        print(f"Page text: {soup.get_text(' ', strip=True)[:1500]}")
+        print("----- END DEBUG -----")
 
     return fixtures
 
-def _parse_league_datetime(s: str):
-    s = s.replace("|", " ").strip()
-    patterns = [
-        (r"(\d{2}/\d{2}/\d{2})\s+(\d{2}:\d{2})", "%d/%m/%y %H:%M"),
-        (r"(\d{2}/\d{2}/\d{2})", "%d/%m/%y"),
-    ]
-    for pat, fmt in patterns:
-        m = re.search(pat, s)
-        if m:
-            try:
-                return datetime.strptime(m.group(0), fmt)
-            except ValueError:
-                continue
-    return None
 
-def _clean_team(name: str) -> str:
-    return name.strip()
+def parse_fixtures(soup) -> list[dict]:
+    today = datetime.now(ZoneInfo(CONFIG["source_timezone"])).date()
+    fixtures = {}
+
+    for match in soup.find_all(class_=re.compile(r"match|fixture", re.I)):
+        text = match.get_text(separator=" ", strip=True)
+
+        times = list(TIME_RE.finditer(text))
+        if len(times) != 1:
+            continue
+
+        rest = re.sub(r"\(HT.*?\)", "", text[times[0].end():])
+        parts = re.split(r"\s+VS\s+|\s+\d+\s*-\s*\d+\s+", rest, flags=re.I)
+        if len(parts) != 2:
+            continue
+
+        home, away = parts[0].strip(), parts[1].strip()
+        if not home or not away:
+            continue
+
+        kickoff = datetime.combine(today, datetime.strptime(times[0].group(0), "%H:%M").time())
+        match_id = f"{home}_{away}_{kickoff.isoformat()}"
+        fixtures[match_id] = {
+            "match_id": match_id,
+            "home": home,
+            "away": away,
+            "kickoff_cet": kickoff.isoformat(),
+            "raw": text,
+        }
+
+    return list(fixtures.values())
