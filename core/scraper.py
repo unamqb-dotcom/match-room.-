@@ -4,7 +4,6 @@ import re
 from pathlib import Path
 from bs4 import BeautifulSoup
 
-# Use Playwright instead of requests
 from playwright.sync_api import sync_playwright
 
 CONFIG = json.loads(Path("config/settings.json").read_text())
@@ -14,26 +13,45 @@ def fetch_today_fixtures() -> list[dict]:
     fixtures = []
 
     with sync_playwright() as p:
-        # Launch headless browser
         browser = p.chromium.launch(headless=True)
         page = browser.new_page()
         
         print(f"Navigating to {url}...")
         page.goto(url, wait_until="networkidle", timeout=60000)
         
-        # Wait for the WAF challenge to solve and the real content to load.
-        # We wait for the <table> element to appear in the DOM.
-        page.wait_for_selector("table", timeout=30000)
-        
+        # DEBUG: Save the page HTML to a file so we can inspect it if it fails
+        html_content = page.content()
+        Path("debug_page.html").write_text(html_content, encoding="utf-8")
+        print("Saved page HTML to debug_page.html for inspection.")
+
+        # Try to wait for a table, but don't crash immediately if it's not there
+        try:
+            page.wait_for_selector("table", timeout=15000)
+            print("Table found!")
+        except Exception as e:
+            print(f"Warning: Table not found within 15s. Error: {e}")
+            # We will still try to parse whatever HTML we have
+
         html_content = page.content()
         browser.close()
 
     soup = BeautifulSoup(html_content, "html.parser")
     
+    # Try to find a table
     table = soup.find("table")
+    
+    # Fallback: If no table, try to find rows directly (some sites use divs)
     if not table:
-        print(f"DEBUG: HTML Snippet: {html_content[:500]}")
-        raise RuntimeError("Match hub table not found even after browser render.")
+        print("No <table> tag found. Trying to find match rows using alternative tags...")
+        # Look for divs that might contain match info (adjust based on debug_page.html)
+        rows = soup.find_all("div", class_=re.compile("match|fixture|row", re.I))
+        if rows:
+            print(f"Found {len(rows)} potential match rows using <div> fallback.")
+            # You will need to adapt the parsing logic below based on the actual HTML structure
+            # For now, we raise an error to prompt inspection
+            raise RuntimeError("Table not found, but divs found. Please check debug_page.html to update the parser.")
+        else:
+            raise RuntimeError("No match data found. Check debug_page.html to see what the page looks like.")
 
     today = date.today()
 
