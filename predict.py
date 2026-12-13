@@ -14,6 +14,8 @@ FRESH_DAYS = 3          # each player needs a result this recent
 MIN_GAP_MINUTES = 30    # between kickoffs
 NOTICE_MINUTES = 15     # ignore matches starting sooner than this
 ALARM_MINUTES = 10
+ODDS = 1.13             # usual Betway odds for "home or away"
+MIN_GRADED = 200        # past games needed to judge the estimate
 
 SITE_TZ = ZoneInfo("Europe/Belgrade")      # times on the league site
 MY_TZ = ZoneInfo("Africa/Johannesburg")
@@ -23,7 +25,7 @@ HISTORY = Path("data/history.csv")
 REPORT = Path("reports/latest.md")
 FIELDS = ["date", "time", "home", "away", "home_goals", "away_goals"]
 
-TEAM = r"[^\W\d_][^\n():]*?\s*\([^\W_]+\)"
+TEAM = r"[A-ZÀ-ÖØ-Þ][^\n():,]{0,35}?\s*\([^\W_]+\)"   # skips sentences in the match recap
 TOKEN = re.compile(
     r"(?P<date>\b\d{2}\.\d{2}\.\d{4}\b)"
     rf"|(?P<match>(?P<home>{TEAM})\s+(?:(?P<hg>\d{{1,2}})\s*[-–]\s*(?P<ag>\d{{1,2}})|(?P<vs>[Vv][Ss]?))\s+(?P<away>{TEAM}))"
@@ -114,6 +116,36 @@ def draw_risk(history, a, b, today):
     return (draws(meetings) + 20 * risk) / (len(meetings) + 20)
 
 
+def track_record(history):
+    """How often games rated safe enough really drew, using only what was known before each one."""
+    past, batch, graded, drawn = [], [], 0, 0
+    for i, m in enumerate(history):
+        batch.append(m)
+        following = history[i + 1] if i + 1 < len(history) else None
+        if following and (following["date"], following["time"]) == (m["date"], m["time"]):
+            continue
+        day = datetime.fromisoformat(m["date"]).date()
+        for g in batch:
+            risk = draw_risk(past, player(g["home"]), player(g["away"]), day)
+            if risk is not None and risk < MAX_DRAW_RISK:
+                graded += 1
+                drawn += g["home_goals"] == g["away_goals"]
+        past += batch
+        batch = []
+    return graded, drawn
+
+
+def doubt(history):
+    """A reason to give no picks, or "" if the past record is good enough."""
+    graded, drawn = track_record(history)
+    if graded < MIN_GRADED:
+        return f"Only {graded} past games to judge the estimate by; {MIN_GRADED} are needed."
+    if drawn / graded >= 1 - 1 / ODDS:
+        return (f"In {graded} past games rated safe enough, {drawn / graded:.1%} still drew. "
+                f"At odds of {ODDS} it must be under {1 - 1 / ODDS:.1%} to break even.")
+    return ""
+
+
 def candidates(history, fixtures, now):
     today = now.astimezone(MY_TZ).date()
     found = {}
@@ -159,10 +191,12 @@ def choose(cands):
     return sorted(picks, key=lambda c: c["kickoff"]) if len(picks) == PICKS_PER_DAY else []
 
 
-def report(picks, now, added, total, fixtures_read):
+def report(picks, now, added, total, fixtures_read, reason=""):
     lines = [f"# Picks for {now.astimezone(MY_TZ):%A %d %B %Y}", ""]
     if not picks:
         lines.append("## No picks today")
+        if reason:
+            lines += ["", reason]
     else:
         lines += ["Bet home or away (12), one at a time. Times are South African.", ""]
         lines += [f"{i}. **{p['kickoff']:%H:%M}** {p['home']} vs {p['away']} (estimated draw risk {p['risk']:.0%})"
@@ -185,8 +219,11 @@ def main(now=None):
     added = add_results(history, results, now.astimezone(SITE_TZ).date().isoformat())
     save_history(history)
     picks = choose(candidates(history, fixtures, now))
+    reason = doubt(history)
+    if reason:
+        picks = []
     REPORT.parent.mkdir(exist_ok=True)
-    REPORT.write_text(report(picks, now, added, len(history), len(fixtures)), encoding="utf-8")
+    REPORT.write_text(report(picks, now, added, len(history), len(fixtures), reason), encoding="utf-8")
     print(REPORT.read_text(encoding="utf-8"))
 
 

@@ -14,6 +14,7 @@ Results are remembered in `data/history.csv`, so you only need to paste each one
 - Each player needs at least 10 saved games, one of them from the last 3 days.
 - Kickoffs at least 30 minutes apart, spread across the day where possible.
 - Stop for the day after a draw.
+- No picks if games rated this way have been drawing too often to break even.
 
 The draw risk is a rough estimate that hasn't been tested. At odds of 1.13, a bet only breaks even if the draw risk is under 11.5%.
 
