@@ -8,18 +8,20 @@
 Results are remembered in `data/history.csv`, so you only need to paste each one once.
 
 ## The AIs
-Gemini and GPT-OSS pick from the matches, read each other's reasons, then vote. The discussion is in the report.
+Gemini, GPT-OSS and Qwen (the last two share the Groq key) pick from the matches, read each other's reasons, then vote. The discussion is in the report.
 They need two secrets in GitHub (Settings, Secrets and variables, Actions): `GEMINI_API_KEY` and `GROQ_API_KEY`.
 
 To run without pasting again: Actions, Match Room Daily Predictions, Run workflow.
 
 ## Rules
-- 5 picks every day when enough upcoming matches fit.
+- 10 picks every day when enough upcoming matches fit.
 - No player more than 3 times.
 - Kickoffs at least 30 minutes apart.
 - Stop for the day after a draw.
 - The report says "Not safe" when past games have been drawing too often to break even.
 
 The draw risk is a rough estimate. At odds of 1.13, a bet only breaks even if the draw risk is under 11.5%. More AIs don't change that.
+
+Every day's picks are saved in `data/picks.csv` and checked against results you paste later. See "Accuracy so far" in the report.
 
 Settings are at the top of `predict.py` and `council.py`.

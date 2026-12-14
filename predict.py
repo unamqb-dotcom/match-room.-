@@ -6,7 +6,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 # Settings
-PICKS_PER_DAY = 5
+PICKS_PER_DAY = 10
 MAX_PER_PLAYER = 3
 MAX_DRAW_RISK = 0.14    # only used to measure the track record
 MIN_GAMES = 10          # per player, before a match can be picked

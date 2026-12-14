@@ -1,15 +1,20 @@
-"""Gemini and GPT-OSS each pick matches, read each other's reasons, then vote."""
+"""Gemini, GPT-OSS and Qwen each pick matches, read each other's reasons, then vote."""
+import csv
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
+from pathlib import Path
 
 import predict as p
 
-SHORTLIST = 25   # matches the AIs choose from
-RANKED = 8       # how many each AI ranks
+SHORTLIST = 40   # matches the AIs choose from
+RANKED = 15      # how many each AI ranks
+PICKS = Path("data/picks.csv")   # what was picked, so it can be checked against results
+PICK_FIELDS = ["date", "time", "home", "away", "source"]
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
@@ -42,17 +47,25 @@ def gemini(prompt, key):
     return "".join(x.get("text", "") for x in parts if not x.get("thought"))
 
 
-def gpt_oss(prompt, key):
+def groq(model, prompt, key, **extra):
     data = post(GROQ_URL, {"Authorization": f"Bearer {key}"}, {
-        "model": "openai/gpt-oss-120b",
+        "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "response_format": {"type": "json_object"},
         "reasoning_effort": "low",
-        "max_completion_tokens": 2000})
+        "max_completion_tokens": 3000, **extra})
     return data["choices"][0]["message"]["content"]
 
 
-AIS = [("Gemini", gemini, "GEMINI_API_KEY"), ("GPT-OSS", gpt_oss, "GROQ_API_KEY")]
+def gpt_oss(prompt, key):
+    return groq("openai/gpt-oss-120b", prompt, key)
+
+
+def qwen(prompt, key):
+    return groq("qwen/qwen3.8-27b", prompt, key, reasoning_format="hidden")
+
+
+AIS = [("Gemini", gemini, "GEMINI_API_KEY"), ("GPT-OSS", gpt_oss, "GROQ_API_KEY"), ("Qwen", qwen, "GROQ_API_KEY")]
 
 
 def form(history, name):
@@ -79,6 +92,7 @@ def describe(i, c, history):
 
 def read_answer(text, count):
     """Turn an AI's reply into (comment, [(id, why)]), ignoring ids that don't exist."""
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
     data = json.loads(text[text.find("{"):text.rfind("}") + 1])
     picks, seen = [], set()
     for item in data.get("picks", []):
@@ -104,10 +118,11 @@ def discuss(matches, count):
                 continue
             prompt = f"{RULES}\n\nYou are {name}.\n\nMatches:\n{table}"
             if round_no == 2:
-                others = "\n".join(
-                    f"{other} said: {comment} Picks: " + "; ".join(f"{i} ({why})" for i, why in picks)
-                    for other, (comment, picks) in first.items())
-                prompt += f"\n\nFirst round:\n{others}\n\nSay where you agree or disagree, then give your final ranking."
+                said = {who: f"{comment} Picks: " + "; ".join(f"{i} ({why})" for i, why in picks)
+                        for who, (comment, picks) in first.items()}
+                others = "\n".join(f"{who} said: {text}" for who, text in said.items() if who != name)
+                prompt += (f"\n\nYour own first answer: {said[name]}\n\nThe other advisers:\n{others}\n\n"
+                           "Say where you agree or disagree with the others, then give your final ranking.")
             try:
                 answer = read_answer(ask(prompt, keys[name]), count)
             except Exception as error:   # one AI failing must not stop the report
@@ -115,12 +130,13 @@ def discuss(matches, count):
                 continue
             (first if round_no == 1 else last)[name] = answer
             talk += ["", f"**{name}:** {answer[0]}"]
+    answered = {**first, **last}
     problems += [f"{name} is not connected yet (add the {env} secret)." for name, _, env in AIS if not keys[name]]
-    return {**first, **last}, talk, problems
+    return answered, talk, problems
 
 
 def vote(shortlist, answers):
-    """Matches both AIs chose come first, then higher ranks, then the program's estimate."""
+    """Matches more AIs chose come first, then higher ranks, then the program's estimate."""
     scored = []
     for i, c in enumerate(shortlist, 1):
         voters, points, reasons = [], 0, []
@@ -144,7 +160,60 @@ def vote(shortlist, answers):
     return sorted(final, key=lambda c: c["kickoff"])
 
 
-def report(final, talk, problems, warning, now, added, total, fixtures_read):
+def save_picks(final, shortlist, answers, now):
+    """Keep the first list of the day from each source, so later runs can't rewrite it."""
+    rows = []
+    if PICKS.exists():
+        with PICKS.open(newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+    sources = {"Final vote": final, "Program alone": vote(shortlist, {})}
+    sources.update({name: [shortlist[i - 1] for i, _ in picks[:p.PICKS_PER_DAY]]
+                    for name, (_, picks) in answers.items()})
+    today = now.astimezone(p.SITE_TZ).date().isoformat()
+    saved = {(r["date"], r["source"]) for r in rows}
+    for source, chosen in sources.items():
+        if answers and (today, source) not in saved:
+            rows += [{"date": today, "time": f"{c['kickoff'].astimezone(p.SITE_TZ):%H:%M}",
+                      "home": c["home"], "away": c["away"], "source": source} for c in chosen]
+    PICKS.parent.mkdir(exist_ok=True)
+    with PICKS.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=PICK_FIELDS)
+        writer.writeheader()
+        writer.writerows(rows)
+    return rows
+
+
+def scorecard(rows, history):
+    """A pick is right if the match did not end in a draw."""
+    results = {(g["date"], g["time"], g["home"].lower(), g["away"].lower()): g for g in history}
+    tally = {}
+    for r in rows:
+        right, checked, waiting = tally.get(r["source"], (0, 0, 0))
+        dates = [r["date"]]
+        if r["time"] < "04:00":   # the league files after-midnight games under the day before
+            dates.append((datetime.fromisoformat(r["date"]) - timedelta(days=1)).date().isoformat())
+        game = next((results[k] for d in dates
+                     if (k := (d, r["time"], r["home"].lower(), r["away"].lower())) in results), None)
+        if game:
+            right += game["home_goals"] != game["away_goals"]
+            checked += 1
+        else:
+            waiting += 1
+        tally[r["source"]] = (right, checked, waiting)
+    lines = ["", "## Accuracy so far"]
+    if not tally:
+        return lines + ["", "Nothing recorded yet."]
+    lines += ["", "| Who | Right | Checked | Accuracy | Waiting for results |", "|---|---|---|---|---|"]
+    for source, (right, checked, waiting) in tally.items():
+        rate = f"{right / checked:.1%}" if checked else "not yet"
+        lines.append(f"| {source} | {right} | {checked} | {rate} | {waiting} |")
+    usual = 1 - p.draws(history) / len(history)
+    lines += ["", f"For comparison: any match at random avoids a draw {usual:.1%} of the time. "
+                  f"Breaking even at odds {p.ODDS} needs {1 / p.ODDS:.1%}."]
+    return lines
+
+
+def report(final, talk, problems, warning, now, added, total, fixtures_read, scores):
     lines = [f"# Picks for {now.astimezone(p.MY_TZ):%A %d %B %Y}", ""]
     if warning:
         lines += [f"**Not safe.** {warning}", ""]
@@ -158,9 +227,10 @@ def report(final, talk, problems, warning, now, added, total, fixtures_read):
                          f"(chosen by: {chosen}; estimated draw risk {c['risk']:.0%})")
             lines += [f"    - {r}" for r in c["reasons"]]
         lines += ["", "**Copy into Gemini:**", "", "```", f"Set {len(final)} alarms for today, with these labels:"]
-        lines += [f"{c['kickoff'] - p.timedelta(minutes=p.ALARM_MINUTES):%H:%M} - {c['home']} vs {c['away']}, "
+        lines += [f"{c['kickoff'] - timedelta(minutes=p.ALARM_MINUTES):%H:%M} - {c['home']} vs {c['away']}, "
                   f"kickoff {c['kickoff']:%H:%M}" for c in final]
         lines += ["```", "", "Stop for the day if one draws."]
+    lines += scores
     lines += ["", "## Discussion"]
     lines += talk if any(x.startswith("**") for x in talk) else ["", "No AI took part."]
     lines += [""] + [f"- {x}" for x in problems]
@@ -183,9 +253,10 @@ def main(now=None):
         matches = [describe(i, c, history) for i, c in enumerate(shortlist, 1)]
         answers, talk, problems = discuss(matches, len(shortlist))
     final = vote(shortlist, answers)
+    scores = scorecard(save_picks(final, shortlist, answers, now), history)
     p.REPORT.parent.mkdir(exist_ok=True)
     p.REPORT.write_text(report(final, talk, problems, p.doubt(history), now, added, len(history),
-                               len(fixtures)), encoding="utf-8")
+                               len(fixtures), scores), encoding="utf-8")
     print(p.REPORT.read_text(encoding="utf-8"))
 
 
