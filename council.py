@@ -21,6 +21,7 @@ GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 RULES = f"""You are one of several advisers on eSoccer (FIFA) matches. The bet is "home or away": it loses only if the match is a draw.
 Choose the matches least likely to draw. Rank up to {RANKED}, best first. Use only the data given; do not invent facts.
+The final list allows each player (name in brackets) at most {p.MAX_PER_PLAYER} times and kickoffs at least {p.MIN_GAP_MINUTES} minutes apart, so spread your choices over different players and times.
 Say honestly what you doubt, including if none of the matches looks good.
 Reply with JSON only: {{"comment": "your view in under 80 words, plain English", "picks": [{{"id": 1, "why": "under 15 words"}}]}}"""
 
