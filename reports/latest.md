@@ -48,13 +48,13 @@ Stop for the day if one draws.
 
 | Who | Right | Checked | Accuracy | Waiting for results |
 |---|---|---|---|---|
-| Final vote | 0 | 0 | not yet | 10 |
-| Program alone | 0 | 0 | not yet | 10 |
-| Gemini | 0 | 0 | not yet | 10 |
-| GPT-OSS | 0 | 0 | not yet | 10 |
-| Qwen | 0 | 0 | not yet | 10 |
+| Final vote | 8 | 8 | 100.0% | 2 |
+| Program alone | 8 | 8 | 100.0% | 2 |
+| Gemini | 8 | 10 | 80.0% | 0 |
+| GPT-OSS | 8 | 10 | 80.0% | 0 |
+| Qwen | 8 | 10 | 80.0% | 0 |
 
-For comparison: any match at random avoids a draw 84.3% of the time. Breaking even at odds 1.13 needs 88.5%.
+For comparison: any match at random avoids a draw 84.4% of the time. Breaking even at odds 1.13 needs 88.5%.
 
 ## Discussion
 
