@@ -5,20 +5,23 @@
 Bet home or away (12), one at a time. Times are South African.
 
 1. **07:50** Germany (Felix) vs Argentina (Kaizen) (chosen by: Gemini + GPT-OSS; estimated draw risk 8%)
-    - Gemini: Both players have zero draws in last ten and 8% estimate.
-    - GPT-OSS: 8% draw, solid Germany home vs weaker Argentina
+    - Gemini: Both players have zero recent draws and only 1 draw in 20 meetings.
+    - GPT-OSS: low draw estimate, strong home
 2. **08:45** Real Madrid (Haidan) vs Bayern Munich (Beckham) (chosen by: program only, no AI chose it; estimated draw risk 10%)
-3. **09:20** Switzerland (Gabriel) vs France (Cezar) (chosen by: Gemini + GPT-OSS; estimated draw risk 6%)
-    - Gemini: Lowest 6% estimate, zero draws in 20 meetings, Cezar zero recent draws.
-    - GPT-OSS: 6% draw, no H2H draws, strong home vs weak away
+3. **09:20** Switzerland (Gabriel) vs France (Cezar) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 6%)
+    - Gemini: Lowest 6% estimate, zero draws in 20 head-to-head, and Cezar has zero recent draws.
+    - GPT-OSS: home strong, away zero draws
+    - Qwen: Lowest 6% estimate, zero H2H draws, strong form gap.
 4. **10:00** Bayern Munich (Beckham) vs Real Madrid (Haidan) (chosen by: program only, no AI chose it; estimated draw risk 10%)
-5. **10:35** France (Cezar) vs Switzerland (Gabriel) (chosen by: Gemini + GPT-OSS; estimated draw risk 6%)
-    - Gemini: 6% draw estimate, no draws in 20 head-to-head, Cezar zero recent draws.
-    - GPT-OSS: 6% draw, no H2H draws, strong away vs weak home
+5. **10:35** France (Cezar) vs Switzerland (Gabriel) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 6%)
+    - Gemini: Six percent draw estimate, 0 draws in 20 meetings, Cezar drawless in ten.
+    - GPT-OSS: home poor, away dominant
+    - Qwen: Lowest 6% estimate, zero H2H draws, strong form gap.
 6. **11:30** Marseille (Haidan) vs Lens (Beckham) (chosen by: program only, no AI chose it; estimated draw risk 10%)
-7. **12:05** Trabzonspor (Gabriel) vs Besiktas (Cezar) (chosen by: Gemini + GPT-OSS; estimated draw risk 6%)
-    - Gemini: Zero head-to-head draws in 20 games and lowest 6% draw estimate.
-    - GPT-OSS: 6% draw, no H2H draws, solid home vs weak away
+7. **12:05** Trabzonspor (Gabriel) vs Besiktas (Cezar) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 6%)
+    - Gemini: Tied for lowest 6% estimate with zero draws across 20 head-to-head encounters.
+    - GPT-OSS: home strong, away zero draws
+    - Qwen: Lowest 6% estimate, zero H2H draws, strong form gap.
 8. **16:35** Como (Spartan) vs Real Madrid (Kai) (chosen by: program only, no AI chose it; estimated draw risk 9%)
 9. **17:50** Real Madrid (Kai) vs Como (Spartan) (chosen by: program only, no AI chose it; estimated draw risk 9%)
 10. **19:20** Monaco (Spartan) vs Lille (Kai) (chosen by: program only, no AI chose it; estimated draw risk 9%)
@@ -49,6 +52,7 @@ Stop for the day if one draws.
 | Program alone | 0 | 0 | not yet | 10 |
 | Gemini | 0 | 0 | not yet | 10 |
 | GPT-OSS | 0 | 0 | not yet | 10 |
+| Qwen | 0 | 0 | not yet | 10 |
 
 For comparison: any match at random avoids a draw 84.3% of the time. Breaking even at odds 1.13 needs 88.5%.
 
@@ -56,17 +60,20 @@ For comparison: any match at random avoids a draw 84.3% of the time. Breaking ev
 
 ### Round 1
 
-**Gemini:** Several Gabriel, Cezar, and Flash encounters stand out with sub-8% draw estimates and zero draws across 20 head-to-head fixtures. Cezar, Felix, and Kaizen also recorded zero draws in their last ten matches. However, I doubt whether repeated back-to-back pairings between the same gamers can sustain an immaculate zero-draw trend without mean reversion, and standard eSoccer variance always leaves potential for late equalizers.
+**Gemini:** Gabriel against Cezar offers the strongest profile today, combining the lowest 6% draw estimate with zero draws in 20 head-to-head meetings and Cezar having zero draws recently. Gabriel facing Flash also stands out with zero draws in 20 meetings and a 7% draw estimate. However, eSoccer results can be volatile, and repeated fixtures between the same players mean an unexpected draw could quickly break a streak.
 
-**GPT-OSS:** The six 6% draw games and all five 7% draw games are the safest bets; I added four 8% games with the strongest win‑loss gaps to reach 15 picks.
+**GPT-OSS:** All matches with the lowest draw estimate (6%) are equally unlikely to end level; I list them by strongest home form.
+
+**Qwen:** Ranks rely on low program draw estimates and zero-0 H2H draws. I doubt the total absence of draws in eSoccer is realistic; these picks are statistically best, not guaranteed. Top 10 selected.
 
 ### Round 2
 
-**Gemini:** I agree with GPT-OSS on prioritizing the sub-8% tiers, but note it missed match 19, which also shares the pristine zero-draw head-to-head record between Gabriel and Flash. Among 8% games, match 1 is exceptional since neither Felix nor Kaizen drew in their last ten matches. I remain cautious about mean reversion when identical players clash multiple times in quick succession.
+**Gemini:** I agree with GPT-OSS and Qwen that Gabriel against Cezar provides the safest floor with a 6% estimate and zero draws in 20 meetings. However, I disagree with limiting selections to six or ten; expanding to Gabriel versus Flash (7%) and Felix against Kaizen adds viable depth. Still, I doubt zero-draw streaks remain unbreakable when identical player pairings repeat throughout the day.
 
-**GPT-OSS:** I agree with Gemini on the low‑draw, zero‑head‑to‑head‑draw matches (ids 6,7,11,12,15,16,20,24,28). I disagree on including 1,2,8,13 which have higher draw estimates or recent draws. My ranking focuses on the six 6% games and five 7% games, then adds the strongest 8% match (2).
+**GPT-OSS:** I agree with Gemini and Qwen that the 6% draw matches are strongest, but I prioritize home teams with the best recent form and goal difference. I exclude 6% games where the home side is weak (e.g., 28) and include a few 7% games where the home team is dominant.
 
-- Qwen did not answer in round 1 (error 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""})
+**Qwen:** Agree with Qwen and GPT-OSS prioritizing the 6% draw estimate and zero H2H draws. Disagree with Gemini's inclusion of 8-11% matches when clearly superior 6% options exist. I doubt zero-draw streaks remain statistically safe long-term, but currently they are the best signal. The top 6 picks are all 6% estimated, high confidence non-draws.
+
 
 ---
-Last run 07:25. New results saved: 0. Total saved: 4524. Upcoming matches read: 276.
+Last run 07:28. New results saved: 0. Total saved: 4524. Upcoming matches read: 276.
