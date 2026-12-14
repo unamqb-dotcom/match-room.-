@@ -62,7 +62,7 @@ def gpt_oss(prompt, key):
 
 
 def qwen(prompt, key):
-    return groq("qwen/qwen3.8-27b", prompt, key, reasoning_format="hidden")
+    return groq("qwen/qwen3.8-27b", prompt, key, reasoning_effort="none")
 
 
 AIS = [("Gemini", gemini, "GEMINI_API_KEY"), ("GPT-OSS", gpt_oss, "GROQ_API_KEY"), ("Qwen", qwen, "GROQ_API_KEY")]
