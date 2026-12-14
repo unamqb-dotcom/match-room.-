@@ -1,4 +1,4 @@
-"""Reads paste.txt, remembers every result, and writes today's picks to reports/latest.md."""
+"""Reads the pasted league page, remembers results and estimates draw risk. council.py makes the picks."""
 import csv
 import re
 from datetime import datetime, timedelta
@@ -6,9 +6,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 # Settings
-PICKS_PER_DAY = 5       # all of them, or no picks at all
+PICKS_PER_DAY = 5
 MAX_PER_PLAYER = 3
-MAX_DRAW_RISK = 0.14
+MAX_DRAW_RISK = 0.14    # only used to measure the track record
 MIN_GAMES = 10          # per player, before a match can be picked
 FRESH_DAYS = 3          # each player needs a result this recent
 MIN_GAP_MINUTES = 30    # between kickoffs
@@ -157,75 +157,6 @@ def candidates(history, fixtures, now):
         if kickoff.date() != today or kickoff < now + timedelta(minutes=NOTICE_MINUTES):
             continue
         risk = draw_risk(history, player(f["home"]), player(f["away"]), today)
-        if risk is not None and risk < MAX_DRAW_RISK:
+        if risk is not None:
             found[(kickoff, f["home"], f["away"])] = {**f, "kickoff": kickoff, "risk": risk}
     return sorted(found.values(), key=lambda c: c["kickoff"])
-
-
-def choose(cands):
-    """Best picks spread across the day. Returns [] unless there are enough."""
-    if not cands:
-        return []
-    picks, used = [], {}
-
-    def fits(c):
-        players = (player(c["home"]), player(c["away"]))
-        if any(used.get(p, 0) >= MAX_PER_PLAYER for p in players):
-            return False
-        return all(abs((c["kickoff"] - p["kickoff"]).total_seconds()) >= MIN_GAP_MINUTES * 60 for p in picks)
-
-    def take(pool):
-        best = min((c for c in pool if fits(c)), key=lambda c: c["risk"], default=None)
-        if best:
-            picks.append(best)
-            for p in (player(best["home"]), player(best["away"])):
-                used[p] = used.get(p, 0) + 1
-        return best
-
-    start = cands[0]["kickoff"]
-    window = (cands[-1]["kickoff"] - start) / PICKS_PER_DAY + timedelta(seconds=1)
-    for i in range(PICKS_PER_DAY):
-        take([c for c in cands if start + i * window <= c["kickoff"] < start + (i + 1) * window])
-    while len(picks) < PICKS_PER_DAY and take(cands):
-        pass
-    return sorted(picks, key=lambda c: c["kickoff"]) if len(picks) == PICKS_PER_DAY else []
-
-
-def report(picks, now, added, total, fixtures_read, reason=""):
-    lines = [f"# Picks for {now.astimezone(MY_TZ):%A %d %B %Y}", ""]
-    if not picks:
-        lines.append("## No picks today")
-        if reason:
-            lines += ["", reason]
-    else:
-        lines += ["Bet home or away (12), one at a time. Times are South African.", ""]
-        lines += [f"{i}. **{p['kickoff']:%H:%M}** {p['home']} vs {p['away']} (estimated draw risk {p['risk']:.0%})"
-                  for i, p in enumerate(picks, 1)]
-        lines += ["", "**Copy into Gemini:**", "", "```",
-                  f"Set {len(picks)} alarms for today, with these labels:"]
-        lines += [f"{p['kickoff'] - timedelta(minutes=ALARM_MINUTES):%H:%M} - {p['home']} vs {p['away']}, "
-                  f"kickoff {p['kickoff']:%H:%M}" for p in picks]
-        lines += ["```", "", "Stop for the day if one draws."]
-    lines += ["", "---", f"Last run {now.astimezone(MY_TZ):%H:%M}. New results saved: {added}. "
-                         f"Total saved: {total}. Upcoming matches read: {fixtures_read}."]
-    return "\n".join(lines) + "\n"
-
-
-def main(now=None):
-    now = now or datetime.now(MY_TZ)
-    text = PASTE.read_text(encoding="utf-8") if PASTE.exists() else ""
-    results, fixtures = parse(text)
-    history = load_history()
-    added = add_results(history, results, now.astimezone(SITE_TZ).date().isoformat())
-    save_history(history)
-    picks = choose(candidates(history, fixtures, now))
-    reason = doubt(history)
-    if reason:
-        picks = []
-    REPORT.parent.mkdir(exist_ok=True)
-    REPORT.write_text(report(picks, now, added, len(history), len(fixtures), reason), encoding="utf-8")
-    print(REPORT.read_text(encoding="utf-8"))
-
-
-if __name__ == "__main__":
-    main()

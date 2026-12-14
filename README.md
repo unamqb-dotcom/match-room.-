@@ -7,15 +7,19 @@
 
 Results are remembered in `data/history.csv`, so you only need to paste each one once.
 
+## The AIs
+Gemini and GPT-OSS pick from the matches, read each other's reasons, then vote. The discussion is in the report.
+They need two secrets in GitHub (Settings, Secrets and variables, Actions): `GEMINI_API_KEY` and `GROQ_API_KEY`.
+
+To run without pasting again: Actions, Match Room Daily Predictions, Run workflow.
+
 ## Rules
-- 5 picks, or no picks that day.
+- 5 picks every day when enough upcoming matches fit.
 - No player more than 3 times.
-- Estimated draw risk under 14%.
-- Each player needs at least 10 saved games, one of them from the last 3 days.
-- Kickoffs at least 30 minutes apart, spread across the day where possible.
+- Kickoffs at least 30 minutes apart.
 - Stop for the day after a draw.
-- No picks if games rated this way have been drawing too often to break even.
+- The report says "Not safe" when past games have been drawing too often to break even.
 
-The draw risk is a rough estimate that hasn't been tested. At odds of 1.13, a bet only breaks even if the draw risk is under 11.5%.
+The draw risk is a rough estimate. At odds of 1.13, a bet only breaks even if the draw risk is under 11.5%. More AIs don't change that.
 
-Settings are at the top of `predict.py`.
+Settings are at the top of `predict.py` and `council.py`.
