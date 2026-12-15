@@ -49,18 +49,18 @@ date,time,home,away,source
 2026-12-14,09:20,Belgium (Flash),Switzerland (Gabriel),Qwen
 2026-12-14,10:50,Trabzonspor (Gabriel),Galatasaray (Flash),Qwen
 2026-12-14,12:05,Galatasaray (Flash),Trabzonspor (Gabriel),Qwen
-2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),Final vote
-2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Final vote
-2026-12-15,12:50,Switzerland (Gabriel),France (Cezar),Final vote
-2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),Program alone
-2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Program alone
-2026-12-15,10:20,Lyon (Gabriel),Lille (Cezar),Program alone
 2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Gemini
 2026-12-15,10:20,Lyon (Gabriel),Lille (Cezar),Gemini
 2026-12-15,12:50,Switzerland (Gabriel),France (Cezar),Gemini
+2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),Final vote
+2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Final vote
+2026-12-15,10:00,Flamengo (Kai),Fluminense (Beckham),Final vote
+2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),Program alone
+2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Program alone
+2026-12-15,10:00,Flamengo (Kai),Fluminense (Beckham),Program alone
 2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),GPT-OSS
 2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),GPT-OSS
-2026-12-15,12:50,Switzerland (Gabriel),France (Cezar),GPT-OSS
+2026-12-15,10:20,Lyon (Gabriel),Lille (Cezar),GPT-OSS
 2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),Qwen
 2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Qwen
 2026-12-15,10:20,Lyon (Gabriel),Lille (Cezar),Qwen
