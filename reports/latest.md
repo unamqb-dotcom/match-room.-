@@ -1,45 +1,28 @@
-# Picks for Monday 14 December 2026
+# Picks for Tuesday 15 December 2026
 
-**Not safe.** In 1758 past games rated safe enough, 14.3% still drew. At odds of 1.13 it must be under 11.5% to break even.
+**Not safe.** In 1886 past games rated safe enough, 14.2% still drew. At odds of 1.13 it must be under 11.5% to break even.
 
 Bet home or away (12), one at a time. Times are South African.
 
-1. **07:50** Germany (Felix) vs Argentina (Kaizen) (chosen by: Gemini + GPT-OSS; estimated draw risk 8%)
-    - Gemini: Both players have zero recent draws and only 1 draw in 20 meetings.
-    - GPT-OSS: low draw estimate, strong home
-2. **08:45** Real Madrid (Haidan) vs Bayern Munich (Beckham) (chosen by: program only, no AI chose it; estimated draw risk 10%)
-3. **09:20** Switzerland (Gabriel) vs France (Cezar) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 6%)
-    - Gemini: Lowest 6% estimate, zero draws in 20 head-to-head, and Cezar has zero recent draws.
-    - GPT-OSS: home strong, away zero draws
-    - Qwen: Lowest 6% estimate, zero H2H draws, strong form gap.
-4. **10:00** Bayern Munich (Beckham) vs Real Madrid (Haidan) (chosen by: program only, no AI chose it; estimated draw risk 10%)
-5. **10:35** France (Cezar) vs Switzerland (Gabriel) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 6%)
-    - Gemini: Six percent draw estimate, 0 draws in 20 meetings, Cezar drawless in ten.
-    - GPT-OSS: home poor, away dominant
-    - Qwen: Lowest 6% estimate, zero H2H draws, strong form gap.
-6. **11:30** Marseille (Haidan) vs Lens (Beckham) (chosen by: program only, no AI chose it; estimated draw risk 10%)
-7. **12:05** Trabzonspor (Gabriel) vs Besiktas (Cezar) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 6%)
-    - Gemini: Tied for lowest 6% estimate with zero draws across 20 head-to-head encounters.
-    - GPT-OSS: home strong, away zero draws
-    - Qwen: Lowest 6% estimate, zero H2H draws, strong form gap.
-8. **16:35** Como (Spartan) vs Real Madrid (Kai) (chosen by: program only, no AI chose it; estimated draw risk 9%)
-9. **17:50** Real Madrid (Kai) vs Como (Spartan) (chosen by: program only, no AI chose it; estimated draw risk 9%)
-10. **19:20** Monaco (Spartan) vs Lille (Kai) (chosen by: program only, no AI chose it; estimated draw risk 9%)
+1. **08:35** Como (Gabriel) vs Real Madrid (Cezar) (chosen by: GPT-OSS + Qwen; estimated draw risk 5%)
+    - GPT-OSS: 5% draw, strong home vs weak away
+    - Qwen: 5% draw rate; clear home form advantage; zero H2H draws.
+2. **09:50** Real Madrid (Cezar) vs Como (Gabriel) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 5%)
+    - Gemini: Lowest draw estimate at 5% and zero draws in 20 head-to-head games.
+    - GPT-OSS: 5% draw, away team dominates
+    - Qwen: 5% draw rate; away team strong form; zero H2H draws.
+3. **13:50** Switzerland (Gabriel) vs France (Cezar) (chosen by: Gemini + GPT-OSS + Qwen; estimated draw risk 5%)
+    - Gemini: Program projects just 5% draw chance; head-to-head history has zero draws.
+    - GPT-OSS: 5% draw, zero H2H draws
+    - Qwen: 5% draw rate; home strong vs weak away; zero H2H draws.
 
 **Copy into Gemini:**
 
 ```
-Set 10 alarms for today, with these labels:
-07:40 - Germany (Felix) vs Argentina (Kaizen), kickoff 07:50
-08:35 - Real Madrid (Haidan) vs Bayern Munich (Beckham), kickoff 08:45
-09:10 - Switzerland (Gabriel) vs France (Cezar), kickoff 09:20
-09:50 - Bayern Munich (Beckham) vs Real Madrid (Haidan), kickoff 10:00
-10:25 - France (Cezar) vs Switzerland (Gabriel), kickoff 10:35
-11:20 - Marseille (Haidan) vs Lens (Beckham), kickoff 11:30
-11:55 - Trabzonspor (Gabriel) vs Besiktas (Cezar), kickoff 12:05
-16:25 - Como (Spartan) vs Real Madrid (Kai), kickoff 16:35
-17:40 - Real Madrid (Kai) vs Como (Spartan), kickoff 17:50
-19:10 - Monaco (Spartan) vs Lille (Kai), kickoff 19:20
+Set 3 alarms for today, with these labels:
+08:25 - Como (Gabriel) vs Real Madrid (Cezar), kickoff 08:35
+09:40 - Real Madrid (Cezar) vs Como (Gabriel), kickoff 09:50
+13:40 - Switzerland (Gabriel) vs France (Cezar), kickoff 13:50
 ```
 
 Stop for the day if one draws.
@@ -48,32 +31,32 @@ Stop for the day if one draws.
 
 | Who | Right | Checked | Accuracy | Waiting for results |
 |---|---|---|---|---|
-| Final vote | 8 | 8 | 100.0% | 2 |
-| Program alone | 8 | 8 | 100.0% | 2 |
-| Gemini | 8 | 10 | 80.0% | 0 |
-| GPT-OSS | 8 | 10 | 80.0% | 0 |
-| Qwen | 8 | 10 | 80.0% | 0 |
+| Final vote | 8 | 8 | 100.0% | 5 |
+| Program alone | 8 | 8 | 100.0% | 5 |
+| Gemini | 8 | 10 | 80.0% | 3 |
+| GPT-OSS | 8 | 10 | 80.0% | 3 |
+| Qwen | 8 | 10 | 80.0% | 3 |
 
-For comparison: any match at random avoids a draw 84.4% of the time. Breaking even at odds 1.13 needs 88.5%.
+For comparison: any match at random avoids a draw 84.5% of the time. Breaking even at odds 1.13 needs 88.5%.
 
 ## Discussion
 
 ### Round 1
 
-**Gemini:** Gabriel against Cezar offers the strongest profile today, combining the lowest 6% draw estimate with zero draws in 20 head-to-head meetings and Cezar having zero draws recently. Gabriel facing Flash also stands out with zero draws in 20 meetings and a 7% draw estimate. However, eSoccer results can be volatile, and repeated fixtures between the same players mean an unexpected draw could quickly break a streak.
+**Gemini:** Gabriel against Cezar offers the strongest value, featuring a minimal 5% draw estimate and zero draws in 20 encounters. Alexis and Noah are also highly attractive since neither player drew in their last 10 games. I am somewhat skeptical of Beckham and Pascal due to heavy goal conceding that can occasionally lead to surprise high-scoring stalemates, but the data still strongly favors decisive outcomes.
 
-**GPT-OSS:** All matches with the lowest draw estimate (6%) are equally unlikely to end level; I list them by strongest home form.
+**GPT-OSS:** Few matches have very low draw risk; I selected the 5% games respecting the three‑per‑player limit and kept at least 30 minutes between kickoff times.
 
-**Qwen:** Ranks rely on low program draw estimates and zero-0 H2H draws. I doubt the total absence of draws in eSoccer is realistic; these picks are statistically best, not guaranteed. Top 10 selected.
+**Qwen:** Top picks prioritize 5% draw rates with clean H2H records. I avoid matches with high draw estimates (11%) or balanced teams. Note: Sample sizes for some H2H are small (6 games), so I rely heavily on the program's low percentage and form gaps.
 
 ### Round 2
 
-**Gemini:** I agree with GPT-OSS and Qwen that Gabriel against Cezar provides the safest floor with a 6% estimate and zero draws in 20 meetings. However, I disagree with limiting selections to six or ten; expanding to Gabriel versus Flash (7%) and Felix against Kaizen adds viable depth. Still, I doubt zero-draw streaks remain unbreakable when identical player pairings repeat throughout the day.
+**GPT-OSS:** I agree with Gemini and Qwen on the value of the 5% games, but I limit Cezar to three picks and avoid the 10‑%/11‑% matches they favour. I also respect the 30‑minute spacing and three‑per‑player rule.
 
-**GPT-OSS:** I agree with Gemini and Qwen that the 6% draw matches are strongest, but I prioritize home teams with the best recent form and goal difference. I exclude 6% games where the home side is weak (e.g., 28) and include a few 7% games where the home team is dominant.
-
-**Qwen:** Agree with Qwen and GPT-OSS prioritizing the 6% draw estimate and zero H2H draws. Disagree with Gemini's inclusion of 8-11% matches when clearly superior 6% options exist. I doubt zero-draw streaks remain statistically safe long-term, but currently they are the best signal. The top 6 picks are all 6% estimated, high confidence non-draws.
-
+- Gemini did not answer in round 2 (The read operation timed out)
+- Qwen did not answer in round 2 (error 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9sf2gf1ee5aa4jrpgf3sp4b` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested )
+- Mistral is not connected yet (add the MISTRAL_API_KEY secret).
+- OpenRouter is not connected yet (add the OPENROUTER_API_KEY secret).
 
 ---
-Last run 07:28. New results saved: 0. Total saved: 4524. Upcoming matches read: 276.
+Last run 07:59. New results saved: 0. Total saved: 4788. Upcoming matches read: 256.
