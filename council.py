@@ -3,6 +3,7 @@ import csv
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -28,15 +29,15 @@ Say honestly what you doubt, including if none of the matches looks good.
 Reply with JSON only: {{"comment": "your view in under 80 words, plain English", "picks": [{{"id": 1, "why": "under 15 words"}}]}}"""
 
 
-def post(url, headers, body):
+def post(url, headers, body, timeout=90):
     request = urllib.request.Request(url, json.dumps(body).encode(), {
         "Content-Type": "application/json", "User-Agent": "match-room-predictor", **headers})
     for attempt in (1, 2, 3):
         try:
-            with urllib.request.urlopen(request, timeout=120) as response:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
                 return json.load(response)
         except (TimeoutError, urllib.error.URLError) as error:   # slow or dropped connection
-            if attempt == 3:
+            if attempt == 2:
                 raise RuntimeError(f"connection problem: {error}")
             time.sleep(10)
         except urllib.error.HTTPError as error:
@@ -46,12 +47,33 @@ def post(url, headers, body):
             time.sleep(65)
 
 
-def gemini(prompt, key):
-    data = post(GEMINI_URL, {"x-goog-api-key": key}, {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json"}})
+def first_working(attempts):
+    """Try each way of asking in turn; the next one is used when one fails."""
+    errors = []
+    for ask in attempts:
+        try:
+            return ask()
+        except Exception as error:
+            errors.append(str(error))
+    raise RuntimeError(" | ".join(errors))
+
+
+def gemini_ask(model, prompt, key, thinking):
+    config = {"responseMimeType": "application/json"}
+    if thinking:   # Gemini 3.8 thinks at "medium" by default, which can be too slow
+        config["thinkingConfig"] = {"thinkingLevel": thinking}
+    data = post(GEMINI_URL.replace("gemini-3.8-flash", model), {"x-goog-api-key": key}, {
+        "contents": [{"parts": [{"text": prompt}]}], "generationConfig": config})
     parts = data["candidates"][0]["content"]["parts"]
     return "".join(x.get("text", "") for x in parts if not x.get("thought"))
+
+
+def gemini(prompt, key):
+    return first_working([
+        lambda: gemini_ask("gemini-3.8-flash", prompt, key, "low"),
+        lambda: gemini_ask("gemini-3.8-flash", prompt, key, None),
+        lambda: gemini_ask("gemini-3.6-flash", prompt, key, None),
+        lambda: gemini_ask("gemini-3.5-flash-lite", prompt, key, None)])
 
 
 def groq(model, prompt, key, tokens=3000, **extra):
@@ -65,7 +87,8 @@ def groq(model, prompt, key, tokens=3000, **extra):
 
 
 def gpt_oss(prompt, key):
-    return groq("openai/gpt-oss-120b", prompt, key)
+    return first_working([lambda: groq("openai/gpt-oss-120b", prompt, key),
+                          lambda: groq("openai/gpt-oss-20b", prompt, key)])
 
 
 def qwen(prompt, key):
@@ -277,11 +300,17 @@ def main(now=None):
         matches = [describe(i, c, history) for i, c in enumerate(shortlist, 1)]
         answers, talk, problems = discuss(matches, len(shortlist))
     final = vote(shortlist, answers)
+    connected = any(os.environ.get(env, "").strip() for _, _, env in AIS)
+    failed = bool(shortlist and connected and not answers)
     scores = scorecard(save_picks(final, shortlist, answers, now), history)
     p.REPORT.parent.mkdir(exist_ok=True)
-    p.REPORT.write_text(report(final, talk, problems, p.doubt(history), now, added, len(history),
-                               len(fixtures), scores), encoding="utf-8")
-    print(p.REPORT.read_text(encoding="utf-8"))
+    text = report(final, talk, problems, p.doubt(history), now, added, len(history), len(fixtures), scores)
+    if failed:
+        text = text.replace("\n", "\n**ERROR: no AI answered, so these picks are the program's alone.**\n", 1)
+    p.REPORT.write_text(text, encoding="utf-8")
+    print(text)
+    if failed:
+        sys.exit(1)   # shows a red cross on GitHub
 
 
 if __name__ == "__main__":
