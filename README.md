@@ -15,7 +15,7 @@ To run without pasting again: Actions, Match Room Daily Predictions, Run workflo
 
 ## Rules
 - 3 picks every day when enough upcoming matches fit.
-- No player more than 3 times.
+- No player more than 2 times.
 - Kickoffs at least 30 minutes apart.
 - Stop for the day after a draw.
 - The report says "Not safe" when past games have been drawing too often to break even.

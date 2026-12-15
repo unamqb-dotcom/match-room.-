@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 # Settings
 PICKS_PER_DAY = 3
-MAX_PER_PLAYER = 3
+MAX_PER_PLAYER = 2
 MAX_DRAW_RISK = 0.14    # only used to measure the track record
 MIN_GAMES = 10          # per player, before a match can be picked
 FRESH_DAYS = 3          # each player needs a result this recent
