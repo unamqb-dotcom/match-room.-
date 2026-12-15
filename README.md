@@ -8,13 +8,13 @@
 Results are remembered in `data/history.csv`, so you only need to paste each one once.
 
 ## The AIs
-Gemini, GPT-OSS and Qwen (the last two share the Groq key) pick from the matches, read each other's reasons, then vote. The discussion is in the report.
-They need two secrets in GitHub (Settings, Secrets and variables, Actions): `GEMINI_API_KEY` and `GROQ_API_KEY`.
+Gemini, GPT-OSS, Qwen, Mistral and OpenRouter pick from the matches, read each other's reasons, then vote. The discussion is in the report.
+GPT-OSS and Qwen share the Groq key, and OpenRouter uses whichever free model it has available. They need four secrets in GitHub (Settings, Secrets and variables, Actions): `GEMINI_API_KEY`, `GROQ_API_KEY`, `MISTRAL_API_KEY` and `OPENROUTER_API_KEY`.
 
 To run without pasting again: Actions, Match Room Daily Predictions, Run workflow.
 
 ## Rules
-- 10 picks every day when enough upcoming matches fit.
+- 3 picks every day when enough upcoming matches fit.
 - No player more than 3 times.
 - Kickoffs at least 30 minutes apart.
 - Stop for the day after a draw.

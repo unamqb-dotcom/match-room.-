@@ -4465,6 +4465,32 @@ date,time,home,away,home_goals,away_goals
 2026-12-13,23:45,Spain (Odin),Switzerland (Andrew),1,3
 2026-12-13,23:50,Borussia Dortmund (Dexter),Napoli (Gael),3,1
 2026-12-13,23:50,Real Madrid (Kaizen),Manchester City (Iron),6,4
+2026-12-14,00:00,Como (Andrew),Inter (Dominic),3,3
+2026-12-14,00:00,Juventus (Matrix),Milan (Dexter),5,2
+2026-12-14,00:05,Club Brugge (Kaizen),Atletico Madrid (George),2,4
+2026-12-14,00:05,Real Madrid (Iron),Como (Felix),1,5
+2026-12-14,00:15,Como (Andrew),Bologna (Eric),3,1
+2026-12-14,00:15,Inter (Dominic),Milan (Dexter),4,0
+2026-12-14,00:20,Club Brugge (Kaizen),Barcelona (Gael),5,5
+2026-12-14,00:20,Real Madrid (Iron),Atletico Madrid (George),3,3
+2026-12-14,00:30,Bologna (Eric),Milan (Dexter),3,2
+2026-12-14,00:30,Inter (Dominic),Juventus (Matrix),0,8
+2026-12-14,00:35,Barcelona (Gael),Atletico Madrid (George),5,4
+2026-12-14,00:35,Club Brugge (Kaizen),Como (Felix),2,4
+2026-12-14,00:45,Bologna (Eric),Inter (Dominic),7,6
+2026-12-14,00:45,Como (Andrew),Juventus (Matrix),2,3
+2026-12-14,00:50,Barcelona (Gael),Real Madrid (Iron),4,3
+2026-12-14,00:50,Como (Felix),Atletico Madrid (George),4,3
+2026-12-14,01:00,Bologna (Eric),Juventus (Matrix),2,3
+2026-12-14,01:00,Milan (Dexter),Como (Andrew),1,1
+2026-12-14,01:05,Club Brugge (Kaizen),Real Madrid (Iron),2,3
+2026-12-14,01:05,Como (Felix),Barcelona (Gael),2,4
+2026-12-14,01:15,Inter (Dominic),Como (Andrew),3,2
+2026-12-14,01:15,Milan (Dexter),Juventus (Matrix),4,7
+2026-12-14,01:20,Atletico Madrid (George),Club Brugge (Kaizen),3,3
+2026-12-14,01:20,Como (Felix),Real Madrid (Iron),6,2
+2026-12-14,01:35,Atletico Madrid (George),Real Madrid (Iron),2,3
+2026-12-14,01:35,Barcelona (Gael),Club Brugge (Kaizen),2,4
 2026-12-14,01:45,Lyon (Eduardo),Marseille (Odin),2,1
 2026-12-14,01:45,Strasbourg (Andrew),Lille (Alexis),1,4
 2026-12-14,02:00,Monaco (Maverick),Lille (Alexis),3,5
@@ -4683,3 +4709,81 @@ date,time,home,away,home_goals,away_goals
 2026-12-14,16:00,Spain (Lorenzo),Belgium (Maverick),3,1
 2026-12-14,16:05,Como (Spartan),Borussia Dortmund (Nathan),7,3
 2026-12-14,16:05,Manchester City (William),Napoli (Oliver),4,5
+2026-12-15,01:45,Croatia (Eric),Argentina (Andrew),6,4
+2026-12-15,01:45,Germany (Dexter),Spain (Dominic),5,6
+2026-12-15,02:00,England (Matrix),Spain (Dominic),2,2
+2026-12-15,02:00,Germany (Dexter),Croatia (Eric),2,4
+2026-12-15,02:05,Chelsea (Felix),Brighton (Kaizen),3,5
+2026-12-15,02:05,Leeds (George),Ipswich (Gael),3,5
+2026-12-15,02:15,England (Matrix),Argentina (Andrew),3,2
+2026-12-15,02:15,Spain (Dominic),Croatia (Eric),7,4
+2026-12-15,02:20,Bournemouth (Iron),Ipswich (Gael),4,3
+2026-12-15,02:20,Leeds (George),Chelsea (Felix),6,7
+2026-12-15,02:30,Argentina (Andrew),Germany (Dexter),4,1
+2026-12-15,02:30,England (Matrix),Croatia (Eric),5,2
+2026-12-15,02:35,Bournemouth (Iron),Brighton (Kaizen),4,3
+2026-12-15,02:35,Ipswich (Gael),Chelsea (Felix),3,5
+2026-12-15,02:45,Argentina (Andrew),Spain (Dominic),8,1
+2026-12-15,02:45,England (Matrix),Germany (Dexter),6,2
+2026-12-15,02:50,Bournemouth (Iron),Chelsea (Felix),4,6
+2026-12-15,02:50,Brighton (Kaizen),Leeds (George),2,3
+2026-12-15,03:00,Argentina (Andrew),Croatia (Eric),5,5
+2026-12-15,03:00,Spain (Dominic),Germany (Dexter),2,5
+2026-12-15,03:05,Bournemouth (Iron),Leeds (George),2,4
+2026-12-15,03:05,Brighton (Kaizen),Ipswich (Gael),5,4
+2026-12-15,03:15,Croatia (Eric),Germany (Dexter),3,3
+2026-12-15,03:15,Spain (Dominic),England (Matrix),1,8
+2026-12-15,03:20,Brighton (Kaizen),Chelsea (Felix),5,5
+2026-12-15,03:20,Ipswich (Gael),Leeds (George),6,4
+2026-12-15,03:30,Argentina (Andrew),England (Matrix),2,2
+2026-12-15,03:30,Croatia (Eric),Spain (Dominic),5,3
+2026-12-15,03:35,Chelsea (Felix),Leeds (George),1,2
+2026-12-15,03:35,Ipswich (Gael),Bournemouth (Iron),5,1
+2026-12-15,03:45,Croatia (Eric),England (Matrix),3,4
+2026-12-15,03:45,Germany (Dexter),Argentina (Andrew),4,1
+2026-12-15,03:50,Brighton (Kaizen),Bournemouth (Iron),8,8
+2026-12-15,03:50,Chelsea (Felix),Ipswich (Gael),4,6
+2026-12-15,04:00,Germany (Dexter),England (Matrix),8,6
+2026-12-15,04:00,Spain (Dominic),Argentina (Andrew),1,2
+2026-12-15,04:05,Chelsea (Felix),Bournemouth (Iron),7,5
+2026-12-15,04:05,Leeds (George),Brighton (Kaizen),2,3
+2026-12-15,04:15,Como (Dexter),Borussia Dortmund (Dominic),6,3
+2026-12-15,04:15,Napoli (Eric),Roma (Andrew),4,6
+2026-12-15,04:20,Ipswich (Gael),Brighton (Kaizen),4,7
+2026-12-15,04:20,Leeds (George),Bournemouth (Iron),5,1
+2026-12-15,04:30,Club Brugge (Matrix),Borussia Dortmund (Dominic),4,1
+2026-12-15,04:30,Como (Dexter),Napoli (Eric),1,2
+2026-12-15,04:35,Croatia (Felix),Argentina (Kaizen),5,6
+2026-12-15,04:35,France (George),Germany (Gael),5,3
+2026-12-15,04:45,Borussia Dortmund (Dominic),Napoli (Eric),3,2
+2026-12-15,04:45,Club Brugge (Matrix),Roma (Andrew),4,2
+2026-12-15,04:50,France (George),Croatia (Felix),2,3
+2026-12-15,04:50,Switzerland (Iron),Germany (Gael),4,3
+2026-12-15,05:00,Club Brugge (Matrix),Napoli (Eric),2,4
+2026-12-15,05:00,Roma (Andrew),Como (Dexter),3,1
+2026-12-15,05:05,Germany (Gael),Croatia (Felix),5,5
+2026-12-15,05:05,Switzerland (Iron),Argentina (Kaizen),5,4
+2026-12-15,05:15,Club Brugge (Matrix),Como (Dexter),3,3
+2026-12-15,05:15,Roma (Andrew),Borussia Dortmund (Dominic),4,2
+2026-12-15,05:20,Argentina (Kaizen),France (George),3,6
+2026-12-15,05:20,Switzerland (Iron),Croatia (Felix),4,1
+2026-12-15,05:30,Borussia Dortmund (Dominic),Como (Dexter),3,2
+2026-12-15,05:30,Roma (Andrew),Napoli (Eric),2,3
+2026-12-15,05:35,Argentina (Kaizen),Germany (Gael),6,3
+2026-12-15,05:35,Switzerland (Iron),France (George),2,3
+2026-12-15,05:45,Borussia Dortmund (Dominic),Club Brugge (Matrix),5,9
+2026-12-15,05:45,Napoli (Eric),Como (Dexter),2,2
+2026-12-15,05:50,Argentina (Kaizen),Croatia (Felix),5,4
+2026-12-15,05:50,Germany (Gael),France (George),5,4
+2026-12-15,06:00,Napoli (Eric),Borussia Dortmund (Dominic),3,2
+2026-12-15,06:00,Roma (Andrew),Club Brugge (Matrix),3,6
+2026-12-15,06:05,Croatia (Felix),France (George),2,3
+2026-12-15,06:05,Germany (Gael),Switzerland (Iron),4,2
+2026-12-15,06:15,Como (Dexter),Roma (Andrew),4,2
+2026-12-15,06:15,Napoli (Eric),Club Brugge (Matrix),5,4
+2026-12-15,06:20,Argentina (Kaizen),Switzerland (Iron),5,3
+2026-12-15,06:20,Croatia (Felix),Germany (Gael),8,9
+2026-12-15,06:30,Borussia Dortmund (Dominic),Roma (Andrew),4,2
+2026-12-15,06:30,Como (Dexter),Club Brugge (Matrix),1,4
+2026-12-15,06:35,Croatia (Felix),Switzerland (Iron),3,5
+2026-12-15,06:35,France (George),Argentina (Kaizen),7,3

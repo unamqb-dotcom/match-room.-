@@ -1,4 +1,4 @@
-"""Gemini, GPT-OSS and Qwen each pick matches, read each other's reasons, then vote."""
+"""Five free AIs each pick matches, read each other's reasons, then vote."""
 import csv
 import json
 import os
@@ -18,6 +18,8 @@ PICK_FIELDS = ["date", "time", "home", "away", "source"]
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions"
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 RULES = f"""You are one of several advisers on eSoccer (FIFA) matches. The bet is "home or away": it loses only if the match is a draw.
 Choose the matches least likely to draw. Rank up to {RANKED}, best first. Use only the data given; do not invent facts.
@@ -66,7 +68,22 @@ def qwen(prompt, key):
     return groq("qwen/qwen3.8-27b", prompt, key, reasoning_effort="none")
 
 
-AIS = [("Gemini", gemini, "GEMINI_API_KEY"), ("GPT-OSS", gpt_oss, "GROQ_API_KEY"), ("Qwen", qwen, "GROQ_API_KEY")]
+def chat(url, model, prompt, key, **extra):
+    data = post(url, {"Authorization": f"Bearer {key}"}, {
+        "model": model, "messages": [{"role": "user", "content": prompt}], **extra})
+    return data["choices"][0]["message"]["content"]
+
+
+def mistral(prompt, key):
+    return chat(MISTRAL_URL, "mistral-small-latest", prompt, key, response_format={"type": "json_object"})
+
+
+def openrouter(prompt, key):
+    return chat(OPENROUTER_URL, "openrouter/free", prompt, key)   # any free model it has available
+
+
+AIS = [("Mistral", mistral, "MISTRAL_API_KEY"), ("OpenRouter", openrouter, "OPENROUTER_API_KEY"),
+       ("Gemini", gemini, "GEMINI_API_KEY"), ("GPT-OSS", gpt_oss, "GROQ_API_KEY"), ("Qwen", qwen, "GROQ_API_KEY")]
 
 
 def form(history, name):
@@ -119,7 +136,7 @@ def discuss(matches, count):
                 continue
             prompt = f"{RULES}\n\nYou are {name}.\n\nMatches:\n{table}"
             if round_no == 2:
-                said = {who: f"{comment} Picks: " + "; ".join(f"{i} ({why})" for i, why in picks)
+                said = {who: f"{comment} Picks: " + "; ".join(f"{i} ({why})" if n < 5 else str(i) for n, (i, why) in enumerate(picks))
                         for who, (comment, picks) in first.items()}
                 others = "\n".join(f"{who} said: {text}" for who, text in said.items() if who != name)
                 prompt += (f"\n\nYour own first answer: {said[name]}\n\nThe other advisers:\n{others}\n\n"
@@ -162,7 +179,7 @@ def vote(shortlist, answers):
 
 
 def save_picks(final, shortlist, answers, now):
-    """Keep the first list of the day from each source, so later runs can't rewrite it."""
+    """Save each source's picks. Once one of them has kicked off, later runs can't change that list."""
     rows = []
     if PICKS.exists():
         with PICKS.open(newline="", encoding="utf-8") as f:
@@ -171,9 +188,11 @@ def save_picks(final, shortlist, answers, now):
     sources.update({name: [shortlist[i - 1] for i, _ in picks[:p.PICKS_PER_DAY]]
                     for name, (_, picks) in answers.items()})
     today = now.astimezone(p.SITE_TZ).date().isoformat()
-    saved = {(r["date"], r["source"]) for r in rows}
+    clock = f"{now.astimezone(p.SITE_TZ):%H:%M}"
     for source, chosen in sources.items():
-        if answers and (today, source) not in saved:
+        mine = [r for r in rows if (r["date"], r["source"]) == (today, source)]
+        if answers and chosen and all(r["time"] > clock for r in mine):
+            rows = [r for r in rows if r not in mine]
             rows += [{"date": today, "time": f"{c['kickoff'].astimezone(p.SITE_TZ):%H:%M}",
                       "home": c["home"], "away": c["away"], "source": source} for c in chosen]
     PICKS.parent.mkdir(exist_ok=True)
