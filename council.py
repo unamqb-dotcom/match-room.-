@@ -35,6 +35,10 @@ def post(url, headers, body):
         try:
             with urllib.request.urlopen(request, timeout=120) as response:
                 return json.load(response)
+        except (TimeoutError, urllib.error.URLError) as error:   # slow or dropped connection
+            if attempt == 3:
+                raise RuntimeError(f"connection problem: {error}")
+            time.sleep(10)
         except urllib.error.HTTPError as error:
             # free plans limit requests per minute, and busy servers answer 5xx
             if attempt == 3 or (error.code != 429 and error.code < 500):
@@ -50,13 +54,13 @@ def gemini(prompt, key):
     return "".join(x.get("text", "") for x in parts if not x.get("thought"))
 
 
-def groq(model, prompt, key, **extra):
+def groq(model, prompt, key, tokens=3000, **extra):
     data = post(GROQ_URL, {"Authorization": f"Bearer {key}"}, {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "response_format": {"type": "json_object"},
         "reasoning_effort": "low",
-        "max_completion_tokens": 3000, **extra})
+        "max_completion_tokens": tokens, **extra})
     return data["choices"][0]["message"]["content"]
 
 
@@ -65,7 +69,7 @@ def gpt_oss(prompt, key):
 
 
 def qwen(prompt, key):
-    return groq("qwen/qwen3.8-27b", prompt, key, reasoning_effort="none")
+    return groq("qwen/qwen3.8-27b", prompt, key, tokens=900, reasoning_effort="none")   # its free plan allows 1000 output tokens a minute
 
 
 def chat(url, model, prompt, key, **extra):
