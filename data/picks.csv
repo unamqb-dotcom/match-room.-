@@ -64,3 +64,21 @@ date,time,home,away,source
 2026-12-15,07:35,Como (Gabriel),Real Madrid (Cezar),Qwen
 2026-12-15,08:50,Real Madrid (Cezar),Como (Gabriel),Qwen
 2026-12-15,10:20,Lyon (Gabriel),Lille (Cezar),Qwen
+2026-12-18,07:15,Germany (Cezar),Italy (Leonardo),Final vote
+2026-12-18,08:00,Argentina (Gabriel),Germany (Cezar),Final vote
+2026-12-18,15:50,Manchester United (Iron),Arsenal (Nathan),Final vote
+2026-12-18,08:00,Argentina (Gabriel),Germany (Cezar),Program alone
+2026-12-18,15:15,Manchester City (Lorenzo),Everton (Maverick),Program alone
+2026-12-18,16:30,Everton (Maverick),Manchester City (Lorenzo),Program alone
+2026-12-18,07:15,Germany (Cezar),Italy (Leonardo),OpenRouter
+2026-12-18,07:35,Borussia Dortmund (Pascal),Roma (Spartan),OpenRouter
+2026-12-18,08:00,Argentina (Gabriel),Germany (Cezar),OpenRouter
+2026-12-18,15:15,Manchester City (Lorenzo),Everton (Maverick),Gemini
+2026-12-18,16:30,Everton (Maverick),Manchester City (Lorenzo),Gemini
+2026-12-18,08:00,Argentina (Gabriel),Germany (Cezar),Gemini
+2026-12-18,15:15,Manchester City (Lorenzo),Everton (Maverick),GPT-OSS
+2026-12-18,20:30,Napoli (Lorenzo),Manchester City (Maverick),GPT-OSS
+2026-12-18,15:50,Manchester United (Iron),Arsenal (Nathan),GPT-OSS
+2026-12-18,07:15,Germany (Cezar),Italy (Leonardo),Qwen
+2026-12-18,07:35,Borussia Dortmund (Pascal),Roma (Spartan),Qwen
+2026-12-18,08:00,Argentina (Gabriel),Germany (Cezar),Qwen
