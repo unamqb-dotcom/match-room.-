@@ -4787,3 +4787,717 @@ date,time,home,away,home_goals,away_goals
 2026-12-15,06:30,Como (Dexter),Club Brugge (Matrix),1,4
 2026-12-15,06:35,Croatia (Felix),Switzerland (Iron),3,5
 2026-12-15,06:35,France (George),Argentina (Kaizen),7,3
+2026-12-16,00:00,Argentina (Panther),USA (Andrew),5,2
+2026-12-16,00:00,Colombia (Odin),Mexico (Eric),3,2
+2026-12-16,00:05,Benfica (George),Hoffenheim (Dexter),2,4
+2026-12-16,00:05,Lyon (Gael),Bayer Leverkusen (Kaizen),2,3
+2026-12-16,00:15,Colombia (Odin),Uruguay (Matrix),1,6
+2026-12-16,00:15,Mexico (Eric),USA (Andrew),3,1
+2026-12-16,00:20,Benfica (George),Bayer Leverkusen (Kaizen),3,3
+2026-12-16,00:20,Lyon (Gael),Juventus (Sebastian),4,4
+2026-12-16,00:30,Mexico (Eric),Argentina (Panther),4,5
+2026-12-16,00:30,Uruguay (Matrix),USA (Andrew),4,0
+2026-12-16,00:35,Juventus (Sebastian),Bayer Leverkusen (Kaizen),2,6
+2026-12-16,00:35,Lyon (Gael),Hoffenheim (Dexter),3,4
+2026-12-16,00:45,Colombia (Odin),Argentina (Panther),1,2
+2026-12-16,00:45,Uruguay (Matrix),Mexico (Eric),8,5
+2026-12-16,00:50,Hoffenheim (Dexter),Bayer Leverkusen (Kaizen),2,3
+2026-12-16,00:50,Juventus (Sebastian),Benfica (George),3,3
+2026-12-16,01:00,Uruguay (Matrix),Argentina (Panther),5,2
+2026-12-16,01:00,USA (Andrew),Colombia (Odin),2,3
+2026-12-16,01:05,Hoffenheim (Dexter),Juventus (Sebastian),1,3
+2026-12-16,01:05,Lyon (Gael),Benfica (George),3,3
+2026-12-16,01:15,Mexico (Eric),Colombia (Odin),1,3
+2026-12-16,01:15,USA (Andrew),Argentina (Panther),5,4
+2026-12-16,01:20,Bayer Leverkusen (Kaizen),Lyon (Gael),3,5
+2026-12-16,01:20,Hoffenheim (Dexter),Benfica (George),3,3
+2026-12-16,01:35,Bayer Leverkusen (Kaizen),Benfica (George),3,4
+2026-12-16,01:35,Juventus (Sebastian),Lyon (Gael),5,5
+2026-12-16,07:00,Atletico Madrid (Noah),Athletic Bilbao (Cleo),3,5
+2026-12-16,07:00,Barcelona (Leonardo),Real Betis (Gabriel),2,4
+2026-12-16,07:15,Barcelona (Leonardo),Atletico Madrid (Noah),2,3
+2026-12-16,07:15,Real Sociedad (Flash),Real Betis (Gabriel),3,1
+2026-12-16,07:20,Barcelona (Beckham),Roma (Pascal),4,3
+2026-12-16,07:20,Bayern Munich (Alexander),Liverpool (Cezar),3,3
+2026-12-16,07:30,Real Betis (Gabriel),Atletico Madrid (Noah),2,4
+2026-12-16,07:30,Real Sociedad (Flash),Athletic Bilbao (Cleo),1,1
+2026-12-16,07:35,Bayern Munich (Alexander),Barcelona (Beckham),1,2
+2026-12-16,07:35,Borussia Dortmund (Oliver),Liverpool (Cezar),2,2
+2026-12-16,07:45,Athletic Bilbao (Cleo),Barcelona (Leonardo),4,3
+2026-12-16,07:45,Real Sociedad (Flash),Atletico Madrid (Noah),4,3
+2026-12-16,07:50,Borussia Dortmund (Oliver),Roma (Pascal),7,4
+2026-12-16,07:50,Liverpool (Cezar),Barcelona (Beckham),2,3
+2026-12-16,08:00,Athletic Bilbao (Cleo),Real Betis (Gabriel),1,3
+2026-12-16,08:00,Real Sociedad (Flash),Barcelona (Leonardo),1,4
+2026-12-16,08:05,Borussia Dortmund (Oliver),Barcelona (Beckham),5,4
+2026-12-16,08:05,Roma (Pascal),Bayern Munich (Alexander),6,5
+2026-12-16,08:15,Athletic Bilbao (Cleo),Atletico Madrid (Noah),1,1
+2026-12-16,08:15,Real Betis (Gabriel),Barcelona (Leonardo),6,4
+2026-12-16,08:20,Borussia Dortmund (Oliver),Bayern Munich (Alexander),3,5
+2026-12-16,08:20,Roma (Pascal),Liverpool (Cezar),5,7
+2026-12-16,08:30,Atletico Madrid (Noah),Barcelona (Leonardo),5,7
+2026-12-16,08:30,Real Betis (Gabriel),Real Sociedad (Flash),1,3
+2026-12-16,08:35,Liverpool (Cezar),Bayern Munich (Alexander),3,5
+2026-12-16,08:35,Roma (Pascal),Barcelona (Beckham),4,6
+2026-12-16,08:45,Athletic Bilbao (Cleo),Real Sociedad (Flash),1,3
+2026-12-16,08:45,Atletico Madrid (Noah),Real Betis (Gabriel),1,4
+2026-12-16,08:50,Barcelona (Beckham),Bayern Munich (Alexander),1,1
+2026-12-16,08:50,Liverpool (Cezar),Borussia Dortmund (Oliver),4,4
+2026-12-16,09:00,Atletico Madrid (Noah),Real Sociedad (Flash),4,6
+2026-12-16,09:00,Barcelona (Leonardo),Athletic Bilbao (Cleo),2,3
+2026-12-16,09:05,Barcelona (Beckham),Liverpool (Cezar),1,2
+2026-12-16,09:05,Roma (Pascal),Borussia Dortmund (Oliver),5,4
+2026-12-16,09:15,Barcelona (Leonardo),Real Sociedad (Flash),4,2
+2026-12-16,09:15,Real Betis (Gabriel),Athletic Bilbao (Cleo),1,1
+2026-12-16,09:20,Barcelona (Beckham),Borussia Dortmund (Oliver),1,4
+2026-12-16,09:20,Bayern Munich (Alexander),Roma (Pascal),4,2
+2026-12-16,09:35,Bayern Munich (Alexander),Borussia Dortmund (Oliver),5,4
+2026-12-16,09:35,Liverpool (Cezar),Roma (Pascal),3,3
+2026-12-16,09:45,Italy (Leonardo),USA (Gabriel),4,5
+2026-12-16,09:45,Mexico (Noah),Croatia (Cleo),1,2
+2026-12-16,10:00,Colombia (Flash),USA (Gabriel),3,4
+2026-12-16,10:00,Italy (Leonardo),Mexico (Noah),4,5
+2026-12-16,10:05,Bournemouth (Beckham),Leeds (Pascal),4,2
+2026-12-16,10:05,Liverpool (Alexander),Ipswich (Cezar),3,4
+2026-12-16,10:15,Colombia (Flash),Croatia (Cleo),6,2
+2026-12-16,10:15,USA (Gabriel),Mexico (Noah),3,2
+2026-12-16,10:20,Brentford (Oliver),Ipswich (Cezar),4,3
+2026-12-16,10:20,Liverpool (Alexander),Bournemouth (Beckham),2,1
+2026-12-16,10:30,Colombia (Flash),Mexico (Noah),5,2
+2026-12-16,10:30,Croatia (Cleo),Italy (Leonardo),0,0
+2026-12-16,10:35,Brentford (Oliver),Leeds (Pascal),5,3
+2026-12-16,10:35,Ipswich (Cezar),Bournemouth (Beckham),4,2
+2026-12-16,10:45,Colombia (Flash),Italy (Leonardo),7,6
+2026-12-16,10:45,Croatia (Cleo),USA (Gabriel),2,2
+2026-12-16,10:50,Brentford (Oliver),Bournemouth (Beckham),7,5
+2026-12-16,10:50,Leeds (Pascal),Liverpool (Alexander),3,5
+2026-12-16,11:00,Croatia (Cleo),Mexico (Noah),0,3
+2026-12-16,11:00,USA (Gabriel),Italy (Leonardo),5,4
+2026-12-16,11:05,Brentford (Oliver),Liverpool (Alexander),3,4
+2026-12-16,11:05,Leeds (Pascal),Ipswich (Cezar),3,1
+2026-12-16,11:15,Mexico (Noah),Italy (Leonardo),3,2
+2026-12-16,11:15,USA (Gabriel),Colombia (Flash),3,4
+2026-12-16,11:20,Ipswich (Cezar),Liverpool (Alexander),5,5
+2026-12-16,11:20,Leeds (Pascal),Bournemouth (Beckham),1,2
+2026-12-16,11:30,Croatia (Cleo),Colombia (Flash),4,5
+2026-12-16,11:30,Mexico (Noah),USA (Gabriel),2,2
+2026-12-16,11:35,Bournemouth (Beckham),Liverpool (Alexander),1,4
+2026-12-16,11:35,Ipswich (Cezar),Brentford (Oliver),3,5
+2026-12-16,11:45,Italy (Leonardo),Croatia (Cleo),4,0
+2026-12-16,11:45,Mexico (Noah),Colombia (Flash),4,1
+2026-12-16,11:50,Bournemouth (Beckham),Ipswich (Cezar),1,1
+2026-12-16,11:50,Leeds (Pascal),Brentford (Oliver),2,3
+2026-12-16,12:00,Italy (Leonardo),Colombia (Flash),4,3
+2026-12-16,12:00,USA (Gabriel),Croatia (Cleo),4,2
+2026-12-16,12:05,Bournemouth (Beckham),Brentford (Oliver),4,0
+2026-12-16,12:05,Liverpool (Alexander),Leeds (Pascal),1,5
+2026-12-16,12:15,Bayer Leverkusen (Leonardo),Juventus (Gabriel),2,5
+2026-12-16,12:15,Hoffenheim (Noah),Lyon (Cleo),3,1
+2026-12-16,12:20,Ipswich (Cezar),Leeds (Pascal),1,1
+2026-12-16,12:20,Liverpool (Alexander),Brentford (Oliver),8,9
+2026-12-16,12:30,Bayer Leverkusen (Leonardo),Hoffenheim (Noah),4,5
+2026-12-16,12:30,Benfica (Flash),Juventus (Gabriel),6,5
+2026-12-16,12:35,Germany (Alexander),France (Cezar),5,3
+2026-12-16,12:35,Italy (Beckham),Croatia (Pascal),2,2
+2026-12-16,12:45,Benfica (Flash),Lyon (Cleo),1,3
+2026-12-16,12:45,Juventus (Gabriel),Hoffenheim (Noah),4,2
+2026-12-16,12:50,Germany (Alexander),Italy (Beckham),6,2
+2026-12-16,12:50,Mexico (Oliver),France (Cezar),5,5
+2026-12-16,13:00,Benfica (Flash),Hoffenheim (Noah),6,4
+2026-12-16,13:00,Lyon (Cleo),Bayer Leverkusen (Leonardo),3,1
+2026-12-16,13:05,France (Cezar),Italy (Beckham),1,5
+2026-12-16,13:05,Mexico (Oliver),Croatia (Pascal),4,6
+2026-12-16,13:15,Benfica (Flash),Bayer Leverkusen (Leonardo),2,4
+2026-12-16,13:15,Lyon (Cleo),Juventus (Gabriel),2,4
+2026-12-16,13:20,Croatia (Pascal),Germany (Alexander),4,1
+2026-12-16,13:20,Mexico (Oliver),Italy (Beckham),3,7
+2026-12-16,13:30,Juventus (Gabriel),Bayer Leverkusen (Leonardo),4,4
+2026-12-16,13:30,Lyon (Cleo),Hoffenheim (Noah),4,5
+2026-12-16,13:35,Croatia (Pascal),France (Cezar),3,2
+2026-12-16,13:35,Mexico (Oliver),Germany (Alexander),5,5
+2026-12-16,13:45,Hoffenheim (Noah),Bayer Leverkusen (Leonardo),5,2
+2026-12-16,13:45,Juventus (Gabriel),Benfica (Flash),5,3
+2026-12-16,13:50,Croatia (Pascal),Italy (Beckham),1,3
+2026-12-16,13:50,France (Cezar),Germany (Alexander),5,5
+2026-12-16,14:00,Hoffenheim (Noah),Juventus (Gabriel),3,2
+2026-12-16,14:00,Lyon (Cleo),Benfica (Flash),2,5
+2026-12-16,14:05,France (Cezar),Mexico (Oliver),3,6
+2026-12-16,14:05,Italy (Beckham),Germany (Alexander),3,3
+2026-12-16,14:15,Bayer Leverkusen (Leonardo),Lyon (Cleo),3,0
+2026-12-16,14:15,Hoffenheim (Noah),Benfica (Flash),4,2
+2026-12-16,14:20,Croatia (Pascal),Mexico (Oliver),3,5
+2026-12-16,14:20,Italy (Beckham),France (Cezar),2,2
+2026-12-16,14:30,Bayer Leverkusen (Leonardo),Benfica (Flash),5,7
+2026-12-16,14:30,Juventus (Gabriel),Lyon (Cleo),4,3
+2026-12-16,14:35,Germany (Alexander),Croatia (Pascal),4,4
+2026-12-16,14:35,Italy (Beckham),Mexico (Oliver),7,4
+2026-12-16,14:50,France (Cezar),Croatia (Pascal),3,1
+2026-12-16,14:50,Germany (Alexander),Mexico (Oliver),5,7
+2026-12-16,15:00,Bayern Munich (Luigi),Barcelona (VanGogh),3,5
+2026-12-16,15:00,PSG (Logan),Real Madrid (Donatello),3,3
+2026-12-16,15:15,Bayern Munich (Luigi),PSG (Logan),2,3
+2026-12-16,15:15,Roma (Maverick),Barcelona (VanGogh),2,6
+2026-12-16,15:20,Germany (Spartan),Switzerland (Kai),3,5
+2026-12-16,15:20,Spain (Haidan),France (William),1,1
+2026-12-16,15:30,Barcelona (VanGogh),PSG (Logan),4,1
+2026-12-16,15:30,Roma (Maverick),Real Madrid (Donatello),2,1
+2026-12-16,15:35,Croatia (Juan),Switzerland (Kai),1,5
+2026-12-16,15:35,Germany (Spartan),Spain (Haidan),4,5
+2026-12-16,15:45,Real Madrid (Donatello),Bayern Munich (Luigi),7,3
+2026-12-16,15:45,Roma (Maverick),PSG (Logan),3,1
+2026-12-16,15:50,Croatia (Juan),France (William),4,3
+2026-12-16,15:50,Switzerland (Kai),Spain (Haidan),5,2
+2026-12-16,16:00,Real Madrid (Donatello),Barcelona (VanGogh),2,0
+2026-12-16,16:00,Roma (Maverick),Bayern Munich (Luigi),3,4
+2026-12-16,16:05,Croatia (Juan),Spain (Haidan),1,5
+2026-12-16,16:05,France (William),Germany (Spartan),6,7
+2026-12-16,16:15,Barcelona (VanGogh),Bayern Munich (Luigi),4,3
+2026-12-16,16:15,Real Madrid (Donatello),PSG (Logan),3,4
+2026-12-16,16:20,Croatia (Juan),Germany (Spartan),4,7
+2026-12-16,16:20,France (William),Switzerland (Kai),3,1
+2026-12-16,16:30,Barcelona (VanGogh),Roma (Maverick),9,8
+2026-12-16,16:30,PSG (Logan),Bayern Munich (Luigi),3,4
+2026-12-16,16:35,France (William),Spain (Haidan),4,4
+2026-12-16,16:35,Switzerland (Kai),Germany (Spartan),4,5
+2026-12-16,16:45,PSG (Logan),Barcelona (VanGogh),6,4
+2026-12-16,16:45,Real Madrid (Donatello),Roma (Maverick),5,2
+2026-12-16,16:50,Spain (Haidan),Germany (Spartan),5,3
+2026-12-16,16:50,Switzerland (Kai),Croatia (Juan),5,2
+2026-12-16,17:00,Bayern Munich (Luigi),Real Madrid (Donatello),3,3
+2026-12-16,17:00,PSG (Logan),Roma (Maverick),3,3
+2026-12-16,17:05,France (William),Croatia (Juan),5,1
+2026-12-16,17:05,Spain (Haidan),Switzerland (Kai),2,0
+2026-12-16,17:15,Barcelona (VanGogh),Real Madrid (Donatello),5,3
+2026-12-16,17:15,Bayern Munich (Luigi),Roma (Maverick),2,4
+2026-12-16,17:20,Germany (Spartan),France (William),4,5
+2026-12-16,17:20,Spain (Haidan),Croatia (Juan),6,7
+2026-12-16,17:35,Germany (Spartan),Croatia (Juan),4,3
+2026-12-16,17:35,Switzerland (Kai),France (William),2,2
+2026-12-16,17:45,Monaco (Logan),Lens (Donatello),3,3
+2026-12-16,17:45,Nice (Luigi),Toulouse (VanGogh),5,3
+2026-12-16,18:00,Brest (Maverick),Toulouse (VanGogh),4,2
+2026-12-16,18:00,Nice (Luigi),Monaco (Logan),2,4
+2026-12-16,18:05,Basaksehir (Spartan),Fenerbahce (Kai),2,3
+2026-12-16,18:05,Galatasaray (Haidan),Trabzonspor (William),3,5
+2026-12-16,18:15,Brest (Maverick),Lens (Donatello),4,1
+2026-12-16,18:15,Toulouse (VanGogh),Monaco (Logan),1,3
+2026-12-16,18:20,Basaksehir (Spartan),Galatasaray (Haidan),3,1
+2026-12-16,18:20,Samsunspor (Juan),Fenerbahce (Kai),2,4
+2026-12-16,18:30,Brest (Maverick),Monaco (Logan),5,4
+2026-12-16,18:30,Lens (Donatello),Nice (Luigi),5,3
+2026-12-16,18:35,Fenerbahce (Kai),Galatasaray (Haidan),5,5
+2026-12-16,18:35,Samsunspor (Juan),Trabzonspor (William),7,7
+2026-12-16,18:45,Brest (Maverick),Nice (Luigi),3,4
+2026-12-16,18:45,Lens (Donatello),Toulouse (VanGogh),3,1
+2026-12-16,18:50,Samsunspor (Juan),Galatasaray (Haidan),3,6
+2026-12-16,18:50,Trabzonspor (William),Basaksehir (Spartan),6,4
+2026-12-16,19:00,Lens (Donatello),Monaco (Logan),0,3
+2026-12-16,19:00,Toulouse (VanGogh),Nice (Luigi),3,3
+2026-12-16,19:05,Samsunspor (Juan),Basaksehir (Spartan),4,6
+2026-12-16,19:05,Trabzonspor (William),Fenerbahce (Kai),2,4
+2026-12-16,19:15,Monaco (Logan),Nice (Luigi),2,1
+2026-12-16,19:15,Toulouse (VanGogh),Brest (Maverick),4,2
+2026-12-16,19:20,Fenerbahce (Kai),Basaksehir (Spartan),6,2
+2026-12-16,19:20,Trabzonspor (William),Galatasaray (Haidan),5,6
+2026-12-16,19:30,Lens (Donatello),Brest (Maverick),4,3
+2026-12-16,19:30,Monaco (Logan),Toulouse (VanGogh),3,5
+2026-12-16,19:35,Fenerbahce (Kai),Samsunspor (Juan),4,4
+2026-12-16,19:35,Galatasaray (Haidan),Basaksehir (Spartan),8,7
+2026-12-16,19:45,Monaco (Logan),Brest (Maverick),3,3
+2026-12-16,19:45,Nice (Luigi),Lens (Donatello),4,1
+2026-12-16,19:50,Galatasaray (Haidan),Fenerbahce (Kai),5,2
+2026-12-16,19:50,Trabzonspor (William),Samsunspor (Juan),6,1
+2026-12-16,20:00,Nice (Luigi),Brest (Maverick),2,5
+2026-12-16,20:00,Toulouse (VanGogh),Lens (Donatello),4,2
+2026-12-16,20:05,Basaksehir (Spartan),Trabzonspor (William),2,4
+2026-12-16,20:05,Galatasaray (Haidan),Samsunspor (Juan),5,2
+2026-12-16,20:15,Netherlands (Logan),Argentina (Donatello),1,2
+2026-12-16,20:15,Portugal (Luigi),Spain (VanGogh),2,4
+2026-12-16,20:20,Basaksehir (Spartan),Samsunspor (Juan),3,4
+2026-12-16,20:20,Fenerbahce (Kai),Trabzonspor (William),2,3
+2026-12-16,20:30,Portugal (Luigi),Netherlands (Logan),1,3
+2026-12-16,20:30,Switzerland (Maverick),Spain (VanGogh),4,8
+2026-12-16,20:35,Bayer Leverkusen (Spartan),Juventus (Kai),2,2
+2026-12-16,20:35,Hoffenheim (Haidan),Lyon (William),3,3
+2026-12-16,20:45,Spain (VanGogh),Netherlands (Logan),3,3
+2026-12-16,20:45,Switzerland (Maverick),Argentina (Donatello),5,0
+2026-12-16,20:50,Bayer Leverkusen (Spartan),Hoffenheim (Haidan),1,4
+2026-12-16,20:50,Benfica (Juan),Juventus (Kai),4,7
+2026-12-16,21:00,Argentina (Donatello),Portugal (Luigi),0,4
+2026-12-16,21:00,Switzerland (Maverick),Netherlands (Logan),1,3
+2026-12-16,21:05,Benfica (Juan),Lyon (William),4,7
+2026-12-16,21:05,Juventus (Kai),Hoffenheim (Haidan),3,3
+2026-12-16,21:15,Argentina (Donatello),Spain (VanGogh),2,6
+2026-12-16,21:15,Switzerland (Maverick),Portugal (Luigi),5,3
+2026-12-16,21:20,Benfica (Juan),Hoffenheim (Haidan),9,6
+2026-12-16,21:20,Lyon (William),Bayer Leverkusen (Spartan),1,4
+2026-12-16,21:30,Argentina (Donatello),Netherlands (Logan),3,2
+2026-12-16,21:30,Spain (VanGogh),Portugal (Luigi),2,4
+2026-12-16,21:35,Benfica (Juan),Bayer Leverkusen (Spartan),5,3
+2026-12-16,21:35,Lyon (William),Juventus (Kai),2,3
+2026-12-16,21:45,Netherlands (Logan),Portugal (Luigi),4,4
+2026-12-16,21:45,Spain (VanGogh),Switzerland (Maverick),3,4
+2026-12-16,21:50,Juventus (Kai),Bayer Leverkusen (Spartan),2,4
+2026-12-16,21:50,Lyon (William),Hoffenheim (Haidan),2,3
+2026-12-16,22:00,Argentina (Donatello),Switzerland (Maverick),0,5
+2026-12-16,22:00,Netherlands (Logan),Spain (VanGogh),3,2
+2026-12-16,22:05,Hoffenheim (Haidan),Bayer Leverkusen (Spartan),5,4
+2026-12-16,22:05,Juventus (Kai),Benfica (Juan),6,3
+2026-12-16,22:15,Netherlands (Logan),Switzerland (Maverick),2,5
+2026-12-16,22:15,Portugal (Luigi),Argentina (Donatello),2,5
+2026-12-16,22:20,Hoffenheim (Haidan),Juventus (Kai),3,6
+2026-12-16,22:20,Lyon (William),Benfica (Juan),5,2
+2026-12-16,22:30,Portugal (Luigi),Switzerland (Maverick),5,7
+2026-12-16,22:30,Spain (VanGogh),Argentina (Donatello),3,2
+2026-12-16,22:35,Bayer Leverkusen (Spartan),Lyon (William),2,4
+2026-12-16,22:35,Hoffenheim (Haidan),Benfica (Juan),6,7
+2026-12-16,22:50,Bayer Leverkusen (Spartan),Benfica (Juan),3,2
+2026-12-16,22:50,Juventus (Kai),Lyon (William),2,3
+2026-12-16,23:00,Uruguay (Matrix),Colombia (Odin),5,2
+2026-12-16,23:00,USA (Andrew),Mexico (Eric),4,2
+2026-12-16,23:15,Argentina (Panther),Mexico (Eric),0,2
+2026-12-16,23:15,USA (Andrew),Uruguay (Matrix),1,5
+2026-12-16,23:20,Bayer Leverkusen (Kaizen),Juventus (Sebastian),5,3
+2026-12-16,23:20,Hoffenheim (Dexter),Lyon (Gael),3,2
+2026-12-16,23:30,Argentina (Panther),Colombia (Odin),3,3
+2026-12-16,23:30,Mexico (Eric),Uruguay (Matrix),4,5
+2026-12-16,23:35,Bayer Leverkusen (Kaizen),Hoffenheim (Dexter),2,3
+2026-12-16,23:35,Benfica (George),Juventus (Sebastian),6,4
+2026-12-16,23:45,Argentina (Panther),Uruguay (Matrix),4,4
+2026-12-16,23:45,Colombia (Odin),USA (Andrew),2,4
+2026-12-16,23:50,Benfica (George),Lyon (Gael),3,5
+2026-12-16,23:50,Juventus (Sebastian),Hoffenheim (Dexter),3,3
+2026-12-17,00:00,Manchester City (Odin),Aston Villa (Panther),0,1
+2026-12-17,00:00,Newcastle United (Matrix),Everton (Eric),5,5
+2026-12-17,00:05,Arsenal (Kristof),Inter (Felix),5,2
+2026-12-17,00:05,Manchester United (George),Borussia Dortmund (Dexter),1,2
+2026-12-17,00:15,Everton (Eric),Aston Villa (Panther),1,1
+2026-12-17,00:15,Newcastle United (Matrix),Chelsea (Alexis),4,6
+2026-12-17,00:20,Arsenal (Kristof),Manchester City (Sebastian),2,3
+2026-12-17,00:20,Manchester United (George),Inter (Felix),4,2
+2026-12-17,00:30,Chelsea (Alexis),Aston Villa (Panther),1,1
+2026-12-17,00:30,Everton (Eric),Manchester City (Odin),1,3
+2026-12-17,00:35,Arsenal (Kristof),Borussia Dortmund (Dexter),3,6
+2026-12-17,00:35,Manchester City (Sebastian),Inter (Felix),6,4
+2026-12-17,00:45,Chelsea (Alexis),Everton (Eric),2,4
+2026-12-17,00:45,Newcastle United (Matrix),Manchester City (Odin),3,1
+2026-12-17,00:50,Borussia Dortmund (Dexter),Inter (Felix),2,5
+2026-12-17,00:50,Manchester City (Sebastian),Manchester United (George),3,5
+2026-12-17,01:00,Aston Villa (Panther),Newcastle United (Matrix),4,4
+2026-12-17,01:00,Chelsea (Alexis),Manchester City (Odin),4,3
+2026-12-17,01:05,Arsenal (Kristof),Manchester United (George),2,4
+2026-12-17,01:05,Borussia Dortmund (Dexter),Manchester City (Sebastian),4,2
+2026-12-17,01:15,Aston Villa (Panther),Manchester City (Odin),2,4
+2026-12-17,01:15,Everton (Eric),Newcastle United (Matrix),5,3
+2026-12-17,01:20,Borussia Dortmund (Dexter),Manchester United (George),4,3
+2026-12-17,01:20,Inter (Felix),Arsenal (Kristof),4,3
+2026-12-17,01:35,Inter (Felix),Manchester United (George),4,1
+2026-12-17,01:35,Manchester City (Sebastian),Arsenal (Kristof),2,5
+2026-12-17,01:45,Napoli (Matrix),Manchester City (Odin),4,2
+2026-12-17,01:45,Roma (Andrew),Real Madrid (Eric),5,5
+2026-12-17,02:00,Borussia Dortmund (Panther),Real Madrid (Eric),4,3
+2026-12-17,02:00,Roma (Andrew),Napoli (Matrix),1,5
+2026-12-17,02:05,Fenerbahce (Kaizen),Trabzonspor (Sebastian),5,3
+2026-12-17,02:05,Galatasaray (Dexter),Besiktas (Gael),2,4
+2026-12-17,02:15,Borussia Dortmund (Panther),Manchester City (Odin),2,2
+2026-12-17,02:15,Real Madrid (Eric),Napoli (Matrix),6,0
+2026-12-17,02:20,Alanyaspor (George),Trabzonspor (Sebastian),3,3
+2026-12-17,02:20,Fenerbahce (Kaizen),Galatasaray (Dexter),5,4
+2026-12-17,02:30,Borussia Dortmund (Panther),Napoli (Matrix),6,3
+2026-12-17,02:30,Manchester City (Odin),Roma (Andrew),3,2
+2026-12-17,02:35,Alanyaspor (George),Besiktas (Gael),4,5
+2026-12-17,02:35,Trabzonspor (Sebastian),Galatasaray (Dexter),4,5
+2026-12-17,02:45,Borussia Dortmund (Panther),Roma (Andrew),5,4
+2026-12-17,02:45,Manchester City (Odin),Real Madrid (Eric),3,5
+2026-12-17,02:50,Alanyaspor (George),Galatasaray (Dexter),4,3
+2026-12-17,02:50,Besiktas (Gael),Fenerbahce (Kaizen),4,3
+2026-12-17,03:00,Manchester City (Odin),Napoli (Matrix),2,4
+2026-12-17,03:00,Real Madrid (Eric),Roma (Andrew),2,3
+2026-12-17,03:05,Alanyaspor (George),Fenerbahce (Kaizen),5,6
+2026-12-17,03:05,Besiktas (Gael),Trabzonspor (Sebastian),4,2
+2026-12-17,03:15,Napoli (Matrix),Roma (Andrew),2,1
+2026-12-17,03:15,Real Madrid (Eric),Borussia Dortmund (Panther),3,1
+2026-12-17,03:20,Besiktas (Gael),Galatasaray (Dexter),2,6
+2026-12-17,03:20,Trabzonspor (Sebastian),Fenerbahce (Kaizen),8,5
+2026-12-17,03:30,Manchester City (Odin),Borussia Dortmund (Panther),3,2
+2026-12-17,03:30,Napoli (Matrix),Real Madrid (Eric),3,3
+2026-12-17,03:35,Galatasaray (Dexter),Fenerbahce (Kaizen),4,2
+2026-12-17,03:35,Trabzonspor (Sebastian),Alanyaspor (George),4,4
+2026-12-17,03:45,Napoli (Matrix),Borussia Dortmund (Panther),4,1
+2026-12-17,03:45,Roma (Andrew),Manchester City (Odin),4,3
+2026-12-17,03:50,Besiktas (Gael),Alanyaspor (George),4,6
+2026-12-17,03:50,Galatasaray (Dexter),Trabzonspor (Sebastian),3,5
+2026-12-17,04:00,Real Madrid (Eric),Manchester City (Odin),3,1
+2026-12-17,04:00,Roma (Andrew),Borussia Dortmund (Panther),3,3
+2026-12-17,04:05,Fenerbahce (Kaizen),Besiktas (Gael),7,5
+2026-12-17,04:05,Galatasaray (Dexter),Alanyaspor (George),4,2
+2026-12-17,04:15,Fluminense (Andrew),Boca Juniors (Eric),3,3
+2026-12-17,04:15,Palmeiras (Matrix),Flamengo (Odin),3,2
+2026-12-17,04:20,Fenerbahce (Kaizen),Alanyaspor (George),4,6
+2026-12-17,04:20,Trabzonspor (Sebastian),Besiktas (Gael),4,5
+2026-12-17,04:30,Cruzeiro (Panther),Boca Juniors (Eric),1,1
+2026-12-17,04:30,Fluminense (Andrew),Palmeiras (Matrix),3,4
+2026-12-17,04:35,Uruguay (Dexter),Colombia (Gael),3,3
+2026-12-17,04:35,USA (Kaizen),Mexico (Sebastian),4,5
+2026-12-17,04:45,Boca Juniors (Eric),Palmeiras (Matrix),3,4
+2026-12-17,04:45,Cruzeiro (Panther),Flamengo (Odin),2,1
+2026-12-17,04:50,Argentina (George),Mexico (Sebastian),5,5
+2026-12-17,04:50,USA (Kaizen),Uruguay (Dexter),4,2
+2026-12-17,05:00,Cruzeiro (Panther),Palmeiras (Matrix),1,1
+2026-12-17,05:00,Flamengo (Odin),Fluminense (Andrew),2,0
+2026-12-17,05:05,Argentina (George),Colombia (Gael),4,4
+2026-12-17,05:05,Mexico (Sebastian),Uruguay (Dexter),4,1
+2026-12-17,05:15,Cruzeiro (Panther),Fluminense (Andrew),3,1
+2026-12-17,05:15,Flamengo (Odin),Boca Juniors (Eric),0,2
+2026-12-17,05:20,Argentina (George),Uruguay (Dexter),4,8
+2026-12-17,05:20,Colombia (Gael),USA (Kaizen),6,7
+2026-12-17,05:30,Boca Juniors (Eric),Fluminense (Andrew),1,2
+2026-12-17,05:30,Flamengo (Odin),Palmeiras (Matrix),3,3
+2026-12-17,05:35,Argentina (George),USA (Kaizen),1,2
+2026-12-17,05:35,Colombia (Gael),Mexico (Sebastian),4,2
+2026-12-17,05:45,Boca Juniors (Eric),Cruzeiro (Panther),1,1
+2026-12-17,05:45,Palmeiras (Matrix),Fluminense (Andrew),4,2
+2026-12-17,05:50,Colombia (Gael),Uruguay (Dexter),3,4
+2026-12-17,05:50,Mexico (Sebastian),USA (Kaizen),5,1
+2026-12-17,06:00,Flamengo (Odin),Cruzeiro (Panther),2,1
+2026-12-17,06:00,Palmeiras (Matrix),Boca Juniors (Eric),5,4
+2026-12-17,06:05,Mexico (Sebastian),Argentina (George),5,4
+2026-12-17,06:05,Uruguay (Dexter),USA (Kaizen),4,2
+2026-12-17,06:15,Fluminense (Andrew),Flamengo (Odin),2,1
+2026-12-17,06:15,Palmeiras (Matrix),Cruzeiro (Panther),0,1
+2026-12-17,06:20,Colombia (Gael),Argentina (George),6,4
+2026-12-17,06:20,Uruguay (Dexter),Mexico (Sebastian),3,4
+2026-12-17,06:30,Boca Juniors (Eric),Flamengo (Odin),1,1
+2026-12-17,06:30,Fluminense (Andrew),Cruzeiro (Panther),2,1
+2026-12-17,06:35,Uruguay (Dexter),Argentina (George),4,3
+2026-12-17,06:35,USA (Kaizen),Colombia (Gael),7,9
+2026-12-17,06:50,Mexico (Sebastian),Colombia (Gael),5,3
+2026-12-17,06:50,USA (Kaizen),Argentina (George),2,6
+2026-12-17,07:00,Bayern Munich (Beckham),Real Madrid (Cezar),2,4
+2026-12-17,07:00,Borussia Dortmund (Nathan),Manchester City (Kai),2,3
+2026-12-17,07:15,Borussia Dortmund (Nathan),Bayern Munich (Beckham),2,2
+2026-12-17,07:15,Machester United (VanGogh),Manchester City (Kai),2,2
+2026-12-17,07:20,Netherlands (Gabriel),England (Flash),4,0
+2026-12-17,07:20,Portugal (Oliver),Brazil (Pascal),5,5
+2026-12-17,07:30,Machester United (VanGogh),Real Madrid (Cezar),4,5
+2026-12-17,07:30,Manchester City (Kai),Bayern Munich (Beckham),1,3
+2026-12-17,07:35,Italy (Leonardo),Brazil (Pascal),5,4
+2026-12-17,07:35,Portugal (Oliver),Netherlands (Gabriel),4,5
+2026-12-17,07:45,Machester United (VanGogh),Bayern Munich (Beckham),5,4
+2026-12-17,07:45,Real Madrid (Cezar),Borussia Dortmund (Nathan),5,4
+2026-12-17,07:50,Brazil (Pascal),Netherlands (Gabriel),4,6
+2026-12-17,07:50,Italy (Leonardo),England (Flash),3,1
+2026-12-17,08:00,Machester United (VanGogh),Borussia Dortmund (Nathan),4,2
+2026-12-17,08:00,Real Madrid (Cezar),Manchester City (Kai),3,4
+2026-12-17,08:05,England (Flash),Portugal (Oliver),1,3
+2026-12-17,08:05,Italy (Leonardo),Netherlands (Gabriel),4,5
+2026-12-17,08:15,Manchester City (Kai),Borussia Dortmund (Nathan),3,3
+2026-12-17,08:15,Real Madrid (Cezar),Bayern Munich (Beckham),2,5
+2026-12-17,08:20,England (Flash),Brazil (Pascal),7,5
+2026-12-17,08:20,Italy (Leonardo),Portugal (Oliver),5,4
+2026-12-17,08:30,Bayern Munich (Beckham),Borussia Dortmund (Nathan),2,4
+2026-12-17,08:30,Manchester City (Kai),Machester United (VanGogh),2,3
+2026-12-17,08:35,Brazil (Pascal),Portugal (Oliver),5,3
+2026-12-17,08:35,England (Flash),Netherlands (Gabriel),3,1
+2026-12-17,08:45,Bayern Munich (Beckham),Manchester City (Kai),3,2
+2026-12-17,08:45,Real Madrid (Cezar),Machester United (VanGogh),5,5
+2026-12-17,08:50,Brazil (Pascal),Italy (Leonardo),5,6
+2026-12-17,08:50,Netherlands (Gabriel),Portugal (Oliver),2,1
+2026-12-17,09:00,Bayern Munich (Beckham),Machester United (VanGogh),3,2
+2026-12-17,09:00,Borussia Dortmund (Nathan),Real Madrid (Cezar),3,5
+2026-12-17,09:05,England (Flash),Italy (Leonardo),4,1
+2026-12-17,09:05,Netherlands (Gabriel),Brazil (Pascal),6,5
+2026-12-17,09:15,Borussia Dortmund (Nathan),Machester United (VanGogh),4,2
+2026-12-17,09:15,Manchester City (Kai),Real Madrid (Cezar),2,2
+2026-12-17,09:20,Netherlands (Gabriel),Italy (Leonardo),2,4
+2026-12-17,09:20,Portugal (Oliver),England (Flash),4,4
+2026-12-17,09:35,Brazil (Pascal),England (Flash),4,5
+2026-12-17,09:35,Portugal (Oliver),Italy (Leonardo),5,7
+2026-12-17,09:45,Aston Villa (Nathan),Everton (Kai),7,4
+2026-12-17,09:45,Chelsea (Beckham),Crystal Palace (Cezar),2,4
+2026-12-17,10:00,Aston Villa (Nathan),Chelsea (Beckham),4,0
+2026-12-17,10:00,Leeds United (VanGogh),Everton (Kai),2,4
+2026-12-17,10:05,Flamengo (Oliver),Boca Juniors (Pascal),7,3
+2026-12-17,10:05,Palmeiras (Gabriel),Corinthians (Flash),1,1
+2026-12-17,10:15,Everton (Kai),Chelsea (Beckham),7,5
+2026-12-17,10:15,Leeds United (VanGogh),Crystal Palace (Cezar),6,7
+2026-12-17,10:20,Estudiantes (Leonardo),Boca Juniors (Pascal),2,4
+2026-12-17,10:20,Flamengo (Oliver),Palmeiras (Gabriel),2,5
+2026-12-17,10:30,Crystal Palace (Cezar),Aston Villa (Nathan),3,6
+2026-12-17,10:30,Leeds United (VanGogh),Chelsea (Beckham),2,4
+2026-12-17,10:35,Boca Juniors (Pascal),Palmeiras (Gabriel),4,5
+2026-12-17,10:35,Estudiantes (Leonardo),Corinthians (Flash),2,2
+2026-12-17,10:45,Crystal Palace (Cezar),Everton (Kai),4,2
+2026-12-17,10:45,Leeds United (VanGogh),Aston Villa (Nathan),1,4
+2026-12-17,10:50,Corinthians (Flash),Flamengo (Oliver),7,6
+2026-12-17,10:50,Estudiantes (Leonardo),Palmeiras (Gabriel),3,4
+2026-12-17,11:00,Crystal Palace (Cezar),Chelsea (Beckham),5,2
+2026-12-17,11:00,Everton (Kai),Aston Villa (Nathan),3,4
+2026-12-17,11:05,Corinthians (Flash),Boca Juniors (Pascal),4,2
+2026-12-17,11:05,Estudiantes (Leonardo),Flamengo (Oliver),2,4
+2026-12-17,11:15,Chelsea (Beckham),Aston Villa (Nathan),3,6
+2026-12-17,11:15,Everton (Kai),Leeds United (VanGogh),3,5
+2026-12-17,11:20,Boca Juniors (Pascal),Flamengo (Oliver),5,5
+2026-12-17,11:20,Corinthians (Flash),Palmeiras (Gabriel),3,3
+2026-12-17,11:30,Chelsea (Beckham),Everton (Kai),3,4
+2026-12-17,11:30,Crystal Palace (Cezar),Leeds United (VanGogh),3,5
+2026-12-17,11:35,Boca Juniors (Pascal),Estudiantes (Leonardo),1,4
+2026-12-17,11:35,Palmeiras (Gabriel),Flamengo (Oliver),4,2
+2026-12-17,11:45,Aston Villa (Nathan),Crystal Palace (Cezar),4,7
+2026-12-17,11:45,Chelsea (Beckham),Leeds United (VanGogh),1,2
+2026-12-17,11:50,Corinthians (Flash),Estudiantes (Leonardo),4,4
+2026-12-17,11:50,Palmeiras (Gabriel),Boca Juniors (Pascal),4,7
+2026-12-17,12:00,Aston Villa (Nathan),Leeds United (VanGogh),2,4
+2026-12-17,12:00,Everton (Kai),Crystal Palace (Cezar),5,3
+2026-12-17,12:05,Flamengo (Oliver),Corinthians (Flash),2,5
+2026-12-17,12:05,Palmeiras (Gabriel),Estudiantes (Leonardo),4,2
+2026-12-17,12:15,Argentina (Nathan),Brazil (Kai),2,4
+2026-12-17,12:15,Spain (Beckham),Portugal (Cezar),3,3
+2026-12-17,12:20,Boca Juniors (Pascal),Corinthians (Flash),7,4
+2026-12-17,12:20,Flamengo (Oliver),Estudiantes (Leonardo),6,3
+2026-12-17,12:30,Argentina (Nathan),Spain (Beckham),4,5
+2026-12-17,12:30,Croatia (VanGogh),Brazil (Kai),4,4
+2026-12-17,12:35,Arsenal (Oliver),Real Madrid (Pascal),0,6
+2026-12-17,12:35,Napoli (Gabriel),Roma (Flash),3,4
+2026-12-17,12:45,Brazil (Kai),Spain (Beckham),1,5
+2026-12-17,12:45,Croatia (VanGogh),Portugal (Cezar),1,4
+2026-12-17,12:50,Arsenal (Oliver),Napoli (Gabriel),6,6
+2026-12-17,12:50,PSG (Leonardo),Real Madrid (Pascal),4,5
+2026-12-17,13:00,Croatia (VanGogh),Spain (Beckham),3,5
+2026-12-17,13:00,Portugal (Cezar),Argentina (Nathan),7,6
+2026-12-17,13:05,PSG (Leonardo),Roma (Flash),4,4
+2026-12-17,13:05,Real Madrid (Pascal),Napoli (Gabriel),3,6
+2026-12-17,13:15,Croatia (VanGogh),Argentina (Nathan),4,6
+2026-12-17,13:15,Portugal (Cezar),Brazil (Kai),4,3
+2026-12-17,13:20,PSG (Leonardo),Napoli (Gabriel),1,5
+2026-12-17,13:20,Roma (Flash),Arsenal (Oliver),7,5
+2026-12-17,13:30,Brazil (Kai),Argentina (Nathan),4,4
+2026-12-17,13:30,Portugal (Cezar),Spain (Beckham),4,3
+2026-12-17,13:35,PSG (Leonardo),Arsenal (Oliver),7,2
+2026-12-17,13:35,Roma (Flash),Real Madrid (Pascal),4,0
+2026-12-17,13:45,Brazil (Kai),Croatia (VanGogh),3,5
+2026-12-17,13:45,Spain (Beckham),Argentina (Nathan),1,6
+2026-12-17,13:50,Real Madrid (Pascal),Arsenal (Oliver),2,4
+2026-12-17,13:50,Roma (Flash),Napoli (Gabriel),3,1
+2026-12-17,14:00,Portugal (Cezar),Croatia (VanGogh),3,5
+2026-12-17,14:00,Spain (Beckham),Brazil (Kai),2,3
+2026-12-17,14:05,Napoli (Gabriel),Arsenal (Oliver),6,4
+2026-12-17,14:05,Real Madrid (Pascal),PSG (Leonardo),4,8
+2026-12-17,14:15,Argentina (Nathan),Portugal (Cezar),7,4
+2026-12-17,14:15,Spain (Beckham),Croatia (VanGogh),3,2
+2026-12-17,14:20,Napoli (Gabriel),Real Madrid (Pascal),5,1
+2026-12-17,14:20,Roma (Flash),PSG (Leonardo),3,4
+2026-12-17,14:30,Argentina (Nathan),Croatia (VanGogh),1,2
+2026-12-17,14:30,Brazil (Kai),Portugal (Cezar),2,4
+2026-12-17,14:35,Arsenal (Oliver),Roma (Flash),6,7
+2026-12-17,14:35,Napoli (Gabriel),PSG (Leonardo),5,3
+2026-12-17,14:50,Arsenal (Oliver),PSG (Leonardo),7,6
+2026-12-17,14:50,Real Madrid (Pascal),Roma (Flash),4,5
+2026-12-17,15:00,Germany (Noah),France (Alexander),7,5
+2026-12-17,15:00,Italy (Lorenzo),England (Cleo),2,1
+2026-12-17,15:15,Argentina (Logan),France (Alexander),5,5
+2026-12-17,15:15,Germany (Noah),Italy (Lorenzo),2,2
+2026-12-17,15:20,Barcelona (William),Como (Lucas),2,2
+2026-12-17,15:20,Napoli (Donatello),Roma (Samuel),0,3
+2026-12-17,15:30,Argentina (Logan),England (Cleo),3,0
+2026-12-17,15:30,France (Alexander),Italy (Lorenzo),3,5
+2026-12-17,15:35,Borussia Dortmund (Spartan),Roma (Samuel),7,4
+2026-12-17,15:35,Napoli (Donatello),Barcelona (William),2,5
+2026-12-17,15:45,Argentina (Logan),Italy (Lorenzo),3,3
+2026-12-17,15:45,England (Cleo),Germany (Noah),1,3
+2026-12-17,15:50,Borussia Dortmund (Spartan),Como (Lucas),4,2
+2026-12-17,15:50,Roma (Samuel),Barcelona (William),4,5
+2026-12-17,16:00,Argentina (Logan),Germany (Noah),0,2
+2026-12-17,16:00,England (Cleo),France (Alexander),4,2
+2026-12-17,16:05,Borussia Dortmund (Spartan),Barcelona (William),6,7
+2026-12-17,16:05,Como (Lucas),Napoli (Donatello),2,2
+2026-12-17,16:15,England (Cleo),Italy (Lorenzo),3,3
+2026-12-17,16:15,France (Alexander),Germany (Noah),7,4
+2026-12-17,16:20,Borussia Dortmund (Spartan),Napoli (Donatello),4,6
+2026-12-17,16:20,Como (Lucas),Roma (Samuel),5,2
+2026-12-17,16:30,France (Alexander),Argentina (Logan),5,3
+2026-12-17,16:30,Italy (Lorenzo),Germany (Noah),3,5
+2026-12-17,16:35,Como (Lucas),Barcelona (William),2,4
+2026-12-17,16:35,Roma (Samuel),Napoli (Donatello),1,4
+2026-12-17,16:45,England (Cleo),Argentina (Logan),3,1
+2026-12-17,16:45,Italy (Lorenzo),France (Alexander),5,4
+2026-12-17,16:50,Barcelona (William),Napoli (Donatello),1,4
+2026-12-17,16:50,Roma (Samuel),Borussia Dortmund (Spartan),3,6
+2026-12-17,17:00,Germany (Noah),England (Cleo),2,2
+2026-12-17,17:00,Italy (Lorenzo),Argentina (Logan),1,2
+2026-12-17,17:05,Barcelona (William),Roma (Samuel),3,5
+2026-12-17,17:05,Como (Lucas),Borussia Dortmund (Spartan),5,4
+2026-12-17,17:15,France (Alexander),England (Cleo),2,1
+2026-12-17,17:15,Germany (Noah),Argentina (Logan),5,3
+2026-12-17,17:20,Barcelona (William),Borussia Dortmund (Spartan),6,4
+2026-12-17,17:20,Napoli (Donatello),Como (Lucas),3,1
+2026-12-17,17:35,Napoli (Donatello),Borussia Dortmund (Spartan),4,2
+2026-12-17,17:35,Roma (Samuel),Como (Lucas),1,4
+2026-12-17,17:45,Monaco (Lorenzo),Lens (Cleo),6,4
+2026-12-17,17:45,Nice (Noah),Toulouse (Alexander),4,2
+2026-12-17,18:00,Brest (Logan),Toulouse (Alexander),4,1
+2026-12-17,18:00,Nice (Noah),Monaco (Lorenzo),4,1
+2026-12-17,18:05,Lazio (William),Napoli (Lucas),1,5
+2026-12-17,18:05,Milan (Donatello),Roma (Samuel),4,1
+2026-12-17,18:15,Brest (Logan),Lens (Cleo),2,2
+2026-12-17,18:15,Toulouse (Alexander),Monaco (Lorenzo),4,2
+2026-12-17,18:20,Inter (Spartan),Roma (Samuel),6,3
+2026-12-17,18:20,Milan (Donatello),Lazio (William),3,3
+2026-12-17,18:30,Brest (Logan),Monaco (Lorenzo),2,4
+2026-12-17,18:30,Lens (Cleo),Nice (Noah),1,1
+2026-12-17,18:35,Inter (Spartan),Napoli (Lucas),5,2
+2026-12-17,18:35,Roma (Samuel),Lazio (William),1,3
+2026-12-17,18:45,Brest (Logan),Nice (Noah),4,3
+2026-12-17,18:45,Lens (Cleo),Toulouse (Alexander),2,3
+2026-12-17,18:50,Inter (Spartan),Lazio (William),4,2
+2026-12-17,18:50,Napoli (Lucas),Milan (Donatello),2,5
+2026-12-17,19:00,Lens (Cleo),Monaco (Lorenzo),4,2
+2026-12-17,19:00,Toulouse (Alexander),Nice (Noah),4,5
+2026-12-17,19:05,Inter (Spartan),Milan (Donatello),5,2
+2026-12-17,19:05,Napoli (Lucas),Roma (Samuel),1,1
+2026-12-17,19:15,Monaco (Lorenzo),Nice (Noah),3,1
+2026-12-17,19:15,Toulouse (Alexander),Brest (Logan),3,5
+2026-12-17,19:20,Napoli (Lucas),Lazio (William),3,4
+2026-12-17,19:20,Roma (Samuel),Milan (Donatello),4,6
+2026-12-17,19:30,Lens (Cleo),Brest (Logan),3,1
+2026-12-17,19:30,Monaco (Lorenzo),Toulouse (Alexander),5,6
+2026-12-17,19:35,Lazio (William),Milan (Donatello),3,4
+2026-12-17,19:35,Roma (Samuel),Inter (Spartan),3,3
+2026-12-17,19:45,Monaco (Lorenzo),Brest (Logan),2,2
+2026-12-17,19:45,Nice (Noah),Lens (Cleo),4,3
+2026-12-17,19:50,Lazio (William),Roma (Samuel),5,6
+2026-12-17,19:50,Napoli (Lucas),Inter (Spartan),6,4
+2026-12-17,20:00,Nice (Noah),Brest (Logan),4,4
+2026-12-17,20:00,Toulouse (Alexander),Lens (Cleo),4,4
+2026-12-17,20:05,Lazio (William),Inter (Spartan),8,4
+2026-12-17,20:05,Milan (Donatello),Napoli (Lucas),4,6
+2026-12-17,20:15,Arsenal (Lorenzo),Atletico Madrid (Cleo),4,2
+2026-12-17,20:15,Inter (Noah),Roma (Alexander),3,1
+2026-12-17,20:20,Milan (Donatello),Inter (Spartan),1,4
+2026-12-17,20:20,Roma (Samuel),Napoli (Lucas),3,4
+2026-12-17,20:30,Inter (Noah),Arsenal (Lorenzo),3,1
+2026-12-17,20:30,Napoli (Logan),Roma (Alexander),4,3
+2026-12-17,20:35,Italy (William),Colombia (Lucas),3,3
+2026-12-17,20:35,Mexico (Donatello),Germany (Samuel),3,3
+2026-12-17,20:45,Napoli (Logan),Atletico Madrid (Cleo),2,3
+2026-12-17,20:45,Roma (Alexander),Arsenal (Lorenzo),4,2
+2026-12-17,20:50,Mexico (Donatello),Italy (William),3,4
+2026-12-17,20:50,Switzerland (Spartan),Germany (Samuel),4,3
+2026-12-17,21:00,Atletico Madrid (Cleo),Inter (Noah),3,4
+2026-12-17,21:00,Napoli (Logan),Arsenal (Lorenzo),5,3
+2026-12-17,21:05,Germany (Samuel),Italy (William),2,4
+2026-12-17,21:05,Switzerland (Spartan),Colombia (Lucas),8,6
+2026-12-17,21:15,Atletico Madrid (Cleo),Roma (Alexander),1,3
+2026-12-17,21:15,Napoli (Logan),Inter (Noah),2,5
+2026-12-17,21:20,Colombia (Lucas),Mexico (Donatello),3,3
+2026-12-17,21:20,Switzerland (Spartan),Italy (William),3,3
+2026-12-17,21:30,Atletico Madrid (Cleo),Arsenal (Lorenzo),3,1
+2026-12-17,21:30,Roma (Alexander),Inter (Noah),3,3
+2026-12-17,21:35,Colombia (Lucas),Germany (Samuel),6,2
+2026-12-17,21:35,Switzerland (Spartan),Mexico (Donatello),2,7
+2026-12-17,21:45,Arsenal (Lorenzo),Inter (Noah),4,2
+2026-12-17,21:45,Roma (Alexander),Napoli (Logan),4,3
+2026-12-17,21:50,Colombia (Lucas),Italy (William),3,3
+2026-12-17,21:50,Germany (Samuel),Mexico (Donatello),4,1
+2026-12-17,22:00,Arsenal (Lorenzo),Roma (Alexander),0,2
+2026-12-17,22:00,Atletico Madrid (Cleo),Napoli (Logan),2,3
+2026-12-17,22:05,Germany (Samuel),Switzerland (Spartan),6,7
+2026-12-17,22:05,Italy (William),Mexico (Donatello),6,3
+2026-12-17,22:15,Arsenal (Lorenzo),Napoli (Logan),4,3
+2026-12-17,22:15,Inter (Noah),Atletico Madrid (Cleo),6,4
+2026-12-17,22:20,Colombia (Lucas),Switzerland (Spartan),2,5
+2026-12-17,22:20,Italy (William),Germany (Samuel),5,3
+2026-12-17,22:30,Inter (Noah),Napoli (Logan),0,3
+2026-12-17,22:30,Roma (Alexander),Atletico Madrid (Cleo),1,4
+2026-12-17,22:35,Italy (William),Switzerland (Spartan),7,7
+2026-12-17,22:35,Mexico (Donatello),Colombia (Lucas),1,3
+2026-12-17,22:50,Germany (Samuel),Colombia (Lucas),3,4
+2026-12-17,22:50,Mexico (Donatello),Switzerland (Spartan),6,4
+2026-12-17,23:00,Aston Villa (Panther),Everton (Eric),3,0
+2026-12-17,23:00,Chelsea (Alexis),Newcastle United (Matrix),3,4
+2026-12-17,23:15,Aston Villa (Panther),Chelsea (Alexis),4,3
+2026-12-17,23:15,Manchester City (Odin),Everton (Eric),1,2
+2026-12-17,23:20,Borussia Dortmund (Dexter),Arsenal (Kristof),1,3
+2026-12-17,23:20,Inter (Felix),Manchester City (Sebastian),3,3
+2026-12-17,23:30,Everton (Eric),Chelsea (Alexis),2,4
+2026-12-17,23:30,Manchester City (Odin),Newcastle United (Matrix),1,6
+2026-12-17,23:35,Inter (Felix),Borussia Dortmund (Dexter),5,5
+2026-12-17,23:35,Manchester United (George),Manchester City (Sebastian),2,0
+2026-12-17,23:45,Manchester City (Odin),Chelsea (Alexis),2,5
+2026-12-17,23:45,Newcastle United (Matrix),Aston Villa (Panther),6,2
+2026-12-17,23:50,Manchester City (Sebastian),Borussia Dortmund (Dexter),5,4
+2026-12-17,23:50,Manchester United (George),Arsenal (Kristof),4,1
+2026-12-18,01:45,England (Panther),Argentina (Eric),3,2
+2026-12-18,01:45,Portugal (Alexis),Spain (Matrix),3,6
+2026-12-18,02:00,England (Panther),Portugal (Alexis),1,3
+2026-12-18,02:00,France (Odin),Argentina (Eric),1,1
+2026-12-18,02:05,Auxerre (Felix),Brest (Sebastian),3,3
+2026-12-18,02:05,Lille (Dexter),Lorient (Kristof),4,4
+2026-12-18,02:15,Argentina (Eric),Portugal (Alexis),2,2
+2026-12-18,02:15,France (Odin),Spain (Matrix),2,5
+2026-12-18,02:20,Auxerre (Felix),Lille (Dexter),2,4
+2026-12-18,02:20,Marseille (George),Brest (Sebastian),6,4
+2026-12-18,02:30,France (Odin),Portugal (Alexis),6,3
+2026-12-18,02:30,Spain (Matrix),England (Panther),3,0
+2026-12-18,02:35,Brest (Sebastian),Lille (Dexter),3,1
+2026-12-18,02:35,Marseille (George),Lorient (Kristof),4,3
+2026-12-18,02:45,France (Odin),England (Panther),1,4
+2026-12-18,02:45,Spain (Matrix),Argentina (Eric),5,5
+2026-12-18,02:50,Lorient (Kristof),Auxerre (Felix),6,4
+2026-12-18,02:50,Marseille (George),Lille (Dexter),3,5
+2026-12-18,03:00,Argentina (Eric),England (Panther),2,1
+2026-12-18,03:00,Spain (Matrix),Portugal (Alexis),2,2
+2026-12-18,03:05,Lorient (Kristof),Brest (Sebastian),7,4
+2026-12-18,03:05,Marseille (George),Auxerre (Felix),4,1
+2026-12-18,03:15,Argentina (Eric),France (Odin),2,2
+2026-12-18,03:15,Portugal (Alexis),England (Panther),1,2
+2026-12-18,03:20,Brest (Sebastian),Auxerre (Felix),5,3
+2026-12-18,03:20,Lorient (Kristof),Lille (Dexter),3,0
+2026-12-18,03:30,Portugal (Alexis),Argentina (Eric),3,0
+2026-12-18,03:30,Spain (Matrix),France (Odin),2,1
+2026-12-18,03:35,Brest (Sebastian),Marseille (George),6,4
+2026-12-18,03:35,Lille (Dexter),Auxerre (Felix),3,4
+2026-12-18,03:45,England (Panther),Spain (Matrix),3,4
+2026-12-18,03:45,Portugal (Alexis),France (Odin),3,2
+2026-12-18,03:50,Lille (Dexter),Brest (Sebastian),3,5
+2026-12-18,03:50,Lorient (Kristof),Marseille (George),6,5
+2026-12-18,04:00,Argentina (Eric),Spain (Matrix),5,3
+2026-12-18,04:00,England (Panther),France (Odin),2,1
+2026-12-18,04:05,Auxerre (Felix),Lorient (Kristof),4,6
+2026-12-18,04:05,Lille (Dexter),Marseille (George),5,4
+2026-12-18,04:15,Barcelona (Panther),Manchester City (Eric),2,2
+2026-12-18,04:15,Real Madrid (Alexis),Liverpool (Matrix),4,3
+2026-12-18,04:20,Auxerre (Felix),Marseille (George),2,2
+2026-12-18,04:20,Brest (Sebastian),Lorient (Kristof),6,3
+2026-12-18,04:30,Barcelona (Panther),Real Madrid (Alexis),2,4
+2026-12-18,04:30,Napoli (Odin),Manchester City (Eric),2,4
+2026-12-18,04:35,Belgium (Felix),England (Sebastian),6,3
+2026-12-18,04:35,Germany (Dexter),Netherlands (Kristof),3,5
+2026-12-18,04:45,Manchester City (Eric),Real Madrid (Alexis),1,1
+2026-12-18,04:45,Napoli (Odin),Liverpool (Matrix),2,3
+2026-12-18,04:50,Belgium (Felix),Germany (Dexter),4,2
+2026-12-18,04:50,Portugal (George),England (Sebastian),5,4
+2026-12-18,05:00,Liverpool (Matrix),Barcelona (Panther),4,6
+2026-12-18,05:00,Napoli (Odin),Real Madrid (Alexis),3,1
+2026-12-18,05:05,England (Sebastian),Germany (Dexter),2,1
+2026-12-18,05:05,Portugal (George),Netherlands (Kristof),5,7
+2026-12-18,05:15,Liverpool (Matrix),Manchester City (Eric),7,4
+2026-12-18,05:15,Napoli (Odin),Barcelona (Panther),2,1
+2026-12-18,05:20,Netherlands (Kristof),Belgium (Felix),2,5
+2026-12-18,05:20,Portugal (George),Germany (Dexter),3,6
+2026-12-18,05:30,Liverpool (Matrix),Real Madrid (Alexis),4,6
+2026-12-18,05:30,Manchester City (Eric),Barcelona (Panther),2,2
+2026-12-18,05:35,Netherlands (Kristof),England (Sebastian),4,4
+2026-12-18,05:35,Portugal (George),Belgium (Felix),4,3
+2026-12-18,05:45,Manchester City (Eric),Napoli (Odin),1,2
+2026-12-18,05:45,Real Madrid (Alexis),Barcelona (Panther),1,3
+2026-12-18,05:50,England (Sebastian),Belgium (Felix),4,1
+2026-12-18,05:50,Netherlands (Kristof),Germany (Dexter),3,5
+2026-12-18,06:00,Liverpool (Matrix),Napoli (Odin),4,0
+2026-12-18,06:00,Real Madrid (Alexis),Manchester City (Eric),4,1
+2026-12-18,06:05,England (Sebastian),Portugal (George),6,5
+2026-12-18,06:05,Germany (Dexter),Belgium (Felix),2,2
+2026-12-18,06:15,Barcelona (Panther),Liverpool (Matrix),5,5
+2026-12-18,06:15,Real Madrid (Alexis),Napoli (Odin),1,2
+2026-12-18,06:20,Germany (Dexter),England (Sebastian),2,3
+2026-12-18,06:20,Netherlands (Kristof),Portugal (George),6,5

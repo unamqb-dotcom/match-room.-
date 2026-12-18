@@ -10,1989 +10,1989 @@ Home
 Contacts
 
 
-FC27 SEASON 1
+FC27 SEASON 2
 All
-FC27 R439(SERIA A)14.12.2026
-FC27 R440(CHAMPIONS LEAGUE)14.12.2026
-FC27 R441(INTERNATIONAL)15.12.2026
-FC27 R442(PREMIER LEAGUE)15.12.2026
-FC27 R443(CHAMPIONS LEAGUE)15.12.2026
-FC27 R444(INTERNATIONAL)15.12.2026
-FC27 R445(INTERNATIONAL)15.12.2026
-FC27 R446(CHAMPIONS LEAGUE)15.12.2026
-FC27 R447(COPA LIBERTADORES)15.12.2026
-FC27 R448(LIGUE 1)15.12.2026
-FC27 R449(CHAMPIONS LEAGUE)15.12.2026
-FC27 R450(INTERNATIONAL)15.12.2026
-FC27 R451(SERIA A)15.12.2026
-FC27 R452(CHAMPIONS LEAGUE)15.12.2026
-FC27 R453(INTERNATIONAL)15.12.2026
-FC27 R454(PREMIER LEAGUE)15.12.2026
-FC27 R455(CHAMPIONS LEAGUE)15.12.2026
-FC27 R456(INTERNATIONAL)15.12.2026
-FC27 R457(CHAMPIONS LEAGUE)15.12.2026
-FC27 R458(INTERNATIONAL)15.12.2026
-FC27 R439(SERIA A)14.12.2026
+FC27 R31(PREMIER LEAGUE)17.12.2026
+FC27 R32(CHAMPIONS LEAGUE)17.12.2026
+FC27 R33(INTERNATIONAL)18.12.2026
+FC27 R34(LIGUE 1)18.12.2026
+FC27 R35(CHAMPIONS LEAGUE)18.12.2026
+FC27 R36(INTERNATIONAL)18.12.2026
+FC27 R37(INTERNATIONAL)18.12.2026
+FC27 R38(CHAMPIONS LEAGUE)18.12.2026
+FC27 R39(LIGUE 1)18.12.2026
+FC27 R40(SERIA A)18.12.2026
+FC27 R41(CHAMPIONS LEAGUE)18.12.2026
+FC27 R42(INTERNATIONAL)18.12.2026
+FC27 R43(PREMIER LEAGUE)18.12.2026
+FC27 R44(CHAMPIONS LEAGUE)18.12.2026
+FC27 R45(INTERNATIONAL)18.12.2026
+FC27 R46(LIGUE 1)18.12.2026
+FC27 R47(CHAMPIONS LEAGUE)18.12.2026
+FC27 R48(INTERNATIONAL)18.12.2026
+FC27 R49(CHAMPIONS LEAGUE)18.12.2026
+FC27 R50(INTERNATIONAL)18.12.2026
+FC27 R31(PREMIER LEAGUE)17.12.2026
 00:00
-Home Team		Away Team		
-Como (Andrew)
-3 - 3
-(HT 2-1)	
-Inter (Dominic)
-Juventus (Matrix)
-5 - 2
-(HT 2-2)	
-Milan (Dexter)
+Home Team		Away Team	
+Manchester City (Odin)
+0 - 1
+(HT 0-1)	
+Aston Villa (Panther)
+Newcastle United (Matrix)
+5 - 5
+(HT 4-1)	
+Everton (Eric)
 00:15
-Home Team		Away Team		
-Como (Andrew)
-3 - 1
+Home Team		Away Team	
+Everton (Eric)
+1 - 1
+(HT 0-0)	
+Aston Villa (Panther)
+Newcastle United (Matrix)
+4 - 6
+(HT 1-5)	
+Chelsea (Alexis)
+00:30
+Home Team		Away Team	
+Chelsea (Alexis)
+1 - 1
 (HT 1-1)	
-Bologna (Eric)
-Inter (Dominic)
+Aston Villa (Panther)
+Everton (Eric)
+1 - 3
+(HT 1-0)	
+Manchester City (Odin)
+00:45
+Home Team		Away Team	
+Chelsea (Alexis)
+2 - 4
+(HT 1-2)	
+Everton (Eric)
+Newcastle United (Matrix)
+3 - 1
+(HT 2-0)	
+Manchester City (Odin)
+01:00
+Home Team		Away Team	
+Aston Villa (Panther)
+4 - 4
+(HT 2-3)	
+Newcastle United (Matrix)
+Chelsea (Alexis)
+4 - 3
+(HT 0-2)	
+Manchester City (Odin)
+01:15
+Home Team		Away Team	
+Aston Villa (Panther)
+2 - 4
+(HT 1-3)	
+Manchester City (Odin)
+Everton (Eric)
+5 - 3
+(HT 4-1)	
+Newcastle United (Matrix)
+FC27 R32(CHAMPIONS LEAGUE)17.12.2026
+00:05
+Home Team		Away Team	
+Arsenal (Kristof)
+5 - 2
+(HT 1-1)	
+Inter (Felix)
+Manchester United (George)
+1 - 2
+(HT 0-1)	
+Borussia Dortmund (Dexter)
+00:20
+Home Team		Away Team	
+Arsenal (Kristof)
+2 - 3
+(HT 1-1)	
+Manchester City (Sebastian)
+Manchester United (George)
+4 - 2
+(HT 3-0)	
+Inter (Felix)
+00:35
+Home Team		Away Team	
+Arsenal (Kristof)
+3 - 6
+(HT 2-4)	
+Borussia Dortmund (Dexter)
+Manchester City (Sebastian)
+6 - 4
+(HT 4-2)	
+Inter (Felix)
+00:50
+Home Team		Away Team	
+Borussia Dortmund (Dexter)
+2 - 5
+(HT 1-2)	
+Inter (Felix)
+Manchester City (Sebastian)
+3 - 5
+(HT 1-3)	
+Manchester United (George)
+01:05
+Home Team		Away Team	
+Arsenal (Kristof)
+2 - 4
+(HT 0-3)	
+Manchester United (George)
+Borussia Dortmund (Dexter)
+4 - 2
+(HT 2-0)	
+Manchester City (Sebastian)
+01:20
+Home Team		Away Team	
+Borussia Dortmund (Dexter)
+4 - 3
+(HT 0-1)	
+Manchester United (George)
+Inter (Felix)
+4 - 3
+(HT 4-0)	
+Arsenal (Kristof)
+01:35
+Home Team		Away Team	
+Inter (Felix)
+4 - 1
+(HT 2-1)	
+Manchester United (George)
+Manchester City (Sebastian)
+2 - 5
+(HT 1-3)	
+Arsenal (Kristof)
+FC27 R33(INTERNATIONAL)18.12.2026
+01:45
+Home Team		Away Team	
+England (Panther)
+3 - 2
+(HT 0-0)	
+Argentina (Eric)
+Portugal (Alexis)
+3 - 6
+(HT 2-2)	
+Spain (Matrix)
+02:00
+Home Team		Away Team	
+England (Panther)
+1 - 3
+(HT 1-3)	
+Portugal (Alexis)
+France (Odin)
+1 - 1
+(HT 1-1)	
+Argentina (Eric)
+02:15
+Home Team		Away Team	
+Argentina (Eric)
+2 - 2
+(HT 1-2)	
+Portugal (Alexis)
+France (Odin)
+2 - 5
+(HT 1-4)	
+Spain (Matrix)
+02:30
+Home Team		Away Team	
+France (Odin)
+6 - 3
+(HT 3-1)	
+Portugal (Alexis)
+Spain (Matrix)
+3 - 0
+(HT 1-0)	
+England (Panther)
+02:45
+Home Team		Away Team	
+France (Odin)
+1 - 4
+(HT 1-1)	
+England (Panther)
+Spain (Matrix)
+5 - 5
+(HT 3-0)	
+Argentina (Eric)
+03:00
+Home Team		Away Team	
+Argentina (Eric)
+2 - 1
+(HT 1-0)	
+England (Panther)
+Spain (Matrix)
+2 - 2
+(HT 1-1)	
+Portugal (Alexis)
+03:15
+Home Team		Away Team	
+Argentina (Eric)
+2 - 2
+(HT 2-1)	
+France (Odin)
+Portugal (Alexis)
+1 - 2
+(HT 0-2)	
+England (Panther)
+03:30
+Home Team		Away Team	
+Portugal (Alexis)
+3 - 0
+(HT 0-2)	
+Argentina (Eric)
+Spain (Matrix)
+2 - 1
+(HT 2-1)	
+France (Odin)
+03:45
+Home Team		Away Team	
+England (Panther)
+3 - 4
+(HT 0-4)	
+Spain (Matrix)
+Portugal (Alexis)
+3 - 2
+(HT 3-1)	
+France (Odin)
+04:00
+Home Team		Away Team	
+Argentina (Eric)
+5 - 3
+(HT 4-1)	
+Spain (Matrix)
+England (Panther)
+2 - 1
+(HT 2-1)	
+France (Odin)
+FC27 R34(LIGUE 1)18.12.2026
+02:05
+Home Team		Away Team	
+Auxerre (Felix)
+3 - 3
+(HT 0-2)	
+Brest (Sebastian)
+Lille (Dexter)
+4 - 4
+(HT 1-2)	
+Lorient (Kristof)
+02:20
+Home Team		Away Team	
+Auxerre (Felix)
+2 - 4
+(HT 1-3)	
+Lille (Dexter)
+Marseille (George)
+6 - 4
+(HT 4-2)	
+Brest (Sebastian)
+02:35
+Home Team		Away Team	
+Brest (Sebastian)
+3 - 1
+(HT 1-0)	
+Lille (Dexter)
+Marseille (George)
+4 - 3
+(HT 4-1)	
+Lorient (Kristof)
+02:50
+Home Team		Away Team	
+Lorient (Kristof)
+6 - 4
+(HT 2-2)	
+Auxerre (Felix)
+Marseille (George)
+3 - 5
+(HT 0-4)	
+Lille (Dexter)
+03:05
+Home Team		Away Team	
+Lorient (Kristof)
+7 - 4
+(HT 3-2)	
+Brest (Sebastian)
+Marseille (George)
+4 - 1
+(HT 2-0)	
+Auxerre (Felix)
+03:20
+Home Team		Away Team	
+Brest (Sebastian)
+5 - 3
+(HT 4-3)	
+Auxerre (Felix)
+Lorient (Kristof)
+3 - 0
+(HT 3-0)	
+Lille (Dexter)
+03:35
+Home Team		Away Team	
+Brest (Sebastian)
+6 - 4
+(HT 4-2)	
+Marseille (George)
+Lille (Dexter)
+3 - 4
+(HT 3-2)	
+Auxerre (Felix)
+03:50
+Home Team		Away Team	
+Lille (Dexter)
+3 - 5
+(HT 1-2)	
+Brest (Sebastian)
+Lorient (Kristof)
+6 - 5
+(HT 4-3)	
+Marseille (George)
+04:05
+Home Team		Away Team	
+Auxerre (Felix)
+4 - 6
+(HT 2-3)	
+Lorient (Kristof)
+Lille (Dexter)
+5 - 4
+(HT 2-2)	
+Marseille (George)
+04:20
+Home Team		Away Team	
+Auxerre (Felix)
+2 - 2
+(HT 1-2)	
+Marseille (George)
+Brest (Sebastian)
+6 - 3
+(HT 2-2)	
+Lorient (Kristof)
+FC27 R35(CHAMPIONS LEAGUE)18.12.2026
+04:15
+Home Team		Away Team	
+Barcelona (Panther)
+2 - 2
+(HT 1-1)	
+Manchester City (Eric)
+Real Madrid (Alexis)
+4 - 3
+(HT 2-1)	
+Liverpool (Matrix)
+04:30
+Home Team		Away Team	
+Barcelona (Panther)
+2 - 4
+(HT 0-2)	
+Real Madrid (Alexis)
+Napoli (Odin)
+2 - 4
+(HT 1-2)	
+Manchester City (Eric)
+04:45
+Home Team		Away Team	
+Manchester City (Eric)
+1 - 1
+(HT 1-1)	
+Real Madrid (Alexis)
+Napoli (Odin)
+2 - 3
+(HT 0-2)	
+Liverpool (Matrix)
+05:00
+Home Team		Away Team	
+Liverpool (Matrix)
+4 - 6
+(HT 2-5)	
+Barcelona (Panther)
+Napoli (Odin)
+3 - 1
+(HT 2-0)	
+Real Madrid (Alexis)
+05:15
+Home Team		Away Team	
+Liverpool (Matrix)
+7 - 4
+(HT 3-3)	
+Manchester City (Eric)
+Napoli (Odin)
+2 - 1
+(HT 1-1)	
+Barcelona (Panther)
+05:30
+Home Team		Away Team	
+Liverpool (Matrix)
+4 - 6
+(HT 3-2)	
+Real Madrid (Alexis)
+Manchester City (Eric)
+2 - 2
+(HT 1-0)	
+Barcelona (Panther)
+05:45
+Home Team		Away Team	
+Manchester City (Eric)
+1 - 2
+(HT 0-1)	
+Napoli (Odin)
+Real Madrid (Alexis)
+1 - 3
+(HT 0-1)	
+Barcelona (Panther)
+06:00
+Home Team		Away Team	
+Liverpool (Matrix)
 4 - 0
 (HT 3-0)	
-Milan (Dexter)
-00:30
-Home Team		Away Team		
-Bologna (Eric)
-3 - 2
-(HT 2-0)	
-Milan (Dexter)
-Inter (Dominic)
-0 - 8
-(HT 0-5)	
-Juventus (Matrix)
-00:45
-Home Team		Away Team		
-Bologna (Eric)
-7 - 6
-(HT 5-2)	
-Inter (Dominic)
-Como (Andrew)
-2 - 3
-(HT 0-2)	
-Juventus (Matrix)
-01:00
-Home Team		Away Team		
-Bologna (Eric)
-2 - 3
-(HT 1-3)	
-Juventus (Matrix)
-Milan (Dexter)
-1 - 1
-(HT 0-1)	
-Como (Andrew)
-01:15
-Home Team		Away Team		
-Inter (Dominic)
-3 - 2
-(HT 1-0)	
-Como (Andrew)
-Milan (Dexter)
-4 - 7
-(HT 2-5)	
-Juventus (Matrix)
-FC27 R440(CHAMPIONS LEAGUE)14.12.2026
-00:05
-Home Team		Away Team		
-Club Brugge (Kaizen)
-2 - 4
-(HT 1-2)	
-Atletico Madrid (George)
-Real Madrid (Iron)
-1 - 5
-(HT 1-2)	
-Como (Felix)
-00:20
-Home Team		Away Team		
-Club Brugge (Kaizen)
-5 - 5
-(HT 2-1)	
-Barcelona (Gael)
-Real Madrid (Iron)
-3 - 3
-(HT 3-3)	
-Atletico Madrid (George)
-00:35
-Home Team		Away Team		
-Barcelona (Gael)
-5 - 4
-(HT 1-1)	
-Atletico Madrid (George)
-Club Brugge (Kaizen)
-2 - 4
-(HT 1-2)	
-Como (Felix)
-00:50
-Home Team		Away Team		
-Barcelona (Gael)
-4 - 3
-(HT 2-1)	
-Real Madrid (Iron)
-Como (Felix)
-4 - 3
-(HT 1-2)	
-Atletico Madrid (George)
-01:05
-Home Team		Away Team		
-Club Brugge (Kaizen)
-2 - 3
-(HT 0-1)	
-Real Madrid (Iron)
-Como (Felix)
-2 - 4
-(HT 0-2)	
-Barcelona (Gael)
-01:20
-Home Team		Away Team		
-Atletico Madrid (George)
-3 - 3
-(HT 2-2)	
-Club Brugge (Kaizen)
-Como (Felix)
-6 - 2
-(HT 2-1)	
-Real Madrid (Iron)
-01:35
-Home Team		Away Team		
-Atletico Madrid (George)
-2 - 3
-(HT 2-2)	
-Real Madrid (Iron)
-Barcelona (Gael)
-2 - 4
-(HT 1-3)	
-Club Brugge (Kaizen)
-FC27 R441(INTERNATIONAL)15.12.2026
-01:45
-Home Team		Away Team		
-Croatia (Eric)
-6 - 4
-(HT 4-1)	
-Argentina (Andrew)
-Germany (Dexter)
-5 - 6
-(HT 3-3)	
-Spain (Dominic)
-02:00
-Home Team		Away Team		
-England (Matrix)
-2 - 2
-(HT 1-0)	
-Spain (Dominic)
-Germany (Dexter)
-2 - 4
-(HT 1-1)	
-Croatia (Eric)
-02:15
-Home Team		Away Team		
-England (Matrix)
-3 - 2
-(HT 1-1)	
-Argentina (Andrew)
-Spain (Dominic)
-7 - 4
-(HT 4-1)	
-Croatia (Eric)
-02:30
-Home Team		Away Team		
-Argentina (Andrew)
+Napoli (Odin)
+Real Madrid (Alexis)
 4 - 1
-(HT 3-1)	
-Germany (Dexter)
-England (Matrix)
-5 - 2
-(HT 3-0)	
-Croatia (Eric)
-02:45
-Home Team		Away Team		
-Argentina (Andrew)
-8 - 1
-(HT 4-1)	
-Spain (Dominic)
-England (Matrix)
-6 - 2
-(HT 3-1)	
-Germany (Dexter)
-03:00
-Home Team		Away Team		
-Argentina (Andrew)
-5 - 5
-(HT 1-3)	
-Croatia (Eric)
-Spain (Dominic)
-2 - 5
-(HT 0-2)	
-Germany (Dexter)
-03:15
-Home Team		Away Team		
-Croatia (Eric)
-3 - 3
 (HT 1-1)	
-Germany (Dexter)
-Spain (Dominic)
-1 - 8
-(HT 0-4)	
-England (Matrix)
-03:30
-Home Team		Away Team		
-Argentina (Andrew)
-2 - 2
-(HT 0-0)	
-England (Matrix)
-Croatia (Eric)
-5 - 3
-(HT 4-1)	
-Spain (Dominic)
-03:45
-Home Team		Away Team		
-Croatia (Eric)
-3 - 4
-(HT 1-4)	
-England (Matrix)
-Germany (Dexter)
-4 - 1
-(HT 2-1)	
-Argentina (Andrew)
-04:00
-Home Team		Away Team		
-Germany (Dexter)
-8 - 6
-(HT 3-2)	
-England (Matrix)
-Spain (Dominic)
-1 - 2
-(HT 1-1)	
-Argentina (Andrew)
-FC27 R442(PREMIER LEAGUE)15.12.2026
-02:05
-Home Team		Away Team		
-Chelsea (Felix)
-3 - 5
-(HT 1-2)	
-Brighton (Kaizen)
-Leeds (George)
-3 - 5
-(HT 2-1)	
-Ipswich (Gael)
-02:20
-Home Team		Away Team		
-Bournemouth (Iron)
-4 - 3
-(HT 1-2)	
-Ipswich (Gael)
-Leeds (George)
-6 - 7
-(HT 4-3)	
-Chelsea (Felix)
-02:35
-Home Team		Away Team		
-Bournemouth (Iron)
-4 - 3
-(HT 2-0)	
-Brighton (Kaizen)
-Ipswich (Gael)
-3 - 5
-(HT 1-1)	
-Chelsea (Felix)
-02:50
-Home Team		Away Team		
-Bournemouth (Iron)
-4 - 6
-(HT 1-4)	
-Chelsea (Felix)
-Brighton (Kaizen)
-2 - 3
-(HT 1-2)	
-Leeds (George)
-03:05
-Home Team		Away Team		
-Bournemouth (Iron)
-2 - 4
-(HT 1-3)	
-Leeds (George)
-Brighton (Kaizen)
-5 - 4
-(HT 3-2)	
-Ipswich (Gael)
-03:20
-Home Team		Away Team		
-Brighton (Kaizen)
-5 - 5
-(HT 2-3)	
-Chelsea (Felix)
-Ipswich (Gael)
-6 - 4
-(HT 4-3)	
-Leeds (George)
-03:35
-Home Team		Away Team		
-Chelsea (Felix)
-1 - 2
-(HT 1-1)	
-Leeds (George)
-Ipswich (Gael)
-5 - 1
-(HT 3-0)	
-Bournemouth (Iron)
-03:50
-Home Team		Away Team		
-Brighton (Kaizen)
-8 - 8
-(HT 6-4)	
-Bournemouth (Iron)
-Chelsea (Felix)
-4 - 6
-(HT 0-3)	
-Ipswich (Gael)
-04:05
-Home Team		Away Team		
-Chelsea (Felix)
-7 - 5
-(HT 4-2)	
-Bournemouth (Iron)
-Leeds (George)
-2 - 3
-(HT 1-2)	
-Brighton (Kaizen)
-04:20
-Home Team		Away Team		
-Ipswich (Gael)
-4 - 7
-(HT 2-3)	
-Brighton (Kaizen)
-Leeds (George)
-5 - 1
-(HT 4-1)	
-Bournemouth (Iron)
-FC27 R443(CHAMPIONS LEAGUE)15.12.2026
-04:15
-Home Team		Away Team		
-Como (Dexter)
-6 - 3
-(HT 3-2)	
-Borussia Dortmund (Dominic)
-Napoli (Eric)
-4 - 6
-(HT 4-3)	
-Roma (Andrew)
-04:30
-Home Team		Away Team		
-Club Brugge (Matrix)
-4 - 1
-(HT 1-0)	
-Borussia Dortmund (Dominic)
-Como (Dexter)
-1 - 2
-(HT 0-0)	
-Napoli (Eric)
-04:45
-Home Team		Away Team		
-Borussia Dortmund (Dominic)
-3 - 2
-(HT 2-0)	
-Napoli (Eric)
-Club Brugge (Matrix)
-4 - 2
-(HT 2-0)	
-Roma (Andrew)
-05:00
-Home Team		Away Team		
-Club Brugge (Matrix)
-2 - 4
-(HT 1-3)	
-Napoli (Eric)
-Roma (Andrew)
-3 - 1
-(HT 3-0)	
-Como (Dexter)
-05:15
-Home Team		Away Team		
-Club Brugge (Matrix)
-3 - 3
-(HT 0-1)	
-Como (Dexter)
-Roma (Andrew)
-4 - 2
-(HT 3-0)	
-Borussia Dortmund (Dominic)
-05:30
-Home Team		Away Team		
-Borussia Dortmund (Dominic)
-3 - 2
-(HT 2-1)	
-Como (Dexter)
-Roma (Andrew)
-2 - 3
-(HT 1-3)	
-Napoli (Eric)
-05:45
-Home Team		Away Team		
-Borussia Dortmund (Dominic)
-5 - 9
-(HT 3-6)	
-Club Brugge (Matrix)
-Napoli (Eric)
-2 - 2
-(HT 2-0)	
-Como (Dexter)
-06:00
-Home Team		Away Team		
-Napoli (Eric)
-3 - 2
-(HT 2-2)	
-Borussia Dortmund (Dominic)
-Roma (Andrew)
-3 - 6
-(HT 2-3)	
-Club Brugge (Matrix)
+Manchester City (Eric)
 06:15
-Home Team		Away Team		
-Como (Dexter)
-4 - 2
-(HT 2-0)	
-Roma (Andrew)
-Napoli (Eric)
-5 - 4
-(HT 3-2)	
-Club Brugge (Matrix)
-06:30
-Home Team		Away Team		
-Borussia Dortmund (Dominic)
-4 - 2
-(HT 3-2)	
-Roma (Andrew)
-Como (Dexter)
-1 - 4
-(HT 0-3)	
-Club Brugge (Matrix)
-FC27 R444(INTERNATIONAL)15.12.2026
-04:35
-Home Team		Away Team		
-Croatia (Felix)
-5 - 6
-(HT 2-2)	
-Argentina (Kaizen)
-France (George)
-5 - 3
-(HT 2-2)	
-Germany (Gael)
-04:50
-Home Team		Away Team		
-France (George)
-2 - 3
+Home Team		Away Team	
+Barcelona (Panther)
+5 - 5
+(HT 4-3)	
+Liverpool (Matrix)
+Real Madrid (Alexis)
+1 - 2
 (HT 0-1)	
-Croatia (Felix)
-Switzerland (Iron)
+Napoli (Odin)
+06:30
+Home Team		Away Team	
+Barcelona (Panther)
+VS	
+Napoli (Odin)
+@ FIFA STREAM1
+Manchester City (Eric)
+VS	
+Liverpool (Matrix)
+@ FIFA STREAM2
+FC27 R36(INTERNATIONAL)18.12.2026
+04:35
+Home Team		Away Team	
+Belgium (Felix)
+6 - 3
+(HT 4-2)	
+England (Sebastian)
+Germany (Dexter)
+3 - 5
+(HT 0-3)	
+Netherlands (Kristof)
+04:50
+Home Team		Away Team	
+Belgium (Felix)
+4 - 2
+(HT 4-0)	
+Germany (Dexter)
+Portugal (George)
+5 - 4
+(HT 2-2)	
+England (Sebastian)
+05:05
+Home Team		Away Team	
+England (Sebastian)
+2 - 1
+(HT 0-1)	
+Germany (Dexter)
+Portugal (George)
+5 - 7
+(HT 2-4)	
+Netherlands (Kristof)
+05:20
+Home Team		Away Team	
+Netherlands (Kristof)
+2 - 5
+(HT 0-5)	
+Belgium (Felix)
+Portugal (George)
+3 - 6
+(HT 1-1)	
+Germany (Dexter)
+05:35
+Home Team		Away Team	
+Netherlands (Kristof)
+4 - 4
+(HT 2-2)	
+England (Sebastian)
+Portugal (George)
 4 - 3
 (HT 4-1)	
-Germany (Gael)
-05:05
-Home Team		Away Team		
-Germany (Gael)
-5 - 5
-(HT 2-2)	
-Croatia (Felix)
-Switzerland (Iron)
-5 - 4
-(HT 3-2)	
-Argentina (Kaizen)
-05:20
-Home Team		Away Team		
-Argentina (Kaizen)
-3 - 6
-(HT 2-2)	
-France (George)
-Switzerland (Iron)
-4 - 1
-(HT 3-1)	
-Croatia (Felix)
-05:35
-Home Team		Away Team		
-Argentina (Kaizen)
-6 - 3
-(HT 5-2)	
-Germany (Gael)
-Switzerland (Iron)
-2 - 3
-(HT 2-1)	
-France (George)
+Belgium (Felix)
 05:50
-Home Team		Away Team		
-Argentina (Kaizen)
-5 - 4
-(HT 5-3)	
-Croatia (Felix)
-Germany (Gael)
-5 - 4
-(HT 4-1)	
-France (George)
-06:05
-Home Team		Away Team		
-Croatia (Felix)
-2 - 3
-(HT 0-0)	
-France (George)
-Germany (Gael)
-4 - 2
-(HT 2-1)	
-Switzerland (Iron)
-06:20
-Home Team		Away Team		
-Argentina (Kaizen)
-5 - 3
-(HT 1-1)	
-Switzerland (Iron)
-Croatia (Felix)
-8 - 9
-(HT 5-6)	
-Germany (Gael)
-06:35
-Home Team		Away Team		
-Croatia (Felix)
+Home Team		Away Team	
+England (Sebastian)
+4 - 1
+(HT 4-0)	
+Belgium (Felix)
+Netherlands (Kristof)
 3 - 5
+(HT 0-2)	
+Germany (Dexter)
+06:05
+Home Team		Away Team	
+England (Sebastian)
+6 - 5
 (HT 2-2)	
-Switzerland (Iron)
-France (George)
-7 - 3
-(HT 2-2)	
-Argentina (Kaizen)
-06:50
-Home Team		Away Team		
-France (George)
+Portugal (George)
+Germany (Dexter)
+2 - 2
+(HT 1-0)	
+Belgium (Felix)
+06:20
+Home Team		Away Team	
+Germany (Dexter)
+2 - 3
+(HT 0-3)	
+England (Sebastian)
+Netherlands (Kristof)
+6 - 5
+(HT 2-4)	
+Portugal (George)
+06:35
+Home Team		Away Team	
+Belgium (Felix)
 VS	
-Switzerland (Iron)
-@ FIFA STREAM3
-Germany (Gael)
-VS	
-Argentina (Kaizen)
+Netherlands (Kristof)
 @ FIFA STREAM4
-FC27 R445(INTERNATIONAL)15.12.2026
+Germany (Dexter)
+VS	
+Portugal (George)
+@ FIFA STREAM3
+06:50
+Home Team		Away Team	
+Belgium (Felix)
+VS	
+Portugal (George)
+@ FIFA STREAM3
+England (Sebastian)
+VS	
+Netherlands (Kristof)
+@ FIFA STREAM4
+FC27 R37(INTERNATIONAL)18.12.2026
 07:00
-Home Team		Away Team		
-Germany (Kai)
+Home Team		Away Team	
+Germany (Cezar)
 VS	
-Argentina (Spartan)
+France (Cleo)
 @ FIFA STREAM1
-Netherlands (Beckham)
+Italy (Leonardo)
 VS	
-Spain (VanGogh)
+England (Donatello)
 @ FIFA STREAM2
 07:15
-Home Team		Away Team		
-Belgium (Pascal)
+Home Team		Away Team	
+Argentina (Gabriel)
 VS	
-Argentina (Spartan)
+France (Cleo)
 @ FIFA STREAM1
-Germany (Kai)
+Germany (Cezar)
 VS	
-Netherlands (Beckham)
+Italy (Leonardo)
 @ FIFA STREAM2
 07:30
-Home Team		Away Team		
-Argentina (Spartan)
+Home Team		Away Team	
+Argentina (Gabriel)
 VS	
-Netherlands (Beckham)
+England (Donatello)
+@ FIFA STREAM1
+France (Cleo)
+VS	
+Italy (Leonardo)
 @ FIFA STREAM2
-Belgium (Pascal)
-VS	
-Spain (VanGogh)
-@ FIFA STREAM1
 07:45
-Home Team		Away Team		
-Belgium (Pascal)
+Home Team		Away Team	
+Argentina (Gabriel)
 VS	
-Netherlands (Beckham)
+Italy (Leonardo)
 @ FIFA STREAM1
-Spain (VanGogh)
+England (Donatello)
 VS	
-Germany (Kai)
+Germany (Cezar)
 @ FIFA STREAM2
 08:00
-Home Team		Away Team		
-Belgium (Pascal)
+Home Team		Away Team	
+Argentina (Gabriel)
 VS	
-Germany (Kai)
+Germany (Cezar)
 @ FIFA STREAM1
-Spain (VanGogh)
+England (Donatello)
 VS	
-Argentina (Spartan)
+France (Cleo)
 @ FIFA STREAM2
 08:15
-Home Team		Away Team		
-Argentina (Spartan)
+Home Team		Away Team	
+England (Donatello)
 VS	
-Germany (Kai)
-@ FIFA STREAM1
-Spain (VanGogh)
-VS	
-Netherlands (Beckham)
+Italy (Leonardo)
 @ FIFA STREAM2
-08:30
-Home Team		Away Team		
-Argentina (Spartan)
+France (Cleo)
 VS	
-Belgium (Pascal)
+Germany (Cezar)
 @ FIFA STREAM1
-Netherlands (Beckham)
+08:30
+Home Team		Away Team	
+France (Cleo)
 VS	
-Germany (Kai)
+Argentina (Gabriel)
+@ FIFA STREAM1
+Italy (Leonardo)
+VS	
+Germany (Cezar)
 @ FIFA STREAM2
 08:45
-Home Team		Away Team		
-Netherlands (Beckham)
+Home Team		Away Team	
+England (Donatello)
 VS	
-Argentina (Spartan)
-@ FIFA STREAM2
-Spain (VanGogh)
-VS	
-Belgium (Pascal)
+Argentina (Gabriel)
 @ FIFA STREAM1
-09:00
-Home Team		Away Team		
-Germany (Kai)
+Italy (Leonardo)
 VS	
-Spain (VanGogh)
+France (Cleo)
 @ FIFA STREAM2
-Netherlands (Beckham)
+09:00
+Home Team		Away Team	
+Germany (Cezar)
 VS	
-Belgium (Pascal)
+England (Donatello)
+@ FIFA STREAM2
+Italy (Leonardo)
+VS	
+Argentina (Gabriel)
 @ FIFA STREAM1
 09:15
-Home Team		Away Team		
-Argentina (Spartan)
+Home Team		Away Team	
+France (Cleo)
 VS	
-Spain (VanGogh)
+England (Donatello)
 @ FIFA STREAM2
-Germany (Kai)
+Germany (Cezar)
 VS	
-Belgium (Pascal)
+Argentina (Gabriel)
 @ FIFA STREAM1
-FC27 R446(CHAMPIONS LEAGUE)15.12.2026
+FC27 R38(CHAMPIONS LEAGUE)18.12.2026
 07:20
-Home Team		Away Team		
-Como (Gabriel)
+Home Team		Away Team	
+Barcelona (Alexander)
 VS	
-Borussia Dortmund (Oliver)
-@ FIFA STREAM3
-Real Madrid (Cezar)
-VS	
-Manchester City (Cleo)
+Como (VanGogh)
 @ FIFA STREAM4
+Napoli (Haidan)
+VS	
+Roma (Spartan)
+@ FIFA STREAM3
 07:35
-Home Team		Away Team		
-Como (Gabriel)
+Home Team		Away Team	
+Borussia Dortmund (Pascal)
 VS	
-Real Madrid (Cezar)
-@ FIFA STREAM4
-Napoli (Leonardo)
-VS	
-Borussia Dortmund (Oliver)
+Roma (Spartan)
 @ FIFA STREAM3
+Napoli (Haidan)
+VS	
+Barcelona (Alexander)
+@ FIFA STREAM4
 07:50
-Home Team		Away Team		
-Borussia Dortmund (Oliver)
+Home Team		Away Team	
+Borussia Dortmund (Pascal)
 VS	
-Real Madrid (Cezar)
-@ FIFA STREAM4
-Napoli (Leonardo)
-VS	
-Manchester City (Cleo)
+Como (VanGogh)
 @ FIFA STREAM3
+Roma (Spartan)
+VS	
+Barcelona (Alexander)
+@ FIFA STREAM4
 08:05
-Home Team		Away Team		
-Manchester City (Cleo)
+Home Team		Away Team	
+Borussia Dortmund (Pascal)
 VS	
-Como (Gabriel)
-@ FIFA STREAM4
-Napoli (Leonardo)
-VS	
-Real Madrid (Cezar)
+Barcelona (Alexander)
 @ FIFA STREAM3
+Como (VanGogh)
+VS	
+Napoli (Haidan)
+@ FIFA STREAM4
 08:20
-Home Team		Away Team		
-Manchester City (Cleo)
+Home Team		Away Team	
+Borussia Dortmund (Pascal)
 VS	
-Borussia Dortmund (Oliver)
-@ FIFA STREAM4
-Napoli (Leonardo)
-VS	
-Como (Gabriel)
+Napoli (Haidan)
 @ FIFA STREAM3
+Como (VanGogh)
+VS	
+Roma (Spartan)
+@ FIFA STREAM4
 08:35
-Home Team		Away Team		
-Borussia Dortmund (Oliver)
+Home Team		Away Team	
+Como (VanGogh)
 VS	
-Como (Gabriel)
-@ FIFA STREAM3
-Manchester City (Cleo)
-VS	
-Real Madrid (Cezar)
+Barcelona (Alexander)
 @ FIFA STREAM4
+Roma (Spartan)
+VS	
+Napoli (Haidan)
+@ FIFA STREAM3
 08:50
-Home Team		Away Team		
-Borussia Dortmund (Oliver)
+Home Team		Away Team	
+Barcelona (Alexander)
 VS	
-Napoli (Leonardo)
-@ FIFA STREAM3
-Real Madrid (Cezar)
-VS	
-Como (Gabriel)
+Napoli (Haidan)
 @ FIFA STREAM4
+Roma (Spartan)
+VS	
+Borussia Dortmund (Pascal)
+@ FIFA STREAM3
 09:05
-Home Team		Away Team		
-Manchester City (Cleo)
+Home Team		Away Team	
+Barcelona (Alexander)
 VS	
-Napoli (Leonardo)
-@ FIFA STREAM3
-Real Madrid (Cezar)
-VS	
-Borussia Dortmund (Oliver)
+Roma (Spartan)
 @ FIFA STREAM4
+Como (VanGogh)
+VS	
+Borussia Dortmund (Pascal)
+@ FIFA STREAM3
 09:20
-Home Team		Away Team		
-Como (Gabriel)
+Home Team		Away Team	
+Barcelona (Alexander)
 VS	
-Manchester City (Cleo)
-@ FIFA STREAM4
-Real Madrid (Cezar)
-VS	
-Napoli (Leonardo)
+Borussia Dortmund (Pascal)
 @ FIFA STREAM3
+Napoli (Haidan)
+VS	
+Como (VanGogh)
+@ FIFA STREAM4
 09:35
-Home Team		Away Team		
-Borussia Dortmund (Oliver)
+Home Team		Away Team	
+Napoli (Haidan)
 VS	
-Manchester City (Cleo)
-@ FIFA STREAM4
-Como (Gabriel)
-VS	
-Napoli (Leonardo)
+Borussia Dortmund (Pascal)
 @ FIFA STREAM3
-FC27 R447(COPA LIBERTADORES)15.12.2026
+Roma (Spartan)
+VS	
+Como (VanGogh)
+@ FIFA STREAM4
+FC27 R39(LIGUE 1)18.12.2026
 09:45
-Home Team		Away Team		
-Flamengo (Kai)
+Home Team		Away Team	
+Monaco (Leonardo)
 VS	
-Palmeiras (Spartan)
-@ FIFA STREAM1
-Fluminense (Beckham)
-VS	
-Cruzeiro (VanGogh)
+Lens (Donatello)
 @ FIFA STREAM2
-10:00
-Home Team		Away Team		
-Boca Juniors (Pascal)
+Nice (Cezar)
 VS	
-Palmeiras (Spartan)
+Toulouse (Cleo)
 @ FIFA STREAM1
-Flamengo (Kai)
+10:00
+Home Team		Away Team	
+Brest (Gabriel)
 VS	
-Fluminense (Beckham)
+Toulouse (Cleo)
+@ FIFA STREAM1
+Nice (Cezar)
+VS	
+Monaco (Leonardo)
 @ FIFA STREAM2
 10:15
-Home Team		Away Team		
-Boca Juniors (Pascal)
+Home Team		Away Team	
+Brest (Gabriel)
 VS	
-Cruzeiro (VanGogh)
+Lens (Donatello)
 @ FIFA STREAM1
-Palmeiras (Spartan)
+Toulouse (Cleo)
 VS	
-Fluminense (Beckham)
+Monaco (Leonardo)
 @ FIFA STREAM2
 10:30
-Home Team		Away Team		
-Boca Juniors (Pascal)
+Home Team		Away Team	
+Brest (Gabriel)
 VS	
-Fluminense (Beckham)
+Monaco (Leonardo)
 @ FIFA STREAM1
-Cruzeiro (VanGogh)
+Lens (Donatello)
 VS	
-Flamengo (Kai)
+Nice (Cezar)
 @ FIFA STREAM2
 10:45
-Home Team		Away Team		
-Boca Juniors (Pascal)
+Home Team		Away Team	
+Brest (Gabriel)
 VS	
-Flamengo (Kai)
+Nice (Cezar)
 @ FIFA STREAM1
-Cruzeiro (VanGogh)
+Lens (Donatello)
 VS	
-Palmeiras (Spartan)
+Toulouse (Cleo)
 @ FIFA STREAM2
 11:00
-Home Team		Away Team		
-Cruzeiro (VanGogh)
+Home Team		Away Team	
+Lens (Donatello)
 VS	
-Fluminense (Beckham)
+Monaco (Leonardo)
 @ FIFA STREAM2
-Palmeiras (Spartan)
+Toulouse (Cleo)
 VS	
-Flamengo (Kai)
+Nice (Cezar)
 @ FIFA STREAM1
 11:15
-Home Team		Away Team		
-Fluminense (Beckham)
+Home Team		Away Team	
+Monaco (Leonardo)
 VS	
-Flamengo (Kai)
+Nice (Cezar)
 @ FIFA STREAM2
-Palmeiras (Spartan)
+Toulouse (Cleo)
 VS	
-Boca Juniors (Pascal)
+Brest (Gabriel)
 @ FIFA STREAM1
 11:30
-Home Team		Away Team		
-Cruzeiro (VanGogh)
+Home Team		Away Team	
+Lens (Donatello)
 VS	
-Boca Juniors (Pascal)
+Brest (Gabriel)
 @ FIFA STREAM1
-Fluminense (Beckham)
+Monaco (Leonardo)
 VS	
-Palmeiras (Spartan)
+Toulouse (Cleo)
 @ FIFA STREAM2
 11:45
-Home Team		Away Team		
-Flamengo (Kai)
+Home Team		Away Team	
+Monaco (Leonardo)
 VS	
-Cruzeiro (VanGogh)
-@ FIFA STREAM2
-Fluminense (Beckham)
-VS	
-Boca Juniors (Pascal)
+Brest (Gabriel)
 @ FIFA STREAM1
+Nice (Cezar)
+VS	
+Lens (Donatello)
+@ FIFA STREAM2
 12:00
-Home Team		Away Team		
-Flamengo (Kai)
+Home Team		Away Team	
+Nice (Cezar)
 VS	
-Boca Juniors (Pascal)
+Brest (Gabriel)
 @ FIFA STREAM1
-Palmeiras (Spartan)
+Toulouse (Cleo)
 VS	
-Cruzeiro (VanGogh)
+Lens (Donatello)
 @ FIFA STREAM2
-FC27 R448(LIGUE 1)15.12.2026
+FC27 R40(SERIA A)18.12.2026
 10:05
-Home Team		Away Team		
-Lille (Cezar)
+Home Team		Away Team	
+Lazio (Alexander)
 VS	
-Monaco (Cleo)
+Napoli (VanGogh)
 @ FIFA STREAM4
-Lyon (Gabriel)
+Milan (Haidan)
 VS	
-Marseille (Oliver)
+Roma (Spartan)
 @ FIFA STREAM3
 10:20
-Home Team		Away Team		
-Lyon (Gabriel)
+Home Team		Away Team	
+Inter (Pascal)
 VS	
-Lille (Cezar)
-@ FIFA STREAM4
-Strasbourg (Leonardo)
-VS	
-Marseille (Oliver)
+Roma (Spartan)
 @ FIFA STREAM3
+Milan (Haidan)
+VS	
+Lazio (Alexander)
+@ FIFA STREAM4
 10:35
-Home Team		Away Team		
-Marseille (Oliver)
+Home Team		Away Team	
+Inter (Pascal)
 VS	
-Lille (Cezar)
-@ FIFA STREAM4
-Strasbourg (Leonardo)
-VS	
-Monaco (Cleo)
+Napoli (VanGogh)
 @ FIFA STREAM3
+Roma (Spartan)
+VS	
+Lazio (Alexander)
+@ FIFA STREAM4
 10:50
-Home Team		Away Team		
-Monaco (Cleo)
+Home Team		Away Team	
+Inter (Pascal)
 VS	
-Lyon (Gabriel)
-@ FIFA STREAM4
-Strasbourg (Leonardo)
-VS	
-Lille (Cezar)
+Lazio (Alexander)
 @ FIFA STREAM3
+Napoli (VanGogh)
+VS	
+Milan (Haidan)
+@ FIFA STREAM4
 11:05
-Home Team		Away Team		
-Monaco (Cleo)
+Home Team		Away Team	
+Inter (Pascal)
 VS	
-Marseille (Oliver)
-@ FIFA STREAM4
-Strasbourg (Leonardo)
-VS	
-Lyon (Gabriel)
+Milan (Haidan)
 @ FIFA STREAM3
+Napoli (VanGogh)
+VS	
+Roma (Spartan)
+@ FIFA STREAM4
 11:20
-Home Team		Away Team		
-Marseille (Oliver)
+Home Team		Away Team	
+Napoli (VanGogh)
 VS	
-Lyon (Gabriel)
+Lazio (Alexander)
+@ FIFA STREAM4
+Roma (Spartan)
+VS	
+Milan (Haidan)
 @ FIFA STREAM3
-Monaco (Cleo)
-VS	
-Lille (Cezar)
-@ FIFA STREAM4
 11:35
-Home Team		Away Team		
-Lille (Cezar)
+Home Team		Away Team	
+Lazio (Alexander)
 VS	
-Lyon (Gabriel)
+Milan (Haidan)
 @ FIFA STREAM4
-Marseille (Oliver)
+Roma (Spartan)
 VS	
-Strasbourg (Leonardo)
+Inter (Pascal)
 @ FIFA STREAM3
 11:50
-Home Team		Away Team		
-Lille (Cezar)
+Home Team		Away Team	
+Lazio (Alexander)
 VS	
-Marseille (Oliver)
+Roma (Spartan)
 @ FIFA STREAM4
-Monaco (Cleo)
+Napoli (VanGogh)
 VS	
-Strasbourg (Leonardo)
+Inter (Pascal)
 @ FIFA STREAM3
 12:05
-Home Team		Away Team		
-Lille (Cezar)
+Home Team		Away Team	
+Lazio (Alexander)
 VS	
-Strasbourg (Leonardo)
+Inter (Pascal)
 @ FIFA STREAM3
-Lyon (Gabriel)
+Milan (Haidan)
 VS	
-Monaco (Cleo)
+Napoli (VanGogh)
 @ FIFA STREAM4
 12:20
-Home Team		Away Team		
-Lyon (Gabriel)
+Home Team		Away Team	
+Milan (Haidan)
 VS	
-Strasbourg (Leonardo)
+Inter (Pascal)
 @ FIFA STREAM3
-Marseille (Oliver)
+Roma (Spartan)
 VS	
-Monaco (Cleo)
+Napoli (VanGogh)
 @ FIFA STREAM4
-FC27 R449(CHAMPIONS LEAGUE)15.12.2026
+FC27 R41(CHAMPIONS LEAGUE)18.12.2026
 12:15
-Home Team		Away Team		
-Bayern Munich (Kai)
+Home Team		Away Team	
+Arsenal (Leonardo)
 VS	
-Atletico Madrid (Spartan)
+Atletico Madrid (Donatello)
+@ FIFA STREAM2
+Inter (Cezar)
+VS	
+Roma (Cleo)
 @ FIFA STREAM1
-Manchester City (Beckham)
-VS	
-Liverpool (VanGogh)
-@ FIFA STREAM2
 12:30
-Home Team		Away Team		
-Bayern Munich (Kai)
+Home Team		Away Team	
+Inter (Cezar)
 VS	
-Manchester City (Beckham)
+Arsenal (Leonardo)
 @ FIFA STREAM2
-PSG (Pascal)
+Napoli (Gabriel)
 VS	
-Atletico Madrid (Spartan)
+Roma (Cleo)
 @ FIFA STREAM1
 12:45
-Home Team		Away Team		
-Atletico Madrid (Spartan)
+Home Team		Away Team	
+Napoli (Gabriel)
 VS	
-Manchester City (Beckham)
-@ FIFA STREAM2
-PSG (Pascal)
-VS	
-Liverpool (VanGogh)
+Atletico Madrid (Donatello)
 @ FIFA STREAM1
-13:00
-Home Team		Away Team		
-Liverpool (VanGogh)
+Roma (Cleo)
 VS	
-Bayern Munich (Kai)
+Arsenal (Leonardo)
 @ FIFA STREAM2
-PSG (Pascal)
+13:00
+Home Team		Away Team	
+Atletico Madrid (Donatello)
 VS	
-Manchester City (Beckham)
+Inter (Cezar)
+@ FIFA STREAM2
+Napoli (Gabriel)
+VS	
+Arsenal (Leonardo)
 @ FIFA STREAM1
 13:15
-Home Team		Away Team		
-Liverpool (VanGogh)
+Home Team		Away Team	
+Atletico Madrid (Donatello)
 VS	
-Atletico Madrid (Spartan)
+Roma (Cleo)
 @ FIFA STREAM2
-PSG (Pascal)
+Napoli (Gabriel)
 VS	
-Bayern Munich (Kai)
+Inter (Cezar)
 @ FIFA STREAM1
 13:30
-Home Team		Away Team		
-Atletico Madrid (Spartan)
+Home Team		Away Team	
+Atletico Madrid (Donatello)
 VS	
-Bayern Munich (Kai)
-@ FIFA STREAM1
-Liverpool (VanGogh)
-VS	
-Manchester City (Beckham)
+Arsenal (Leonardo)
 @ FIFA STREAM2
+Roma (Cleo)
+VS	
+Inter (Cezar)
+@ FIFA STREAM1
 13:45
-Home Team		Away Team		
-Atletico Madrid (Spartan)
+Home Team		Away Team	
+Arsenal (Leonardo)
 VS	
-PSG (Pascal)
-@ FIFA STREAM1
-Manchester City (Beckham)
-VS	
-Bayern Munich (Kai)
+Inter (Cezar)
 @ FIFA STREAM2
+Roma (Cleo)
+VS	
+Napoli (Gabriel)
+@ FIFA STREAM1
 14:00
-Home Team		Away Team		
-Liverpool (VanGogh)
+Home Team		Away Team	
+Arsenal (Leonardo)
 VS	
-PSG (Pascal)
-@ FIFA STREAM1
-Manchester City (Beckham)
-VS	
-Atletico Madrid (Spartan)
+Roma (Cleo)
 @ FIFA STREAM2
+Atletico Madrid (Donatello)
+VS	
+Napoli (Gabriel)
+@ FIFA STREAM1
 14:15
-Home Team		Away Team		
-Bayern Munich (Kai)
+Home Team		Away Team	
+Arsenal (Leonardo)
 VS	
-Liverpool (VanGogh)
-@ FIFA STREAM2
-Manchester City (Beckham)
-VS	
-PSG (Pascal)
+Napoli (Gabriel)
 @ FIFA STREAM1
+Inter (Cezar)
+VS	
+Atletico Madrid (Donatello)
+@ FIFA STREAM2
 14:30
-Home Team		Away Team		
-Atletico Madrid (Spartan)
+Home Team		Away Team	
+Inter (Cezar)
 VS	
-Liverpool (VanGogh)
-@ FIFA STREAM2
-Bayern Munich (Kai)
-VS	
-PSG (Pascal)
+Napoli (Gabriel)
 @ FIFA STREAM1
-FC27 R450(INTERNATIONAL)15.12.2026
+Roma (Cleo)
+VS	
+Atletico Madrid (Donatello)
+@ FIFA STREAM2
+FC27 R42(INTERNATIONAL)18.12.2026
 12:35
-Home Team		Away Team		
-France (Cezar)
+Home Team		Away Team	
+Italy (Alexander)
 VS	
-Croatia (Cleo)
+Colombia (VanGogh)
 @ FIFA STREAM4
-Switzerland (Gabriel)
+Mexico (Haidan)
 VS	
-England (Oliver)
+Germany (Spartan)
 @ FIFA STREAM3
 12:50
-Home Team		Away Team		
-Spain (Leonardo)
+Home Team		Away Team	
+Mexico (Haidan)
 VS	
-England (Oliver)
+Italy (Alexander)
+@ FIFA STREAM4
+Switzerland (Pascal)
+VS	
+Germany (Spartan)
 @ FIFA STREAM3
-Switzerland (Gabriel)
-VS	
-France (Cezar)
-@ FIFA STREAM4
 13:05
-Home Team		Away Team		
-England (Oliver)
+Home Team		Away Team	
+Germany (Spartan)
 VS	
-France (Cezar)
+Italy (Alexander)
 @ FIFA STREAM4
-Spain (Leonardo)
+Switzerland (Pascal)
 VS	
-Croatia (Cleo)
+Colombia (VanGogh)
 @ FIFA STREAM3
 13:20
-Home Team		Away Team		
-Croatia (Cleo)
+Home Team		Away Team	
+Colombia (VanGogh)
 VS	
-Switzerland (Gabriel)
+Mexico (Haidan)
 @ FIFA STREAM4
-Spain (Leonardo)
+Switzerland (Pascal)
 VS	
-France (Cezar)
+Italy (Alexander)
 @ FIFA STREAM3
 13:35
-Home Team		Away Team		
-Croatia (Cleo)
+Home Team		Away Team	
+Colombia (VanGogh)
 VS	
-England (Oliver)
+Germany (Spartan)
 @ FIFA STREAM4
-Spain (Leonardo)
+Switzerland (Pascal)
 VS	
-Switzerland (Gabriel)
+Mexico (Haidan)
 @ FIFA STREAM3
 13:50
-Home Team		Away Team		
-Croatia (Cleo)
+Home Team		Away Team	
+Colombia (VanGogh)
 VS	
-France (Cezar)
+Italy (Alexander)
 @ FIFA STREAM4
-England (Oliver)
+Germany (Spartan)
 VS	
-Switzerland (Gabriel)
+Mexico (Haidan)
 @ FIFA STREAM3
 14:05
-Home Team		Away Team		
-England (Oliver)
+Home Team		Away Team	
+Germany (Spartan)
 VS	
-Spain (Leonardo)
+Switzerland (Pascal)
 @ FIFA STREAM3
-France (Cezar)
+Italy (Alexander)
 VS	
-Switzerland (Gabriel)
+Mexico (Haidan)
 @ FIFA STREAM4
 14:20
-Home Team		Away Team		
-Croatia (Cleo)
+Home Team		Away Team	
+Colombia (VanGogh)
 VS	
-Spain (Leonardo)
+Switzerland (Pascal)
 @ FIFA STREAM3
-France (Cezar)
+Italy (Alexander)
 VS	
-England (Oliver)
+Germany (Spartan)
 @ FIFA STREAM4
 14:35
-Home Team		Away Team		
-France (Cezar)
+Home Team		Away Team	
+Italy (Alexander)
 VS	
-Spain (Leonardo)
+Switzerland (Pascal)
 @ FIFA STREAM3
-Switzerland (Gabriel)
+Mexico (Haidan)
 VS	
-Croatia (Cleo)
+Colombia (VanGogh)
 @ FIFA STREAM4
 14:50
-Home Team		Away Team		
-England (Oliver)
+Home Team		Away Team	
+Germany (Spartan)
 VS	
-Croatia (Cleo)
+Colombia (VanGogh)
 @ FIFA STREAM4
-Switzerland (Gabriel)
+Mexico (Haidan)
 VS	
-Spain (Leonardo)
+Switzerland (Pascal)
 @ FIFA STREAM3
-FC27 R451(SERIA A)15.12.2026
+FC27 R43(PREMIER LEAGUE)18.12.2026
 15:00
-Home Team		Away Team		
-Juventus (Flash)
+Home Team		Away Team	
+Aston Villa (Logan)
 VS	
-Inter (Logan)
+Everton (Maverick)
 @ FIFA STREAM1
-Milan (Lorenzo)
+Chelsea (Eric)
 VS	
-Bologna (Noah)
+Newcastle United (Oliver)
 @ FIFA STREAM2
 15:15
-Home Team		Away Team		
-Como (Alexis)
+Home Team		Away Team	
+Aston Villa (Logan)
 VS	
-Inter (Logan)
-@ FIFA STREAM1
-Juventus (Flash)
-VS	
-Milan (Lorenzo)
+Chelsea (Eric)
 @ FIFA STREAM2
+Manchester City (Lorenzo)
+VS	
+Everton (Maverick)
+@ FIFA STREAM1
 15:30
-Home Team		Away Team		
-Como (Alexis)
+Home Team		Away Team	
+Everton (Maverick)
 VS	
-Bologna (Noah)
-@ FIFA STREAM1
-Inter (Logan)
-VS	
-Milan (Lorenzo)
+Chelsea (Eric)
 @ FIFA STREAM2
+Manchester City (Lorenzo)
+VS	
+Newcastle United (Oliver)
+@ FIFA STREAM1
 15:45
-Home Team		Away Team		
-Bologna (Noah)
+Home Team		Away Team	
+Manchester City (Lorenzo)
 VS	
-Juventus (Flash)
-@ FIFA STREAM2
-Como (Alexis)
-VS	
-Milan (Lorenzo)
+Chelsea (Eric)
 @ FIFA STREAM1
+Newcastle United (Oliver)
+VS	
+Aston Villa (Logan)
+@ FIFA STREAM2
 16:00
-Home Team		Away Team		
-Bologna (Noah)
+Home Team		Away Team	
+Manchester City (Lorenzo)
 VS	
-Inter (Logan)
-@ FIFA STREAM2
-Como (Alexis)
-VS	
-Juventus (Flash)
+Aston Villa (Logan)
 @ FIFA STREAM1
+Newcastle United (Oliver)
+VS	
+Everton (Maverick)
+@ FIFA STREAM2
 16:15
-Home Team		Away Team		
-Bologna (Noah)
+Home Team		Away Team	
+Everton (Maverick)
 VS	
-Milan (Lorenzo)
-@ FIFA STREAM2
-Inter (Logan)
-VS	
-Juventus (Flash)
+Aston Villa (Logan)
 @ FIFA STREAM1
+Newcastle United (Oliver)
+VS	
+Chelsea (Eric)
+@ FIFA STREAM2
 16:30
-Home Team		Away Team		
-Inter (Logan)
+Home Team		Away Team	
+Chelsea (Eric)
 VS	
-Como (Alexis)
-@ FIFA STREAM1
-Milan (Lorenzo)
-VS	
-Juventus (Flash)
+Aston Villa (Logan)
 @ FIFA STREAM2
+Everton (Maverick)
+VS	
+Manchester City (Lorenzo)
+@ FIFA STREAM1
 16:45
-Home Team		Away Team		
-Bologna (Noah)
+Home Team		Away Team	
+Chelsea (Eric)
 VS	
-Como (Alexis)
+Everton (Maverick)
+@ FIFA STREAM2
+Newcastle United (Oliver)
+VS	
+Manchester City (Lorenzo)
 @ FIFA STREAM1
-Milan (Lorenzo)
-VS	
-Inter (Logan)
-@ FIFA STREAM2
 17:00
-Home Team		Away Team		
-Juventus (Flash)
+Home Team		Away Team	
+Aston Villa (Logan)
 VS	
-Bologna (Noah)
+Newcastle United (Oliver)
 @ FIFA STREAM2
-Milan (Lorenzo)
+Chelsea (Eric)
 VS	
-Como (Alexis)
+Manchester City (Lorenzo)
 @ FIFA STREAM1
 17:15
-Home Team		Away Team		
-Inter (Logan)
+Home Team		Away Team	
+Aston Villa (Logan)
 VS	
-Bologna (Noah)
-@ FIFA STREAM2
-Juventus (Flash)
-VS	
-Como (Alexis)
+Manchester City (Lorenzo)
 @ FIFA STREAM1
-FC27 R452(CHAMPIONS LEAGUE)15.12.2026
+Everton (Maverick)
+VS	
+Newcastle United (Oliver)
+@ FIFA STREAM2
+FC27 R44(CHAMPIONS LEAGUE)18.12.2026
 15:20
-Home Team		Away Team		
-Atletico Madrid (William)
+Home Team		Away Team	
+Borussia Dortmund (Kaizen)
 VS	
-Como (Alexander)
+Arsenal (Nathan)
+@ FIFA STREAM4
+Inter (Adriano)
+VS	
+Manchester City (Lucas)
 @ FIFA STREAM3
-Barcelona (Nathan)
-VS	
-Club Brugge (Haidan)
-@ FIFA STREAM4
 15:35
-Home Team		Away Team		
-Atletico Madrid (William)
+Home Team		Away Team	
+Inter (Adriano)
 VS	
-Barcelona (Nathan)
+Borussia Dortmund (Kaizen)
 @ FIFA STREAM4
-Real Madrid (Lucas)
+Manchester United (Iron)
 VS	
-Como (Alexander)
+Manchester City (Lucas)
 @ FIFA STREAM3
 15:50
-Home Team		Away Team		
-Como (Alexander)
+Home Team		Away Team	
+Manchester City (Lucas)
 VS	
-Barcelona (Nathan)
+Borussia Dortmund (Kaizen)
 @ FIFA STREAM4
-Real Madrid (Lucas)
+Manchester United (Iron)
 VS	
-Club Brugge (Haidan)
+Arsenal (Nathan)
 @ FIFA STREAM3
 16:05
-Home Team		Away Team		
-Club Brugge (Haidan)
+Home Team		Away Team	
+Arsenal (Nathan)
 VS	
-Atletico Madrid (William)
+Inter (Adriano)
 @ FIFA STREAM4
-Real Madrid (Lucas)
+Manchester United (Iron)
 VS	
-Barcelona (Nathan)
+Borussia Dortmund (Kaizen)
 @ FIFA STREAM3
 16:20
-Home Team		Away Team		
-Club Brugge (Haidan)
+Home Team		Away Team	
+Arsenal (Nathan)
 VS	
-Como (Alexander)
+Manchester City (Lucas)
 @ FIFA STREAM4
-Real Madrid (Lucas)
+Manchester United (Iron)
 VS	
-Atletico Madrid (William)
+Inter (Adriano)
 @ FIFA STREAM3
 16:35
-Home Team		Away Team		
-Club Brugge (Haidan)
+Home Team		Away Team	
+Arsenal (Nathan)
 VS	
-Barcelona (Nathan)
+Borussia Dortmund (Kaizen)
 @ FIFA STREAM4
-Como (Alexander)
+Manchester City (Lucas)
 VS	
-Atletico Madrid (William)
+Inter (Adriano)
 @ FIFA STREAM3
 16:50
-Home Team		Away Team		
-Barcelona (Nathan)
+Home Team		Away Team	
+Borussia Dortmund (Kaizen)
 VS	
-Atletico Madrid (William)
+Inter (Adriano)
 @ FIFA STREAM4
-Como (Alexander)
+Manchester City (Lucas)
 VS	
-Real Madrid (Lucas)
+Manchester United (Iron)
 @ FIFA STREAM3
 17:05
-Home Team		Away Team		
-Barcelona (Nathan)
+Home Team		Away Team	
+Arsenal (Nathan)
 VS	
-Como (Alexander)
-@ FIFA STREAM4
-Club Brugge (Haidan)
-VS	
-Real Madrid (Lucas)
+Manchester United (Iron)
 @ FIFA STREAM3
+Borussia Dortmund (Kaizen)
+VS	
+Manchester City (Lucas)
+@ FIFA STREAM4
 17:20
-Home Team		Away Team		
-Atletico Madrid (William)
+Home Team		Away Team	
+Borussia Dortmund (Kaizen)
 VS	
-Club Brugge (Haidan)
-@ FIFA STREAM4
-Barcelona (Nathan)
-VS	
-Real Madrid (Lucas)
+Manchester United (Iron)
 @ FIFA STREAM3
+Inter (Adriano)
+VS	
+Arsenal (Nathan)
+@ FIFA STREAM4
 17:35
-Home Team		Away Team		
-Atletico Madrid (William)
+Home Team		Away Team	
+Inter (Adriano)
 VS	
-Real Madrid (Lucas)
+Manchester United (Iron)
 @ FIFA STREAM3
-Como (Alexander)
+Manchester City (Lucas)
 VS	
-Club Brugge (Haidan)
+Arsenal (Nathan)
 @ FIFA STREAM4
-FC27 R453(INTERNATIONAL)15.12.2026
+FC27 R45(INTERNATIONAL)18.12.2026
 17:45
-Home Team		Away Team		
-Croatia (Flash)
+Home Team		Away Team	
+England (Logan)
 VS	
-Spain (Logan)
+Argentina (Maverick)
 @ FIFA STREAM1
-Germany (Lorenzo)
+Portugal (Eric)
 VS	
-Argentina (Noah)
+Spain (Oliver)
 @ FIFA STREAM2
 18:00
-Home Team		Away Team		
-Croatia (Flash)
+Home Team		Away Team	
+England (Logan)
 VS	
-Germany (Lorenzo)
+Portugal (Eric)
 @ FIFA STREAM2
-England (Alexis)
+France (Lorenzo)
 VS	
-Spain (Logan)
+Argentina (Maverick)
 @ FIFA STREAM1
 18:15
-Home Team		Away Team		
-England (Alexis)
+Home Team		Away Team	
+Argentina (Maverick)
 VS	
-Argentina (Noah)
-@ FIFA STREAM1
-Spain (Logan)
-VS	
-Germany (Lorenzo)
+Portugal (Eric)
 @ FIFA STREAM2
+France (Lorenzo)
+VS	
+Spain (Oliver)
+@ FIFA STREAM1
 18:30
-Home Team		Away Team		
-Argentina (Noah)
+Home Team		Away Team	
+France (Lorenzo)
 VS	
-Croatia (Flash)
-@ FIFA STREAM2
-England (Alexis)
-VS	
-Germany (Lorenzo)
+Portugal (Eric)
 @ FIFA STREAM1
+Spain (Oliver)
+VS	
+England (Logan)
+@ FIFA STREAM2
 18:45
-Home Team		Away Team		
-Argentina (Noah)
+Home Team		Away Team	
+France (Lorenzo)
 VS	
-Spain (Logan)
-@ FIFA STREAM2
-England (Alexis)
-VS	
-Croatia (Flash)
+England (Logan)
 @ FIFA STREAM1
+Spain (Oliver)
+VS	
+Argentina (Maverick)
+@ FIFA STREAM2
 19:00
-Home Team		Away Team		
-Argentina (Noah)
+Home Team		Away Team	
+Argentina (Maverick)
 VS	
-Germany (Lorenzo)
-@ FIFA STREAM2
-Spain (Logan)
-VS	
-Croatia (Flash)
+England (Logan)
 @ FIFA STREAM1
+Spain (Oliver)
+VS	
+Portugal (Eric)
+@ FIFA STREAM2
 19:15
-Home Team		Away Team		
-Germany (Lorenzo)
+Home Team		Away Team	
+Argentina (Maverick)
 VS	
-Croatia (Flash)
-@ FIFA STREAM2
-Spain (Logan)
-VS	
-England (Alexis)
+France (Lorenzo)
 @ FIFA STREAM1
+Portugal (Eric)
+VS	
+England (Logan)
+@ FIFA STREAM2
 19:30
-Home Team		Away Team		
-Argentina (Noah)
+Home Team		Away Team	
+Portugal (Eric)
 VS	
-England (Alexis)
+Argentina (Maverick)
+@ FIFA STREAM2
+Spain (Oliver)
+VS	
+France (Lorenzo)
 @ FIFA STREAM1
-Germany (Lorenzo)
-VS	
-Spain (Logan)
-@ FIFA STREAM2
 19:45
-Home Team		Away Team		
-Croatia (Flash)
+Home Team		Away Team	
+England (Logan)
 VS	
-Argentina (Noah)
+Spain (Oliver)
 @ FIFA STREAM2
-Germany (Lorenzo)
+Portugal (Eric)
 VS	
-England (Alexis)
+France (Lorenzo)
 @ FIFA STREAM1
 20:00
-Home Team		Away Team		
-Croatia (Flash)
+Home Team		Away Team	
+Argentina (Maverick)
 VS	
-England (Alexis)
-@ FIFA STREAM1
-Spain (Logan)
-VS	
-Argentina (Noah)
+Spain (Oliver)
 @ FIFA STREAM2
-FC27 R454(PREMIER LEAGUE)15.12.2026
+England (Logan)
+VS	
+France (Lorenzo)
+@ FIFA STREAM1
+FC27 R46(LIGUE 1)18.12.2026
 18:05
-Home Team		Away Team		
-Brighton (Nathan)
+Home Team		Away Team	
+Auxerre (Adriano)
 VS	
-Chelsea (Haidan)
-@ FIFA STREAM4
-Leeds (William)
-VS	
-Ipswich (Alexander)
+Brest (Lucas)
 @ FIFA STREAM3
+Lille (Kaizen)
+VS	
+Lorient (Nathan)
+@ FIFA STREAM4
 18:20
-Home Team		Away Team		
-Bournemouth (Lucas)
+Home Team		Away Team	
+Auxerre (Adriano)
 VS	
-Ipswich (Alexander)
-@ FIFA STREAM3
-Leeds (William)
-VS	
-Brighton (Nathan)
+Lille (Kaizen)
 @ FIFA STREAM4
+Marseille (Iron)
+VS	
+Brest (Lucas)
+@ FIFA STREAM3
 18:35
-Home Team		Away Team		
-Bournemouth (Lucas)
+Home Team		Away Team	
+Brest (Lucas)
 VS	
-Chelsea (Haidan)
-@ FIFA STREAM3
-Ipswich (Alexander)
-VS	
-Brighton (Nathan)
+Lille (Kaizen)
 @ FIFA STREAM4
+Marseille (Iron)
+VS	
+Lorient (Nathan)
+@ FIFA STREAM3
 18:50
-Home Team		Away Team		
-Bournemouth (Lucas)
+Home Team		Away Team	
+Lorient (Nathan)
 VS	
-Brighton (Nathan)
-@ FIFA STREAM3
-Chelsea (Haidan)
-VS	
-Leeds (William)
+Auxerre (Adriano)
 @ FIFA STREAM4
+Marseille (Iron)
+VS	
+Lille (Kaizen)
+@ FIFA STREAM3
 19:05
-Home Team		Away Team		
-Bournemouth (Lucas)
+Home Team		Away Team	
+Lorient (Nathan)
 VS	
-Leeds (William)
-@ FIFA STREAM3
-Chelsea (Haidan)
-VS	
-Ipswich (Alexander)
+Brest (Lucas)
 @ FIFA STREAM4
+Marseille (Iron)
+VS	
+Auxerre (Adriano)
+@ FIFA STREAM3
 19:20
-Home Team		Away Team		
-Chelsea (Haidan)
+Home Team		Away Team	
+Brest (Lucas)
 VS	
-Brighton (Nathan)
-@ FIFA STREAM4
-Ipswich (Alexander)
-VS	
-Leeds (William)
+Auxerre (Adriano)
 @ FIFA STREAM3
+Lorient (Nathan)
+VS	
+Lille (Kaizen)
+@ FIFA STREAM4
 19:35
-Home Team		Away Team		
-Brighton (Nathan)
+Home Team		Away Team	
+Brest (Lucas)
 VS	
-Leeds (William)
-@ FIFA STREAM4
-Ipswich (Alexander)
-VS	
-Bournemouth (Lucas)
+Marseille (Iron)
 @ FIFA STREAM3
-19:50
-Home Team		Away Team		
-Brighton (Nathan)
+Lille (Kaizen)
 VS	
-Ipswich (Alexander)
+Auxerre (Adriano)
 @ FIFA STREAM4
-Chelsea (Haidan)
+19:50
+Home Team		Away Team	
+Lille (Kaizen)
 VS	
-Bournemouth (Lucas)
+Brest (Lucas)
+@ FIFA STREAM4
+Lorient (Nathan)
+VS	
+Marseille (Iron)
 @ FIFA STREAM3
 20:05
-Home Team		Away Team		
-Brighton (Nathan)
+Home Team		Away Team	
+Auxerre (Adriano)
 VS	
-Bournemouth (Lucas)
-@ FIFA STREAM3
-Leeds (William)
-VS	
-Chelsea (Haidan)
+Lorient (Nathan)
 @ FIFA STREAM4
+Lille (Kaizen)
+VS	
+Marseille (Iron)
+@ FIFA STREAM3
 20:20
-Home Team		Away Team		
-Ipswich (Alexander)
+Home Team		Away Team	
+Auxerre (Adriano)
 VS	
-Chelsea (Haidan)
-@ FIFA STREAM4
-Leeds (William)
-VS	
-Bournemouth (Lucas)
+Marseille (Iron)
 @ FIFA STREAM3
-FC27 R455(CHAMPIONS LEAGUE)15.12.2026
+Brest (Lucas)
+VS	
+Lorient (Nathan)
+@ FIFA STREAM4
+FC27 R47(CHAMPIONS LEAGUE)18.12.2026
 20:15
-Home Team		Away Team		
-Como (Flash)
+Home Team		Away Team	
+Barcelona (Logan)
 VS	
-Borussia Dortmund (Logan)
+Manchester City (Maverick)
 @ FIFA STREAM1
-Napoli (Lorenzo)
+Real Madrid (Eric)
 VS	
-Roma (Noah)
+Liverpool (Oliver)
 @ FIFA STREAM2
 20:30
-Home Team		Away Team		
-Club Brugge (Alexis)
+Home Team		Away Team	
+Barcelona (Logan)
 VS	
-Borussia Dortmund (Logan)
+Real Madrid (Eric)
+@ FIFA STREAM2
+Napoli (Lorenzo)
+VS	
+Manchester City (Maverick)
 @ FIFA STREAM1
-Como (Flash)
-VS	
-Napoli (Lorenzo)
-@ FIFA STREAM2
 20:45
-Home Team		Away Team		
-Borussia Dortmund (Logan)
+Home Team		Away Team	
+Manchester City (Maverick)
 VS	
-Napoli (Lorenzo)
+Real Madrid (Eric)
 @ FIFA STREAM2
-Club Brugge (Alexis)
+Napoli (Lorenzo)
 VS	
-Roma (Noah)
+Liverpool (Oliver)
 @ FIFA STREAM1
 21:00
-Home Team		Away Team		
-Club Brugge (Alexis)
+Home Team		Away Team	
+Liverpool (Oliver)
 VS	
-Napoli (Lorenzo)
-@ FIFA STREAM1
-Roma (Noah)
-VS	
-Como (Flash)
+Barcelona (Logan)
 @ FIFA STREAM2
+Napoli (Lorenzo)
+VS	
+Real Madrid (Eric)
+@ FIFA STREAM1
 21:15
-Home Team		Away Team		
-Club Brugge (Alexis)
+Home Team		Away Team	
+Liverpool (Oliver)
 VS	
-Como (Flash)
-@ FIFA STREAM1
-Roma (Noah)
-VS	
-Borussia Dortmund (Logan)
+Manchester City (Maverick)
 @ FIFA STREAM2
+Napoli (Lorenzo)
+VS	
+Barcelona (Logan)
+@ FIFA STREAM1
 21:30
-Home Team		Away Team		
-Borussia Dortmund (Logan)
+Home Team		Away Team	
+Liverpool (Oliver)
 VS	
-Como (Flash)
-@ FIFA STREAM1
-Roma (Noah)
-VS	
-Napoli (Lorenzo)
+Real Madrid (Eric)
 @ FIFA STREAM2
-21:45
-Home Team		Away Team		
-Borussia Dortmund (Logan)
+Manchester City (Maverick)
 VS	
-Club Brugge (Alexis)
+Barcelona (Logan)
 @ FIFA STREAM1
-Napoli (Lorenzo)
+21:45
+Home Team		Away Team	
+Manchester City (Maverick)
 VS	
-Como (Flash)
+Napoli (Lorenzo)
+@ FIFA STREAM1
+Real Madrid (Eric)
+VS	
+Barcelona (Logan)
 @ FIFA STREAM2
 22:00
-Home Team		Away Team		
+Home Team		Away Team	
+Liverpool (Oliver)
+VS	
 Napoli (Lorenzo)
-VS	
-Borussia Dortmund (Logan)
-@ FIFA STREAM2
-Roma (Noah)
-VS	
-Club Brugge (Alexis)
 @ FIFA STREAM1
-22:15
-Home Team		Away Team		
-Como (Flash)
+Real Madrid (Eric)
 VS	
-Roma (Noah)
+Manchester City (Maverick)
 @ FIFA STREAM2
-Napoli (Lorenzo)
+22:15
+Home Team		Away Team	
+Barcelona (Logan)
 VS	
-Club Brugge (Alexis)
+Liverpool (Oliver)
+@ FIFA STREAM2
+Real Madrid (Eric)
+VS	
+Napoli (Lorenzo)
 @ FIFA STREAM1
 22:30
-Home Team		Away Team		
-Borussia Dortmund (Logan)
+Home Team		Away Team	
+Barcelona (Logan)
 VS	
-Roma (Noah)
-@ FIFA STREAM2
-Como (Flash)
-VS	
-Club Brugge (Alexis)
+Napoli (Lorenzo)
 @ FIFA STREAM1
-FC27 R456(INTERNATIONAL)15.12.2026
+Manchester City (Maverick)
+VS	
+Liverpool (Oliver)
+@ FIFA STREAM2
+FC27 R48(INTERNATIONAL)18.12.2026
 20:35
-Home Team		Away Team		
-France (William)
+Home Team		Away Team	
+Belgium (Adriano)
 VS	
-Germany (Alexander)
+England (Lucas)
 @ FIFA STREAM3
-Portugal (Nathan)
+Germany (Kaizen)
 VS	
-Argentina (Haidan)
+Netherlands (Nathan)
 @ FIFA STREAM4
 20:50
-Home Team		Away Team		
-France (William)
+Home Team		Away Team	
+Belgium (Adriano)
 VS	
-Portugal (Nathan)
+Germany (Kaizen)
 @ FIFA STREAM4
-Spain (Lucas)
+Portugal (Iron)
 VS	
-Germany (Alexander)
+England (Lucas)
 @ FIFA STREAM3
 21:05
-Home Team		Away Team		
-Germany (Alexander)
+Home Team		Away Team	
+England (Lucas)
 VS	
-Portugal (Nathan)
+Germany (Kaizen)
 @ FIFA STREAM4
-Spain (Lucas)
+Portugal (Iron)
 VS	
-Argentina (Haidan)
+Netherlands (Nathan)
 @ FIFA STREAM3
 21:20
-Home Team		Away Team		
-Argentina (Haidan)
+Home Team		Away Team	
+Netherlands (Nathan)
 VS	
-France (William)
+Belgium (Adriano)
 @ FIFA STREAM4
-Spain (Lucas)
+Portugal (Iron)
 VS	
-Portugal (Nathan)
+Germany (Kaizen)
 @ FIFA STREAM3
 21:35
-Home Team		Away Team		
-Argentina (Haidan)
+Home Team		Away Team	
+Netherlands (Nathan)
 VS	
-Germany (Alexander)
+England (Lucas)
 @ FIFA STREAM4
-Spain (Lucas)
+Portugal (Iron)
 VS	
-France (William)
+Belgium (Adriano)
 @ FIFA STREAM3
 21:50
-Home Team		Away Team		
-Argentina (Haidan)
+Home Team		Away Team	
+England (Lucas)
 VS	
-Portugal (Nathan)
+Belgium (Adriano)
+@ FIFA STREAM3
+Netherlands (Nathan)
+VS	
+Germany (Kaizen)
 @ FIFA STREAM4
-Germany (Alexander)
-VS	
-France (William)
-@ FIFA STREAM3
 22:05
-Home Team		Away Team		
-Germany (Alexander)
+Home Team		Away Team	
+England (Lucas)
 VS	
-Spain (Lucas)
+Portugal (Iron)
 @ FIFA STREAM3
-Portugal (Nathan)
+Germany (Kaizen)
 VS	
-France (William)
+Belgium (Adriano)
 @ FIFA STREAM4
 22:20
-Home Team		Away Team		
-Argentina (Haidan)
+Home Team		Away Team	
+Germany (Kaizen)
 VS	
-Spain (Lucas)
+England (Lucas)
+@ FIFA STREAM4
+Netherlands (Nathan)
+VS	
+Portugal (Iron)
 @ FIFA STREAM3
-Portugal (Nathan)
-VS	
-Germany (Alexander)
-@ FIFA STREAM4
 22:35
-Home Team		Away Team		
-France (William)
+Home Team		Away Team	
+Belgium (Adriano)
 VS	
-Argentina (Haidan)
+Netherlands (Nathan)
 @ FIFA STREAM4
-Portugal (Nathan)
+Germany (Kaizen)
 VS	
-Spain (Lucas)
+Portugal (Iron)
 @ FIFA STREAM3
 22:50
-Home Team		Away Team		
-France (William)
+Home Team		Away Team	
+Belgium (Adriano)
 VS	
-Spain (Lucas)
+Portugal (Iron)
 @ FIFA STREAM3
-Germany (Alexander)
+England (Lucas)
 VS	
-Argentina (Haidan)
+Netherlands (Nathan)
 @ FIFA STREAM4
-FC27 R457(CHAMPIONS LEAGUE)15.12.2026
+FC27 R49(CHAMPIONS LEAGUE)18.12.2026
 23:00
-Home Team		Away Team		
-Como (Matrix)
+Home Team		Away Team	
+Bayern Munich (Matrix)
 VS	
-Bayern Munich (Andrew)
+Real Madrid (Odin)
 @ FIFA STREAM2
-Real Madrid (Maverick)
+Borussia Dortmund (Gael)
 VS	
-PSG (Eric)
+Manchester City (Andrew)
 @ FIFA STREAM1
 23:15
-Home Team		Away Team		
-Club Brugge (Panther)
+Home Team		Away Team	
+Borussia Dortmund (Gael)
 VS	
-PSG (Eric)
-@ FIFA STREAM1
-Real Madrid (Maverick)
-VS	
-Como (Matrix)
+Bayern Munich (Matrix)
 @ FIFA STREAM2
-23:30
-Home Team		Away Team		
-Club Brugge (Panther)
+Machester United (Alexis)
 VS	
-Bayern Munich (Andrew)
+Manchester City (Andrew)
 @ FIFA STREAM1
-PSG (Eric)
+23:30
+Home Team		Away Team	
+Machester United (Alexis)
 VS	
-Como (Matrix)
+Real Madrid (Odin)
+@ FIFA STREAM1
+Manchester City (Andrew)
+VS	
+Bayern Munich (Matrix)
 @ FIFA STREAM2
 23:45
-Home Team		Away Team		
-Bayern Munich (Andrew)
+Home Team		Away Team	
+Machester United (Alexis)
 VS	
-Real Madrid (Maverick)
-@ FIFA STREAM2
-Club Brugge (Panther)
-VS	
-Como (Matrix)
+Bayern Munich (Matrix)
 @ FIFA STREAM1
-FC27 R458(INTERNATIONAL)15.12.2026
+Real Madrid (Odin)
+VS	
+Borussia Dortmund (Gael)
+@ FIFA STREAM2
+FC27 R50(INTERNATIONAL)18.12.2026
 23:20
-Home Team		Away Team		
-Belgium (Dexter)
+Home Team		Away Team	
+Netherlands (Felix)
 VS	
-Switzerland (Felix)
+England (George)
 @ FIFA STREAM4
-Spain (Kaizen)
+Portugal (Splinter)
 VS	
-France (Sebastian)
+Brazil (William)
 @ FIFA STREAM3
 23:35
-Home Team		Away Team		
-Portugal (George)
+Home Team		Away Team	
+Italy (Sebastian)
 VS	
-France (Sebastian)
+Brazil (William)
 @ FIFA STREAM3
-Spain (Kaizen)
+Portugal (Splinter)
 VS	
-Belgium (Dexter)
+Netherlands (Felix)
 @ FIFA STREAM4
 23:50
-Home Team		Away Team		
-France (Sebastian)
+Home Team		Away Team	
+Brazil (William)
 VS	
-Belgium (Dexter)
+Netherlands (Felix)
 @ FIFA STREAM4
-Portugal (George)
+Italy (Sebastian)
 VS	
-Switzerland (Felix)
+England (George)
 @ FIFA STREAM3
-FC27 R439(SERIA A)14.12.2026
+FC27 R31(PREMIER LEAGUE)17.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Juventus (Matrix)	8	7	0	1	36	16	20	21	0.875	5-0-0
-2	Inter (Dominic)	8	4	1	3	29	32	-3	13	0.562	2-2-1
-3	Bologna (Eric)	8	3	0	5	21	27	-6	9	0.375	2-3-0
-4	Como (Andrew)	8	2	2	4	16	18	-2	8	0.375	1-2-2
-5	Milan (Dexter)	8	2	1	5	19	28	-9	7	0.312	0-4-1
-FC27 R440(CHAMPIONS LEAGUE)14.12.2026
+1	Newcastle United (Matrix)	8	4	2	2	35	27	8	14	0.625	1-2-2
+2	Chelsea (Alexis)	8	4	1	3	28	24	4	13	0.562	3-1-1
+3	Aston Villa (Panther)	8	3	3	2	18	19	-1	12	0.562	1-1-3
+4	Everton (Eric)	8	3	2	3	20	22	-2	11	0.500	2-1-2
+5	Manchester City (Odin)	8	2	0	6	15	24	-9	6	0.250	2-3-0
+FC27 R32(CHAMPIONS LEAGUE)17.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Barcelona (Gael)	8	4	1	3	31	31	0	13	0.562	3-1-1
-2	Como (Felix)	8	4	0	4	27	22	5	12	0.500	4-1-0
-3	Atletico Madrid (George)	8	3	2	3	27	25	2	11	0.500	0-3-2
-4	Club Brugge (Kaizen)	8	3	2	3	27	27	0	11	0.500	1-2-2
-5	Real Madrid (Iron)	8	3	1	4	22	29	-7	10	0.438	2-2-1
-FC27 R441(INTERNATIONAL)15.12.2026
+1	Manchester United (George)	8	5	0	3	24	18	6	15	0.625	3-2-0
+2	Borussia Dortmund (Dexter)	8	4	1	3	28	27	1	13	0.562	4-1-0
+3	Inter (Felix)	8	3	2	3	29	29	0	11	0.500	3-2-0
+4	Manchester City (Sebastian)	8	3	1	4	24	29	-5	10	0.438	2-3-0
+5	Arsenal (Kristof)	8	3	0	5	24	26	-2	9	0.375	1-4-0
+FC27 R33(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	England (Matrix)	8	5	2	1	36	22	14	17	0.750	3-1-1
-2	Argentina (Andrew)	8	3	2	3	28	23	5	11	0.500	2-1-2
-3	Croatia (Eric)	8	3	2	3	32	33	-1	11	0.500	1-2-2
-4	Germany (Dexter)	8	3	1	4	30	32	-2	10	0.438	3-1-1
-5	Spain (Dominic)	8	2	1	5	23	39	-16	7	0.312	0-5-0
-FC27 R442(PREMIER LEAGUE)15.12.2026
+1	Spain (Matrix)	8	5	2	1	30	21	9	17	0.750	2-1-2
+2	England (Panther)	8	4	0	4	16	17	-1	12	0.500	3-2-0
+3	Portugal (Alexis)	8	3	2	3	20	21	-1	11	0.500	2-2-1
+4	Argentina (Eric)	8	2	4	2	19	20	-1	10	0.500	2-1-2
+5	France (Odin)	8	1	2	5	16	22	-6	5	0.250	0-4-1
+FC27 R34(LIGUE 1)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Brighton (Kaizen)	8	4	2	2	38	33	5	14	0.625	3-0-2
-2	Chelsea (Felix)	8	4	1	3	38	36	2	13	0.562	2-2-1
-3	Ipswich (Gael)	8	4	0	4	36	33	3	12	0.500	3-2-0
-4	Leeds (George)	8	4	0	4	29	27	2	12	0.500	3-2-0
-5	Bournemouth (Iron)	8	2	1	5	29	41	-12	7	0.312	0-4-1
-FC27 R443(CHAMPIONS LEAGUE)15.12.2026
+1	Lorient (Kristof)	8	5	1	2	38	31	7	16	0.688	4-1-0
+2	Brest (Sebastian)	8	5	1	2	36	30	6	16	0.688	4-1-0
+3	Marseille (George)	8	3	1	4	32	32	0	10	0.438	1-3-1
+4	Lille (Dexter)	8	3	1	4	25	28	-3	10	0.438	2-3-0
+5	Auxerre (Felix)	8	1	2	5	23	33	-10	5	0.250	1-3-1
+FC27 R35(CHAMPIONS LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Club Brugge (Matrix)	8	5	1	2	36	24	12	16	0.688	3-1-1
-2	Napoli (Eric)	8	5	1	2	25	22	3	16	0.688	4-0-1
-3	Roma (Andrew)	8	3	0	5	24	28	-4	9	0.375	1-4-0
-4	Borussia Dortmund (Dominic)	8	3	0	5	23	32	-9	9	0.375	2-3-0
-5	Como (Dexter)	8	2	2	4	20	22	-2	8	0.375	1-2-2
-FC27 R444(INTERNATIONAL)15.12.2026
+1	Napoli (Odin)	7	4	0	3	13	15	-2	12	0.571	4-1-0
+2	Real Madrid (Alexis)	8	4	1	3	22	19	3	13	0.562	2-3-0
+3	Liverpool (Matrix)	7	3	1	3	30	27	3	10	0.500	2-2-1
+4	Barcelona (Panther)	7	2	3	2	21	20	1	9	0.500	2-1-2
+5	Manchester City (Eric)	7	1	3	3	15	20	-5	6	0.357	0-3-2
+FC27 R36(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	France (George)	7	5	0	2	30	21	9	15	0.714	4-1-0
-2	Switzerland (Iron)	7	4	0	3	25	23	2	12	0.571	2-3-0
-3	Argentina (Kaizen)	7	4	0	3	32	33	-1	12	0.571	3-2-0
-4	Germany (Gael)	7	3	1	3	32	34	-2	10	0.500	3-1-1
-5	Croatia (Felix)	8	1	1	6	31	39	-8	4	0.188	0-5-0
-FC27 R445(INTERNATIONAL)15.12.2026
+1	England (Sebastian)	7	4	1	2	26	24	2	13	0.643	4-0-1
+2	Belgium (Felix)	6	3	1	2	21	17	4	10	0.583	2-2-1
+3	Netherlands (Kristof)	6	3	1	2	27	27	0	10	0.583	2-2-1
+4	Germany (Dexter)	7	2	1	4	21	22	-1	7	0.357	2-2-1
+5	Portugal (George)	6	2	0	4	27	32	-5	6	0.333	1-4-0
+FC27 R37(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Argentina (Spartan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Belgium (Pascal)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Germany (Kai)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Netherlands (Beckham)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Spain (VanGogh)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R446(CHAMPIONS LEAGUE)15.12.2026
+1	Argentina (Gabriel)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	England (Donatello)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	France (Cleo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Germany (Cezar)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Italy (Leonardo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R38(CHAMPIONS LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Borussia Dortmund (Oliver)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Como (Gabriel)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Manchester City (Cleo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Napoli (Leonardo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Real Madrid (Cezar)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R447(COPA LIBERTADORES)15.12.2026
+1	Barcelona (Alexander)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Borussia Dortmund (Pascal)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Como (VanGogh)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Napoli (Haidan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Roma (Spartan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R39(LIGUE 1)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Boca Juniors (Pascal)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Cruzeiro (VanGogh)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Flamengo (Kai)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Fluminense (Beckham)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Palmeiras (Spartan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R448(LIGUE 1)15.12.2026
+1	Brest (Gabriel)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Lens (Donatello)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Monaco (Leonardo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Nice (Cezar)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Toulouse (Cleo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R40(SERIA A)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Lille (Cezar)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Lyon (Gabriel)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Marseille (Oliver)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Monaco (Cleo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Strasbourg (Leonardo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R449(CHAMPIONS LEAGUE)15.12.2026
+1	Inter (Pascal)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Lazio (Alexander)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Milan (Haidan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Napoli (VanGogh)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Roma (Spartan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R41(CHAMPIONS LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Atletico Madrid (Spartan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Bayern Munich (Kai)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Liverpool (VanGogh)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Manchester City (Beckham)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	PSG (Pascal)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R450(INTERNATIONAL)15.12.2026
+1	Arsenal (Leonardo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Atletico Madrid (Donatello)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Inter (Cezar)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Napoli (Gabriel)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Roma (Cleo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R42(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Croatia (Cleo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	England (Oliver)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	France (Cezar)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Spain (Leonardo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Switzerland (Gabriel)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R451(SERIA A)15.12.2026
+1	Colombia (VanGogh)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Germany (Spartan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Italy (Alexander)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Mexico (Haidan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Switzerland (Pascal)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R43(PREMIER LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Bologna (Noah)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Como (Alexis)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Inter (Logan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Juventus (Flash)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Milan (Lorenzo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R452(CHAMPIONS LEAGUE)15.12.2026
+1	Aston Villa (Logan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Chelsea (Eric)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Everton (Maverick)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Manchester City (Lorenzo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Newcastle United (Oliver)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R44(CHAMPIONS LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Atletico Madrid (William)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Barcelona (Nathan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Club Brugge (Haidan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Como (Alexander)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Real Madrid (Lucas)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R453(INTERNATIONAL)15.12.2026
+1	Arsenal (Nathan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Borussia Dortmund (Kaizen)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Inter (Adriano)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Manchester City (Lucas)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Manchester United (Iron)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R45(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Argentina (Noah)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Croatia (Flash)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	England (Alexis)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Germany (Lorenzo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Spain (Logan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R454(PREMIER LEAGUE)15.12.2026
+1	Argentina (Maverick)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	England (Logan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	France (Lorenzo)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Portugal (Eric)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Spain (Oliver)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R46(LIGUE 1)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Bournemouth (Lucas)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Brighton (Nathan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Chelsea (Haidan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Ipswich (Alexander)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Leeds (William)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R455(CHAMPIONS LEAGUE)15.12.2026
+1	Auxerre (Adriano)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Brest (Lucas)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Lille (Kaizen)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Lorient (Nathan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Marseille (Iron)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R47(CHAMPIONS LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Borussia Dortmund (Logan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Club Brugge (Alexis)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Como (Flash)	0	0	0	0	0	0	0	0	0.000	0-0-0
+1	Barcelona (Logan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Liverpool (Oliver)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Manchester City (Maverick)	0	0	0	0	0	0	0	0	0.000	0-0-0
 4	Napoli (Lorenzo)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Roma (Noah)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R456(INTERNATIONAL)15.12.2026
+5	Real Madrid (Eric)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R48(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Argentina (Haidan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	France (William)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Germany (Alexander)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Portugal (Nathan)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Spain (Lucas)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R457(CHAMPIONS LEAGUE)15.12.2026
+1	Belgium (Adriano)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	England (Lucas)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Germany (Kaizen)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Netherlands (Nathan)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Portugal (Iron)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R49(CHAMPIONS LEAGUE)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Bayern Munich (Andrew)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	Club Brugge (Panther)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Como (Matrix)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	PSG (Eric)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Real Madrid (Maverick)	0	0	0	0	0	0	0	0	0.000	0-0-0
-FC27 R458(INTERNATIONAL)15.12.2026
+1	Bayern Munich (Matrix)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	Borussia Dortmund (Gael)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Machester United (Alexis)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Manchester City (Andrew)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Real Madrid (Odin)	0	0	0	0	0	0	0	0	0.000	0-0-0
+FC27 R50(INTERNATIONAL)18.12.2026
 #		P	W	D	L	F	A	+-	PTS	PCT	L5
-1	Belgium (Dexter)	0	0	0	0	0	0	0	0	0.000	0-0-0
-2	France (Sebastian)	0	0	0	0	0	0	0	0	0.000	0-0-0
-3	Portugal (George)	0	0	0	0	0	0	0	0	0.000	0-0-0
-4	Spain (Kaizen)	0	0	0	0	0	0	0	0	0.000	0-0-0
-5	Switzerland (Felix)	0	0	0	0	0	0	0	0	0.000	0-0-0
-Last updated: 15/12/26 05:50
+1	Brazil (William)	0	0	0	0	0	0	0	0	0.000	0-0-0
+2	England (George)	0	0	0	0	0	0	0	0	0.000	0-0-0
+3	Italy (Sebastian)	0	0	0	0	0	0	0	0	0.000	0-0-0
+4	Netherlands (Felix)	0	0	0	0	0	0	0	0	0.000	0-0-0
+5	Portugal (Splinter)	0	0	0	0	0	0	0	0	0.000	0-0-0
+Last updated: 18/12/26 05:31
 
 Sponsors
 HellEnergy
